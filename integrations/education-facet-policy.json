@@ -1,0 +1,20 @@
+{
+  "format": "ekole-qc.education-facet-policy/1",
+  "scope": "ekole",
+  "design": "Facet 0.8.0 / 0.9.4",
+  "source": "Kontexte role graph and existing curriculum candidates",
+  "resource_review_required": true,
+  "automatic_curriculum_approval": false,
+  "automatic_resource_acceptance": false,
+  "kind": [
+    "reference",
+    "hint",
+    "team",
+    "support",
+    "youtube",
+    "kristal"
+  ],
+  "source_content_modified": false,
+  "binding": "reviewed step_id, authorized projection only",
+  "runtime": "Orgo"
+}
