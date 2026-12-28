@@ -8,7 +8,17 @@ Paquet indépendant pour le moteur voisin `ekole/` : **202 cours et six parcours
 
 ## Démarrer
 
-Placer ce dépôt à côté des versions alignées de `ekole`, `Kontexte`, `Kompose` et `Ekole_Avatars_Decoupes`. `LANCER_EKOLE_QUEBEC.bat` ou `lancer-ekole-quebec.sh` lance Ekole avec ce contenu. Les outils de base ne nécessitent que Python 3.10+; le découpeur voisin utilise Pillow.
+Placer ce dépôt à côté des versions alignées de `ekole`, `Kontexte`, `Inkuisite`, `Spek` et des autres outils utilisés par la fonction choisie. Les outils de base nécessitent Python 3.10+; le découpeur voisin utilise Pillow.
+
+Utiliser [le lancement unifié Québec](docs/LANCEMENT_UNIFIE.md) :
+
+```powershell
+pwsh -File ./LANCER_EKOLE.ps1 -Profil Preparation
+pwsh -File ./LANCER_EKOLE.ps1 -Profil Enseignant
+pwsh -File ./LANCER_EKOLE.ps1 -Profil Eleve
+```
+
+Le profil Préparation compile et vérifie; Enseignant réutilise la compilation et ouvre l'atelier en édition locale; Élève utilise seulement un catalogue valide et à jour, sans éditeur. Pour l'ancien portail sans compilation, choisir explicitement le profil Simple. Aucune auto-publication des cours candidats.
 
 ## Ce qui reste versionné
 
