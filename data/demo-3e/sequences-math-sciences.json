@@ -1,0 +1,1728 @@
+{
+  "qc-pri-ma-005": [
+    {
+      "id": "positions",
+      "titre": "Échanger en base dix",
+      "objectif": "Lire et décomposer des nombres avec échanges",
+      "duree": 40,
+      "materiel": [
+        "tableau de numération",
+        "matériel de base dix ou dessins"
+      ],
+      "modelage": "Je représente 1 307 avec 1 millier, 3 centaines, 0 dizaine et 7 unités. Dans 1 307, échanger une centaine contre dix dizaines conserve la quantité. Je lis « mille trois cent sept ».",
+      "pratique": "Décompose 2 046 et 3 280 avec du matériel. Dans 2 046, échange une dizaine contre des unités. Dans 3 280, échange une centaine contre des dizaines. Écris les quantités avant et après.",
+      "transfert": "Dans le jardin, on a 2 milliers, 5 centaines, 13 dizaines et 4 unités de graines. Fais l’échange nécessaire, écris le nombre en chiffres et en mots, puis indique la valeur de son 6.",
+      "critere": "Effectue l’échange de dix dizaines, conserve le total, lit correctement le nombre et précise la valeur du chiffre 6.",
+      "correction": "2 046 = 2 000 + 40 + 6. Un échange donne 3 dizaines, 16 unités. 3 280 devient 3 milliers, 1 centaine, 18 dizaines. Attendu au transfert · 2 634, deux mille six cent trente-quatre. 6 centaines, soit 600.",
+      "question": {
+        "enonce": "Quelle écriture représente 3 milliers, 16 dizaines et 2 unités?",
+        "choix": [
+          "3 162",
+          "3 602",
+          "3 016"
+        ],
+        "reponse": 0,
+        "explication": "Seize dizaines valent 160. 3 000 + 160 + 2 = 3 162."
+      },
+      "sources": [
+        "qc-pri-ma-002",
+        "qc-pri-ma-003"
+      ],
+      "repere": "M01 · Numération, PDA p. 5–6"
+    },
+    {
+      "id": "ordonner",
+      "titre": "Ranger les nombres sur une droite",
+      "objectif": "Comparer, ordonner et encadrer les nombres naturels",
+      "duree": 40,
+      "materiel": [
+        "droite numérique à compléter",
+        "papier quadrillé"
+      ],
+      "modelage": "Pour 3 580 et 3 508, les milliers et centaines sont égaux. Je compare les dizaines — 8 dizaines dépassent 0 dizaine. Sur la droite, 3 580 vient donc à droite de 3 508.",
+      "pratique": "Compare 4 019 et 4 091 avec les signes. Range 2 410, 2 401 et 2 140. Trace une droite de 1 400 à 1 500 par bonds de 10 et place 1 430, 1 470 et 1 490.",
+      "transfert": "Range 4 092, 4 290, 4 209 et 4 902. En dessous, situe 4 209 entre deux centaines voisines et indique la position qui décide de la comparaison avec 4 290.",
+      "critere": "Ordonne les quatre nombres, encadre 4 209 et explique le rôle des dizaines.",
+      "correction": "4 019 < 4 091. 2 140 < 2 401 < 2 410. Les trois points sont à 3, 7 et 9 bonds. Attendu au transfert · 4 092 < 4 209 < 4 290 < 4 902. 4 200 < 4 209 < 4 300. 0 dizaine contre 9 dizaines après milliers et centaines égaux.",
+      "question": {
+        "enonce": "Quel nombre se place entre 2 790 et 2 810?",
+        "choix": [
+          "2 719",
+          "2 801",
+          "2 819"
+        ],
+        "reponse": 1,
+        "explication": "2 801 est supérieur à 2 790 et inférieur à 2 810."
+      },
+      "sources": [
+        "qc-pri-ma-002",
+        "qc-pri-ma-005"
+      ],
+      "repere": "M01 · Comparaison et ordre, PDA p. 5–6"
+    },
+    {
+      "id": "bonds",
+      "titre": "Trouver le pas d’une suite",
+      "objectif": "Décrire et prolonger des suites et observer la parité",
+      "duree": 40,
+      "materiel": [
+        "jetons",
+        "droite numérique"
+      ],
+      "modelage": "La suite 12, 17, 22, 27 avance de 5 à chaque pas. Les nombres alternent pair et impair parce que j’ajoute un nombre impair. Avec deux colonnes de jetons, 12 se partage en deux groupes égaux et 17 laisse un jeton.",
+      "pratique": "Complète 24, 28, 32, …, … . Retrouve les deux termes manquants dans 55, …, 43, …, 31. Pour 13, 16 et 21, montre avec des paires quels nombres sont pairs.",
+      "transfert": "Complète 19, 25, …, …, 43. Décris la règle et dis si tout terme de cette suite est pair ou impair. Vérifie ton idée avec deux termes.",
+      "critere": "Calcule les deux termes, explique le pas de 6 et justifie la parité à l’aide de paires ou d’un argument équivalent.",
+      "correction": "36, 40 en ajoutant 4. 49 et 37 en retirant 6. 16 seul est pair. Attendu au transfert · 31, 37. Tous les termes sont impairs, ajouter six ajoute trois paires et ne change pas la parité.",
+      "question": {
+        "enonce": "Quel pas mène de 34 à 41 puis de 41 à 48?",
+        "choix": [
+          "Ajouter 6",
+          "Ajouter 8",
+          "Ajouter 7"
+        ],
+        "reponse": 2,
+        "explication": "41 − 34 = 7 et 48 − 41 = 7."
+      },
+      "sources": [
+        "qc-pri-ma-004"
+      ],
+      "repere": "M02 · Suites et propriétés, PDA p. 6 et 12"
+    },
+    {
+      "id": "arrondir",
+      "titre": "Arrondir selon le besoin",
+      "objectif": "Comparer des distances et choisir l’unité d’arrondi",
+      "duree": 40,
+      "materiel": [
+        "droite numérique",
+        "simulateur Ékole ou papier"
+      ],
+      "modelage": "1 347 est à 3 de 1 350 et à 7 de 1 340. À la dizaine, j’obtiens 1 350. À la centaine, la distance à 1 300 est 47 contre 53 à 1 400, donc 1 300. À mi-chemin, j’utilise la convention du repère supérieur.",
+      "pratique": "Encadre 582 pour l’arrondir à la dizaine et à la centaine. Fais de même pour 645. Avec le simulateur ou une droite, compare 1 349, 1 350 et 1 351 à la centaine.",
+      "transfert": "Une classe prépare 1 764 étiquettes. Donne l’arrondi à la dizaine et à la centaine, puis explique lequel convient pour annoncer le nombre approximatif et quand il faut conserver 1 764.",
+      "critere": "Nomme l’unité, donne les deux arrondis justifiés et distingue estimation et compte exact.",
+      "correction": "582 → 580 et 600. 645 → 650 et 600. 1 349 → 1 300, 1 350 et 1 351 → 1 400. Attendu au transfert · 1 760 (4 contre 6), 1 800 (36 contre 64). Centaine pour un aperçu, nombre exact pour préparer une étiquette par unité.",
+      "question": {
+        "enonce": "À quelle centaine arrondit-on 1 650?",
+        "choix": [
+          "1 650",
+          "1 700",
+          "1 600"
+        ],
+        "reponse": 1,
+        "explication": "Les deux repères sont à la même distance. Dans cette convention on retient le repère supérieur."
+      },
+      "sources": [
+        "qc-pri-ma-005"
+      ],
+      "repere": "M01 · Arrondis et estimation, PDA p. 5–6"
+    },
+    {
+      "id": "mesurer-longueurs",
+      "titre": "Estimer et mesurer une longueur",
+      "objectif": "Choisir l’unité et lire une règle commençant à zéro ou après zéro",
+      "duree": 45,
+      "materiel": [
+        "règle graduée",
+        "ruban métrique",
+        "bandelettes de papier"
+      ],
+      "modelage": "Une bande couvre l’intervalle de 2 cm à 10 cm. La longueur est 8 cm, car elle occupe huit intervalles de 1 cm. Je peux vérifier en replaçant son début sur 0. Un millimètre affine la mesure d’un petit objet.",
+      "pratique": "Trouve la longueur d’un ruban de 3 cm à 12 cm et d’un autre de 4 cm à 8 cm. Choisis l’unité d’une cour, de la largeur d’un cahier et de l’épaisseur d’un carton. Estime puis mesure un côté de la table.",
+      "transfert": "Une bande commence à 2 cm et finit à 9 cm 4 mm. Écris sa longueur en centimètres et millimètres. Explique pourquoi tu soustrais 2 cm, puis indique l’unité qui te permet de donner le détail.",
+      "critere": "Lit les graduations, calcule 7 cm 4 mm, explique l’écart entre les repères et conserve les unités.",
+      "correction": "Rubans 9 et 4 cm. Mètre, centimètre, millimètre. Comparer la mesure réelle à l’estimation. Attendu au transfert · 9 cm 4 mm − 2 cm = 7 cm 4 mm, soit 74 mm.",
+      "question": {
+        "enonce": "Quel outil convient pour mesurer la longueur d’un bureau?",
+        "choix": [
+          "Un ruban métrique",
+          "Une balance",
+          "Un thermomètre"
+        ],
+        "reponse": 0,
+        "explication": "Le ruban métrique mesure les longueurs et ses graduations permettent de préciser l’unité."
+      },
+      "sources": [
+        "qc-pri-ma-025",
+        "qc-pri-ma-005"
+      ],
+      "repere": "M11 · Longueurs, PDA p. 17"
+    },
+    {
+      "id": "mesures-instruments",
+      "titre": "Masse, capacité, durée et température",
+      "objectif": "Lire plusieurs instruments et garder la bonne unité",
+      "duree": 50,
+      "materiel": [
+        "balance de cuisine ou relevés écrits",
+        "verre gradué ou dessins",
+        "horloge en papier",
+        "thermomètre d’ambiance"
+      ],
+      "modelage": "Un verre gradué indique 250 mL, donc j’annonce une capacité ou un volume de liquide. Une balance indique 250 g pour un sachet. Le nombre est le même mais la grandeur et l’unité changent. Entre 9 h 35 et 10 h 05, je compte 25 min puis 5 min, soit 30 min.",
+      "pratique": "Associe 600 g à la masse et 400 mL au volume d’eau en indiquant l’outil. Lis 16 °C puis 21 °C sur deux graduations préparées. Indique l’écart. Joue le trajet de 10 h 50 à 11 h 15 avec l’horloge.",
+      "transfert": "Un atelier commence à 13 h 40 et finit à 14 h 10. Une tasse contient 200 mL d’eau, le sachet pèse 350 g et la salle est à 22 °C. Prépare un mini tableau avec grandeur, instrument et mesure pour les quatre observations.",
+      "critere": "Calcule la durée, différencie les grandeurs, associe chaque instrument et note les unités correctes.",
+      "correction": "Balance et verre gradué. Écart 5 °C. Durée 25 min. Attendu au transfert · durée 30 min par horloge, 200 mL au verre gradué, 350 g à la balance, 22 °C au thermomètre.",
+      "question": {
+        "enonce": "Une activité de 14 h 45 à 15 h 10 dure combien de temps?",
+        "choix": [
+          "15 min",
+          "25 min",
+          "35 min"
+        ],
+        "reponse": 1,
+        "explication": "De 14 h 45 à 15 h, il y a 15 min. Ajoute 10 min après 15 h."
+      },
+      "sources": [
+        "qc-pri-ma-025",
+        "qc-pri-ma-026"
+      ],
+      "repere": "M12 · Masse, capacité, temps et température, PDA p. 18–19"
+    }
+  ],
+  "qc-pri-ma-008": [
+    {
+      "id": "groupes-egaux",
+      "titre": "Voir les groupes et les rangées",
+      "objectif": "Relier une situation à une addition répétée et à un produit",
+      "duree": 45,
+      "materiel": [
+        "jetons",
+        "papier quadrillé"
+      ],
+      "modelage": "Trois plateaux avec quatre jetons chacun donnent 4 + 4 + 4 = 12. Je note 3 × 4 = 12 avec la convention « nombre de groupes × taille d’un groupe ». En tournant la grille, je vois 4 × 3 et le même total.",
+      "pratique": "Représente 2 groupes de 7, puis 5 groupes de 3. Trace un rectangle de 4 rangées de 6 et tourne-le. Écris les nombres que représentent les facteurs et le produit.",
+      "transfert": "Il y a 6 bacs de 4 semis. Dessine un quadrillage, écris l’addition et le produit, puis montre un arrangement différent ayant autant de semis.",
+      "critere": "Dessine les 6 rangées de 4, fait correspondre addition et multiplication et justifie un autre arrangement.",
+      "correction": "14, 15 et 24. Le quadrillage tourné comporte 6 rangées de 4. Attendu au transfert · 4 + 4 + 4 + 4 + 4 + 4 = 24 et 6 × 4 = 24. 4 × 6 ou 3 × 8 conviennent.",
+      "question": {
+        "enonce": "Quel produit représente cinq rangées de six plantes?",
+        "choix": [
+          "5 + 6",
+          "5 × 6",
+          "6 × 6"
+        ],
+        "reponse": 1,
+        "explication": "Il y a cinq groupes de six et non cinq plantes plus six."
+      },
+      "sources": [
+        "qc-pri-ma-008"
+      ],
+      "repere": "M04 · Sens de la multiplication, PDA p. 9 et 11–12"
+    },
+    {
+      "id": "familles-multiplicatives",
+      "titre": "Construire les familles de multiplications",
+      "objectif": "Déduire des faits à partir de 0, 1, 2, 5 et 10",
+      "duree": 45,
+      "materiel": [
+        "quadrillage",
+        "cartes de facteurs de 0 à 10"
+      ],
+      "modelage": "Je connais 5 × 7 = 35. Pour 6 × 7, j’ajoute une rangée de 7 — 35 + 7 = 42. Pour 4 × 7, j’enlève une rangée — 35 − 7 = 28. Doubler deux fois permet aussi de retrouver 4 × 7.",
+      "pratique": "Construis 3 × 8 à partir de 2 × 8 et 8. Trouve 9 × 6 avec 10 × 6 − 6 et 8 × 4 en doublant 4 × 4. Modélise enfin 0 × 5 et 1 × 5.",
+      "transfert": "Prépare une fiche avec 7 × 4, 8 × 4 et 9 × 4. Pars d’un fait facile, trace ou décris les rangées, puis explique ce qui change d’un produit à l’autre.",
+      "critere": "Trouve 28, 32 et 36, montre un fait d’appui et relie l’augmentation de 4 à une rangée.",
+      "correction": "3 × 8 = 24. 9 × 6 = 54. 8 × 4 = 32. 0, 5. Attendu au transfert · 7 × 4 = 28, 8 × 4 = 32, 9 × 4 = 36. Partir de 10 × 4 = 40 et retirer 4 par rangée.",
+      "question": {
+        "enonce": "Quel calcul peut représenter 9 × 7?",
+        "choix": [
+          "10 × 7 − 7",
+          "10 × 7 − 1",
+          "9 + 7"
+        ],
+        "reponse": 0,
+        "explication": "Neuf rangées de sept, c’est dix rangées de sept auxquelles on enlève une rangée de sept."
+      },
+      "sources": [
+        "qc-pri-ma-008",
+        "qc-pri-ma-010"
+      ],
+      "repere": "M04 · Faits multiplicatifs, PDA p. 11–12"
+    },
+    {
+      "id": "distributivite-produit",
+      "titre": "Décomposer un facteur",
+      "objectif": "Calculer un produit plus grand en découpant le rectangle",
+      "duree": 45,
+      "materiel": [
+        "jetons",
+        "grille de valeur de position"
+      ],
+      "modelage": "Pour 4 × 23, chaque groupe de 23 contient 2 dizaines et 3 unités. Quatre fois ces deux parties donnent 80 et 12. Je réunis les deux produits — 92.",
+      "pratique": "Décompose 3 × 26, 5 × 32 et 6 × 42 en dizaines et unités. Trace une grille pour un de ces calculs et vérifie par addition répétée.",
+      "transfert": "Une classe a 7 équipes de même taille. Chaque équipe doit préparer 24 cartes. Calcule le total avec un rectangle partagé et explique les deux sous-produits.",
+      "critere": "Donne 168 et explique 7 × 20 et 7 × 4 à partir des cartes par équipe.",
+      "correction": "78, 160, 252. Attendu au transfert · 7 × 20 = 140 et 7 × 4 = 28. Réunion 168 cartes.",
+      "question": {
+        "enonce": "Que vaut 6 × 27?",
+        "choix": [
+          "132",
+          "162",
+          "420"
+        ],
+        "reponse": 1,
+        "explication": "Six fois 20 font 120 et six fois 7 font 42. Le total est 162."
+      },
+      "sources": [
+        "qc-pri-ma-008",
+        "qc-pri-ma-011"
+      ],
+      "repere": "M04 · Procédés personnels, PDA p. 11–12"
+    },
+    {
+      "id": "combinaisons-et-comparaison",
+      "titre": "Organiser les choix et comparer",
+      "objectif": "Reconnaître deux autres situations multiplicatives",
+      "duree": 45,
+      "materiel": [
+        "cartes couleurs et formes",
+        "tableau à double entrée"
+      ],
+      "modelage": "Avec 3 couleurs et 2 formes, je place une couleur par ligne et une forme par colonne. Chaque case représente un seul choix — 3 × 2 = 6 combinaisons. Avec 3 cartes chez Lila et quatre fois autant chez Tao, 4 × 3 = 12.",
+      "pratique": "Dessine le tableau de 2 animaux et 4 couleurs. Fais un dessin en barres pour 5 plants chez Mila et trois fois autant chez Noé. Pour 4 × 7, trouve un exemple de groupes et un exemple de combinaisons.",
+      "transfert": "Une plaque se commande avec 4 fonds et 3 symboles. Montre toutes les possibilités dans un tableau. Lina choisit ensuite 5 plaques et Jo en choisit deux fois autant. Calcule les deux réponses et explique les différences entre les situations.",
+      "critere": "Compte 12 choix uniques et 10 plaques pour Jo, distingue choix possibles et nombre d’objets.",
+      "correction": "8 choix. 15 plants. Exemples · 4 boîtes de 7 cartes et 4 couleurs avec 7 formes. Attendu au transfert · 4 × 3 = 12 choix. 2 × 5 = 10 plaques pour Jo.",
+      "question": {
+        "enonce": "Combien de façons de choisir une seule des 3 tailles et un seul des 4 motifs?",
+        "choix": [
+          "7",
+          "9",
+          "12"
+        ],
+        "reponse": 2,
+        "explication": "Chaque taille convient à quatre motifs. Trois groupes de quatre choix donnent douze possibilités."
+      },
+      "sources": [
+        "qc-pri-ma-020",
+        "qc-pri-ma-008"
+      ],
+      "repere": "M04 · Situations multiplicatives, PDA p. 9–10"
+    }
+  ],
+  "qc-pri-ma-009": [
+    {
+      "id": "partage-groupement",
+      "titre": "Distinguer deux sens de la division",
+      "objectif": "Identifier ce qui est connu et ce que l’on cherche",
+      "duree": 45,
+      "materiel": [
+        "jetons",
+        "coupelles",
+        "papier"
+      ],
+      "modelage": "Partager 24 graines entre 6 pots — je connais le nombre de pots et je cherche 4 graines par pot. Mettre 24 graines par paquets de 4 — je connais la taille du paquet et je trouve 6 paquets. Les deux calculs décrivent des groupements différents de la même collection de 24 graines.",
+      "pratique": "Partage 18 jetons entre 3 élèves. Prépare ensuite des groupes de 3 avec les mêmes 18 jetons. Répète sur 28 jetons, d’abord avec 4 groupes puis avec 4 jetons par groupe.",
+      "transfert": "Avec 32 cartons, invente et résous deux problèmes. Dans l’un, 8 bacs reçoivent autant de cartons. Dans l’autre, chaque bac doit contenir 8 cartons. Nomme l’unité de chaque réponse.",
+      "critere": "Distingue le nombre de bacs et la quantité par bac. Donne 4 cartons par bac, puis 4 bacs. Représente les données dans chaque cas.",
+      "correction": "18 ÷ 3 = 6 jetons par élève ou 6 groupes. 28 ÷ 4 = 7 par groupe ou 7 groupes. Attendu au transfert · 32 ÷ 8 = 4, avec unités et dessins différents.",
+      "question": {
+        "enonce": "Dans 35 pommes réparties en sacs de 5, que représente 35 ÷ 5?",
+        "choix": [
+          "Le nombre de pommes par sac",
+          "Le nombre de sacs",
+          "Le nombre de pommes qui restent"
+        ],
+        "reponse": 1,
+        "explication": "On connaît les 5 pommes par sac. Le quotient donne les 7 sacs."
+      },
+      "sources": [
+        "qc-pri-ma-009"
+      ],
+      "repere": "M04 · Partage et groupement, PDA p. 9 et 11–12"
+    },
+    {
+      "id": "inverse",
+      "titre": "Chercher le facteur manquant",
+      "objectif": "Utiliser un produit connu pour trouver un quotient",
+      "duree": 40,
+      "materiel": [
+        "cartes de calcul",
+        "quadrillage"
+      ],
+      "modelage": "Si 7 × 4 = 28, un rectangle de 28 cases peut être découpé en 7 rangées de 4 ou 4 rangées de 7. Je m’en sers pour 28 ÷ 7 = 4 et 28 ÷ 4 = 7.",
+      "pratique": "Fabrique les deux divisions associées à 5 × 6 = 30 et 8 × 3 = 24. Puis complète 7 × □ = 42 et contrôle ta réponse en partageant 42 en 7 groupes.",
+      "transfert": "Avec les nombres 6, 8 et 48, écris deux multiplications et deux divisions correctes. Dessine les rangées et utilise une relation pour résoudre 48 ÷ 6 en expliquant ce que donnerait le partage.",
+      "critere": "Écrit les quatre égalités, représente les 48 éléments et relie la division au produit.",
+      "correction": "30 ÷ 5 = 6. 30 ÷ 6 = 5. 24 ÷ 8 = 3. 24 ÷ 3 = 8. Le facteur manquant est 6. Attendu au transfert · 6 × 8 = 8 × 6 = 48, 48 ÷ 6 = 8 et 48 ÷ 8 = 6. Partager en 6 donne 8 par groupe.",
+      "question": {
+        "enonce": "Lequel complète 9 × □ = 54?",
+        "choix": [
+          "5",
+          "7",
+          "6"
+        ],
+        "reponse": 2,
+        "explication": "Six fois neuf font 54. On le vérifie aussi avec 54 ÷ 9 = 6."
+      },
+      "sources": [
+        "qc-pri-ma-009",
+        "qc-pri-ma-018"
+      ],
+      "repere": "M04 et M05 · Opérations inverses, PDA p. 9 et 12"
+    },
+    {
+      "id": "reste",
+      "titre": "Donner un sens au reste",
+      "objectif": "Choisir quoi faire des éléments non groupés",
+      "duree": 45,
+      "materiel": [
+        "jetons",
+        "coupelles",
+        "micro-monde division ou dessin"
+      ],
+      "modelage": "Vingt-neuf semis en bacs de 6 donnent 4 bacs pleins et 5 semis. Pour transporter tous les semis, j’utilise 5 bacs. Pour distribuer des bacs pleins seulement, j’en annonce 4. Le reste 5 est inférieur à 6.",
+      "pratique": "Modélise 23 objets par groupes de 4, puis 37 par groupes de 8. Dis combien de boîtes pleines et combien de boîtes il faut au total. Vérifie avec produit et addition.",
+      "transfert": "On range 46 semences dans des enveloppes de 7. Donne les enveloppes pleines, le nombre de semences restantes et le nombre d’enveloppes à préparer pour tout ranger. Justifie ton choix.",
+      "critere": "Donne 6 pleines, 4 restantes et 7 enveloppes au total. Vérifie 6 × 7 + 4 = 46 et interprète.",
+      "correction": "23 = 5 × 4 + 3 (5 pleines, 6 au total). 37 = 4 × 8 + 5 (4 pleines, 5 au total). Attendu au transfert · 46 = 42 + 4, prévoir une enveloppe supplémentaire pour les 4.",
+      "question": {
+        "enonce": "Trente et un objets vont dans des boîtes d’au plus 6 objets. Combien de boîtes faut-il?",
+        "choix": [
+          "6 boîtes",
+          "5 boîtes",
+          "1 boîte"
+        ],
+        "reponse": 0,
+        "explication": "Cinq boîtes pleines contiennent 30 objets. Il faut une sixième boîte pour l’objet restant."
+      },
+      "sources": [
+        "qc-pri-ma-009"
+      ],
+      "repere": "M04 · Division avec reste, PDA p. 11–12"
+    },
+    {
+      "id": "quotients-decomposes",
+      "titre": "Partager par paquets de dizaines",
+      "objectif": "Utiliser un procédé écrit personnel pour diviser",
+      "duree": 45,
+      "materiel": [
+        "blocs de base dix",
+        "tableau dizaines et unités"
+      ],
+      "modelage": "Pour partager 84 en 4 groupes, je distribue les 8 dizaines — 2 dizaines par groupe. Je partage ensuite les 4 unités — 1 par groupe. Chaque groupe reçoit 21. Pour 72 ÷ 4, j’échange 3 dizaines contre 30 unités après avoir donné une dizaine à chaque groupe.",
+      "pratique": "Place 96 en 3 groupes puis 68 en 4 groupes. Écris la décomposition utilisée et vérifie par la multiplication. Refais 72 ÷ 4 en dessinant l’échange.",
+      "transfert": "Une réserve compte 156 autocollants, à répartir également dans 3 pochettes. Choisis une décomposition de 156 en paquets faciles à partager puis calcule et vérifie le nombre dans chaque pochette.",
+      "critere": "Obtient 52, explique une décomposition et vérifie par 3 × 52 = 156.",
+      "correction": "96 ÷ 3 = 32. 68 ÷ 4 = 17. 72 ÷ 4 = 18. Attendu au transfert · 150 ÷ 3 = 50 et 6 ÷ 3 = 2, donc 52. Ou échange du matériel de base dix.",
+      "question": {
+        "enonce": "Quelle décomposition aide à partager 108 en 3 groupes?",
+        "choix": [
+          "100 et 8, sans échange",
+          "90 et 18",
+          "97 et 11"
+        ],
+        "reponse": 1,
+        "explication": "90 et 18 sont tous les deux faciles à partager en trois — 30 + 6 = 36."
+      },
+      "sources": [
+        "qc-pri-ma-009",
+        "qc-pri-ma-011"
+      ],
+      "repere": "M04 · Procédés de division, PDA p. 11–12"
+    }
+  ],
+  "qc-pri-ma-010": [
+    {
+      "id": "doubles",
+      "titre": "Retrouver les doubles et presque-doubles",
+      "objectif": "Construire les familles avec deux nombres presque égaux",
+      "duree": 40,
+      "materiel": [
+        "dix jetons de deux couleurs",
+        "cartes de faits"
+      ],
+      "modelage": "Je vois 7 + 7 = 14 en faisant deux rangées de sept. 7 + 8 est un de plus, donc 15, et 14 − 7 revient à retrouver le doublon. La différence entre les deux rangées me donne un appui.",
+      "pratique": "Construis les doubles de 0 à 10 avec deux rangées. Vérifie 5 + 6, 8 + 9 et 9 + 10 en ajoutant un au double. Retourne chaque carte de double pour écrire une soustraction associée.",
+      "transfert": "Calcule 6 + 7, 9 + 9 et 17 − 8. Donne la famille de 8 et 9 avec l’addition et les deux soustractions. Explique quel double t’a aidé.",
+      "critere": "Donne 13, 18, 9 et relie 8 + 9 = 17 à 17 − 8 = 9 et 17 − 9 = 8. Nomme un double utile.",
+      "correction": "Doubles de 0 à 20 par bonds de 2. 5 + 6 = 11. 8 + 9 = 17. 9 + 10 = 19. Attendu au transfert · 13, 18, 9. 8 + 8 = 16 puis +1 aide pour 17.",
+      "question": {
+        "enonce": "Quel double aide le plus directement à calculer 9 + 8?",
+        "choix": [
+          "8 + 8",
+          "6 + 6",
+          "10 + 10"
+        ],
+        "reponse": 0,
+        "explication": "9 + 8 vaut 8 + 8 puis une unité de plus, soit 17."
+      },
+      "sources": [
+        "qc-pri-ma-006",
+        "qc-pri-ma-010"
+      ],
+      "repere": "M03 · Faits additifs et stratégie des doubles, PDA p. 11"
+    },
+    {
+      "id": "complements-dix",
+      "titre": "Passer par dix",
+      "objectif": "Utiliser les compléments à dix pour additionner ou soustraire",
+      "duree": 40,
+      "materiel": [
+        "deux cadres de dix cases",
+        "jetons"
+      ],
+      "modelage": "Pour 8 + 6, je déplace 2 jetons du deuxième cadre pour remplir le premier. Puis je vois 10 + 4 = 14. Pour 14 − 6, le même dessin se lit en sens inverse.",
+      "pratique": "Remplis un cadre à partir de 0, 4, 7 et 10. Modélise 9 + 4, 7 + 6 et 16 − 9. Dis à voix haute « je complète avec …, il reste … ».",
+      "transfert": "Calcule mentalement 9 + 7, 8 + 5 et 15 − 7. Dessine un cadre pour une réponse, puis justifie une autre par un fait inverse sans dessin.",
+      "critere": "Donne 16, 13 et 8 et montre correctement le passage par dix ainsi qu’une relation inverse.",
+      "correction": "Compléments 10, 6, 3, 0. Totaux 13 et 13. 16 − 9 = 7. Attendu au transfert · 16, 13, 8. Exemple · 15 − 7 = 8 parce que 7 + 8 = 15.",
+      "question": {
+        "enonce": "Pour faire 8 + 7 en passant par 10, comment partager le 7?",
+        "choix": [
+          "En 3 et 4",
+          "En 2 et 5",
+          "En 1 et 6"
+        ],
+        "reponse": 1,
+        "explication": "On donne 2 au 8 pour obtenir 10. Il reste 5."
+      },
+      "sources": [
+        "qc-pri-ma-006",
+        "qc-pri-ma-007"
+      ],
+      "repere": "M03 · Compléments à dix, PDA p. 11"
+    },
+    {
+      "id": "table-faits",
+      "titre": "Automatiser tous les faits additifs",
+      "objectif": "Repérer les familles de 0 + 0 à 10 + 10 et leurs soustractions",
+      "duree": 45,
+      "materiel": [
+        "grille 11 × 11",
+        "cartes vierges"
+      ],
+      "modelage": "Je place 0 à 10 en haut et à gauche de la grille. La case (6, 9) donne 15. La case (9, 6) donne le même total. La famille s’écrit 6 + 9 = 15, 9 + 6 = 15, 15 − 6 = 9, 15 − 9 = 6. Une famille à deux nombres égaux n’a que deux écritures distinctes.",
+      "pratique": "Construis la grille entière 0 à 10 en plusieurs courts passages — d’abord 0, 1, les doubles et les sommes 10, ensuite les presque-doubles et le passage par 10, puis toutes les cases restantes. Fais des cartes de chaque famille. En duo, brasse les cartes et garde à part les faits que tu dois retrouver par une stratégie.",
+      "transfert": "Sans regarder la grille, note les 8 réponses à 0 + 8, 10 + 10, 2 + 9, 5 + 7, 16 − 7, 14 − 5, 11 − 3, 19 − 9. Pour deux faits hésitants, écris une stratégie et vérifie avec la grille après ton essai.",
+      "critere": "Donne les réponses, corrige les hésitations avec une stratégie juste et repère les cartes à reprendre lors d’une reprise ultérieure.",
+      "correction": "8, 20, 11, 12, 9, 9, 8, 10. Exemples de stratégies · 2 + 9 = 10 + 1. 16 − 7 car 7 + 9 = 16. Reprendre les familles non stabilisées en variant le sens du calcul.",
+      "question": {
+        "enonce": "Quelle soustraction fait partie de la famille de 8 + 6?",
+        "choix": [
+          "8 − 6 = 2",
+          "14 − 8 = 6",
+          "14 − 8 = 8"
+        ],
+        "reponse": 1,
+        "explication": "Huit et six font quatorze. Retirer huit laisse six."
+      },
+      "sources": [
+        "qc-pri-ma-006",
+        "qc-pri-ma-007",
+        "qc-pri-ma-010"
+      ],
+      "repere": "M03 · Répertoire additif complet, PDA p. 11"
+    },
+    {
+      "id": "compenser",
+      "titre": "Calculer par compensation",
+      "objectif": "Choisir un ajustement qui conserve le résultat",
+      "duree": 45,
+      "materiel": [
+        "droite numérique",
+        "tableau dizaines et unités"
+      ],
+      "modelage": "48 + 27 se transforme en 50 + 25 — on déplace 2 du deuxième terme vers le premier. Pour 81 − 39, j’ajoute 1 aux deux termes — 82 − 40. La distance entre les nombres ne change pas.",
+      "pratique": "Calcule 57 + 28 en déplaçant 3, 68 + 17 en déplaçant 2, puis 93 − 48 en ajoutant 2 aux deux termes. Compare chaque méthode à une décomposition en dizaines.",
+      "transfert": "Calcule 198 + 35 et 112 − 58 par compensation. Fais une ligne d’égalités et explique pourquoi les ajustements diffèrent entre l’addition et la soustraction.",
+      "critere": "Donne 233 et 54, utilise des ajustements cohérents et explique conservation du total ou de la différence.",
+      "correction": "57 + 28 = 60 + 25 = 85. 68 + 17 = 70 + 15 = 85. 93 − 48 = 95 − 50 = 45. Attendu au transfert · 200 + 33 = 233. 114 − 60 = 54.",
+      "question": {
+        "enonce": "Quelle égalité conserve la somme de 49 + 18?",
+        "choix": [
+          "50 + 18",
+          "50 + 19",
+          "50 + 17"
+        ],
+        "reponse": 2,
+        "explication": "L’unité ajoutée à 49 est retirée à 18. Le total reste 67."
+      },
+      "sources": [
+        "qc-pri-ma-010"
+      ],
+      "repere": "M03 et M05 · Stratégies et égalités, PDA p. 11–12"
+    },
+    {
+      "id": "paquets-proprietes",
+      "titre": "Regrouper les termes et reconnaître les propriétés",
+      "objectif": "Choisir des regroupements et classer des petits naturels",
+      "duree": 45,
+      "materiel": [
+        "cartes de nombres",
+        "jetons"
+      ],
+      "modelage": "Dans 28 + 17 + 12, j’échange l’ordre de 17 et 12 puis je regroupe 28 et 12 pour obtenir 40 + 17 = 57. Avec des jetons, 9 forme un carré 3 × 3. 10 a deux rangées de 5 et 7 ne forme qu’une rangée ou colonne entière.",
+      "pratique": "Trouve des groupes utiles dans 25 + 19 + 15 et dans 36 + 24 + 17. Avec au plus 16 jetons, représente 4, 7, 12 et 16 en rectangles, puis indique quels nombres ont un arrangement carré.",
+      "transfert": "Explique comment faire 17 + 36 + 13 mentalement. Montre tous les rectangles de 12 cases en ne comptant les rotations qu’une fois. Indique si 12 est pair et s’il peut former un carré entier.",
+      "critere": "Regroupe correctement pour 66. Recense 1 × 12, 2 × 6, 3 × 4, reconnaît la parité et explique l’absence de carré.",
+      "correction": "59 et 77. Carrés · 4 = 2 × 2 et 16 = 4 × 4. 7 a seulement 1 × 7, 12 a d’autres rectangles. Attendu au transfert · (17 + 13) + 36 = 66. Trois rectangles. 12 pair, aucun carré de 12.",
+      "question": {
+        "enonce": "Quel nombre permet un carré de 4 rangées et autant de colonnes?",
+        "choix": [
+          "8",
+          "12",
+          "16"
+        ],
+        "reponse": 2,
+        "explication": "Quatre rangées de quatre contiennent seize cases."
+      },
+      "sources": [
+        "qc-pri-ma-004",
+        "qc-pri-ma-008",
+        "qc-pri-ma-010"
+      ],
+      "repere": "M02 et M05 · Propriétés et regroupements, PDA p. 6 et 12"
+    }
+  ],
+  "qc-pri-ma-012": [
+    {
+      "id": "partager-unite",
+      "titre": "Partager un même tout",
+      "objectif": "Nommer des fractions de bandes et de surfaces",
+      "duree": 45,
+      "materiel": [
+        "bandes de papier identiques",
+        "quadrillage"
+      ],
+      "modelage": "Je plie une bande en 4 parts égales. Si j’en colorie 3, j’écris 3/4. Le 4 compte le nombre de parts égales dans la bande entière et le 3 celui des parts coloriées. Quatre morceaux de tailles différentes ne conviennent pas.",
+      "pratique": "Plie une bande en 2 puis chaque moitié en 2. Montre 1/2, 1/4 et 3/4. Dessine 2/3 d’un rectangle à six cases et explique pourquoi deux cases ne suffisent pas si chaque tiers contient deux cases.",
+      "transfert": "Dessine deux rectangles identiques de 12 cases. Partage le premier en 3 groupes égaux pour montrer 2/3 et le second en 4 groupes égaux pour montrer 3/4. Explique pourquoi les groupes n’ont pas le même nombre de cases.",
+      "critere": "Prend des touts identiques, forme des groupes égaux de taille correcte, colorie 8 puis 9 cases et explique les dénominateurs.",
+      "correction": "1/2 = deux des quatre plis. 1/4 = un. 3/4 = trois. 2/3 de 6 cases = 4. Attendu au transfert · 4 cases par tiers et 3 par quart.",
+      "question": {
+        "enonce": "Une bande de 8 cases représente une unité. Combien de cases faut-il colorier pour montrer 3/4?",
+        "choix": [
+          "3",
+          "6",
+          "4"
+        ],
+        "reponse": 1,
+        "explication": "Chaque quart contient deux cases. Trois quarts contiennent six cases."
+      },
+      "sources": [
+        "qc-pri-ma-012"
+      ],
+      "repere": "M06 · Fractions d’un tout, PDA p. 6–7"
+    },
+    {
+      "id": "collections-reperes",
+      "titre": "Relier une collection à la demi-droite",
+      "objectif": "Représenter une fraction dans une collection et la situer",
+      "duree": 45,
+      "materiel": [
+        "douze jetons",
+        "deux bandes égales",
+        "droite graduée"
+      ],
+      "modelage": "Une collection de 12 graines partagée en 4 groupes égaux contient 3 graines par groupe. Deux groupes font 2/4 de la collection. Sur la droite allant de 0 à 1, 2/4 est au point 1/2 parce que deux quarts remplissent une moitié.",
+      "pratique": "Avec 12 jetons, représente 1/3 puis 2/3 et marque-les sur une droite. Plie une bande pour montrer 1/2, puis superpose une bande identique marquée à 3/6. Compare 1/4 à 1/2 par superposition.",
+      "transfert": "Sur une droite de 0 à 1, place 1/4, 2/4, 3/4 et indique le point 1/2. Dans une collection de 16 jetons, représente 2/4 et explique pourquoi c’est la moitié.",
+      "critere": "Place les repères dans l’ordre, superpose 2/4 et 1/2 et représente 8 jetons sur 16.",
+      "correction": "1/3 de 12 = 4, 2/3 de 12 = 8. 1/2 et 3/6 coïncident. 1/4 est avant 1/2. Attendu au transfert · 2/4 = 1/2 est le milieu et représente deux groupes de 4, soit 8 jetons.",
+      "question": {
+        "enonce": "Où place-t-on 3/4 sur la droite de 0 à 1?",
+        "choix": [
+          "Entre 1/2 et 1",
+          "Entre 0 et 1/2",
+          "Sur 1/2"
+        ],
+        "reponse": 0,
+        "explication": "Deux quarts mènent à la moitié. Un quart de plus place 3/4 entre 1/2 et 1."
+      },
+      "sources": [
+        "qc-pri-ma-012",
+        "qc-pri-ma-013"
+      ],
+      "repere": "M06 · Fraction de collection, repères et équivalence, PDA p. 6–7 et 12"
+    },
+    {
+      "id": "dixiemes-centiemes",
+      "titre": "Des fractions à l’écriture décimale",
+      "objectif": "Relier unités, dixièmes et centièmes",
+      "duree": 45,
+      "materiel": [
+        "grilles de cent cases",
+        "crayons de couleur"
+      ],
+      "modelage": "Une grille entière de 100 cases vaut 1. Une colonne de 10 cases vaut 1/10 ou 0,1. Une case vaut 1/100 ou 0,01. Deux colonnes et sept cases valent 27/100, soit 0,27.",
+      "pratique": "Représente 0,4, 0,09 et 0,34 dans trois grilles. Écris chacun en centièmes et décompose 0,34 en dixièmes et centièmes. Relie 1/2 à une écriture décimale avec une demi-grille.",
+      "transfert": "Montre 1,36 avec une grille entière et une grille partielle. Écris sa décomposition avec des mots et explique la valeur du 3 et du 6.",
+      "critere": "Utilise 1 grille et 36 cases, repère 3 dixièmes et 6 centièmes et fixe la valeur de l’unité.",
+      "correction": "40/100, 9/100, 34/100 = 3/10 + 4/100. 1/2 = 50/100 = 0,50. Attendu au transfert · 1 + 0,30 + 0,06 ou une unité, trois dixièmes et six centièmes.",
+      "question": {
+        "enonce": "Quelle écriture représente 6 centièmes?",
+        "choix": [
+          "0,6",
+          "0,06",
+          "6,0"
+        ],
+        "reponse": 1,
+        "explication": "Le deuxième rang après la virgule est celui des centièmes."
+      },
+      "sources": [
+        "qc-pri-ma-012",
+        "qc-pri-ma-015"
+      ],
+      "repere": "M07 · Représenter les décimaux, PDA p. 7 et 10"
+    },
+    {
+      "id": "comparer-decimaux",
+      "titre": "Comparer des décimaux",
+      "objectif": "Aligner les rangs et situer des décimaux sur une droite",
+      "duree": 45,
+      "materiel": [
+        "grille de cent cases",
+        "droite de 0 à 2 indiquant dixièmes"
+      ],
+      "modelage": "Pour comparer 0,6 et 0,57, je transforme les six dixièmes en 60 centièmes. 60 centièmes sont plus grands que 57 centièmes. Sur la droite, 0,57 vient avant 0,60.",
+      "pratique": "Compare 0,4 et 0,38, puis 1,02 et 1,2. Place 0,25, 0,5 et 0,75 sur 0 à 1 en utilisant les repères de quart et de moitié.",
+      "transfert": "Classe 0,43, 0,7, 0,39 et 0,65. Indique entre quels dixièmes voisins se trouve 0,65 et explique par un dessin pourquoi 0,7 > 0,65.",
+      "critere": "Ordonne, encadre 0,65 et justifie par conversion en centièmes ou dessin à unité commune.",
+      "correction": "0,4 > 0,38 et 1,02 < 1,2. Les points 0,25 et 0,75 sont au quart et aux trois quarts. Attendu au transfert · 0,39 < 0,43 < 0,65 < 0,7. 0,6 < 0,65 < 0,7. 70 > 65 centièmes.",
+      "question": {
+        "enonce": "Quel nombre a la même valeur que 0,8?",
+        "choix": [
+          "0,08",
+          "0,80",
+          "8,00"
+        ],
+        "reponse": 1,
+        "explication": "Huit dixièmes représentent quatre-vingts centièmes."
+      },
+      "sources": [
+        "qc-pri-ma-015",
+        "qc-pri-ma-016"
+      ],
+      "repere": "M07 · Ordre et repères décimaux, PDA p. 7"
+    },
+    {
+      "id": "calculs-decimaux",
+      "titre": "Additionner ou soustraire avec la virgule",
+      "objectif": "Estimer puis calculer sur les unités, dixièmes et centièmes",
+      "duree": 45,
+      "materiel": [
+        "tableau de valeur de position",
+        "grille de cent cases"
+      ],
+      "modelage": "Pour 1,35 + 0,7, je transforme 0,7 en 0,70 et j’aligne les rangs. 3 dixièmes + 7 dixièmes font une unité. Avec les centièmes, j’obtiens 2,05. L’estimation annonce un résultat autour de 2.",
+      "pratique": "Calcule 0,25 + 0,6, 1,2 + 0,95 et 2,0 − 0,75. Avant chaque calcul, prédis si le résultat est au-dessus ou au-dessous de 1 ou de 2. Vérifie un calcul par addition inverse.",
+      "transfert": "Une corde mesure 2,35 m. On en coupe 0,8 m. Donne une estimation de ce qui reste, puis pose le calcul et vérifie en recomposant la longueur entière.",
+      "critere": "Estime autour de 1,5 m, trouve 1,55 m, aligne les rangs et vérifie avec l’addition.",
+      "correction": "0,85 est sous 1. 2,15 est au-dessus de 2. 1,25 est entre 1 et 2. Attendu au transfert · 2,35 − 0,80 = 1,55 m. 1,55 + 0,80 = 2,35.",
+      "question": {
+        "enonce": "Que vaut 1,43 + 0,5?",
+        "choix": [
+          "1,48",
+          "6,43",
+          "1,93"
+        ],
+        "reponse": 2,
+        "explication": "Qui dit 0,5 dit cinq dixièmes, ou cinquante centièmes. Cent quarante-trois plus cinquante centièmes donnent 1,93."
+      },
+      "sources": [
+        "qc-pri-ma-016"
+      ],
+      "repere": "M07 · Calculs décimaux, PDA p. 10 et 13"
+    }
+  ],
+  "qc-pri-ma-018": [
+    {
+      "id": "egalites-equilibre",
+      "titre": "Lire les deux côtés de l’égalité",
+      "objectif": "Compléter des égalités additives ou multiplicatives",
+      "duree": 40,
+      "materiel": [
+        "dessins de balance",
+        "jetons",
+        "cartes d’opérations"
+      ],
+      "modelage": "Dans 8 + 4 = 7 + 5, les deux côtés font 12. Pour 32 = 4 × □, je cherche le nombre répété quatre fois et j’obtiens 8. Le signe égal annonce la même valeur des deux côtés.",
+      "pratique": "Complète 17 + 8 = 20 + □, 27 − □ = 19, puis 3 × □ = 6 × 4. Contrôle chaque résultat en calculant les deux côtés.",
+      "transfert": "Écris deux égalités différentes à partir de 24 — l’une avec une somme d’un côté et un produit de l’autre, l’autre avec une différence égale à un quotient. Montre la valeur des deux côtés.",
+      "critere": "Produit deux égalités valides et explique chaque expression, avec au moins une addition, une multiplication, une soustraction et une division.",
+      "correction": "Il manque 5, 8 et 8. Exemple de transfert · 15 + 9 = 4 × 6 = 24 et 32 − 8 = 48 ÷ 2 = 24. Toute autre paire valide convient.",
+      "question": {
+        "enonce": "Quel nombre complète 12 + 5 = 10 + □?",
+        "choix": [
+          "5",
+          "7",
+          "17"
+        ],
+        "reponse": 1,
+        "explication": "Les deux côtés valent 17. Il faut ajouter 7 à 10."
+      },
+      "sources": [
+        "qc-pri-ma-018",
+        "qc-pri-ma-020"
+      ],
+      "repere": "M05 · Égalités et relations entre opérations, PDA p. 6, 9 et 12"
+    },
+    {
+      "id": "plan-quadrille",
+      "titre": "Lire une carte sur quadrillage",
+      "objectif": "Placer, nommer et relier des points",
+      "duree": 45,
+      "materiel": [
+        "quadrillage x de 0 à 7 et y de 0 à 6",
+        "crayon"
+      ],
+      "modelage": "Sur la carte, je pars de l’origine (0, 0). Pour (3, 2), je fais d’abord 3 pas horizontaux vers la droite puis 2 pas vers le haut. Le couple se lit dans cet ordre.",
+      "pratique": "Place Serre (2, 1), Grange (5, 1) et Bassin (5, 4). Décris le trajet Serre–Grange–Bassin, puis donne le trajet inverse. Place (1, 4) et explique ce qui le distingue de (4, 1).",
+      "transfert": "Place un point A (1, 2). De A, va à droite de 4 cases et en haut de 3 pour arriver à B. Écris les coordonnées de B et décris un trajet horizontal puis vertical qui retourne à A.",
+      "critere": "Place A et B, donne B (5, 5), distingue ordre des coordonnées et sens du trajet.",
+      "correction": "3 cases à droite puis 3 en haut. Inverse 3 en bas puis 3 à gauche. (1, 4) et (4, 1) inversent les deux axes. Attendu au transfert · B (5, 5), 4 à gauche et 3 en bas.",
+      "question": {
+        "enonce": "Pour placer (2, 4) à partir de l’origine, où vas-tu?",
+        "choix": [
+          "4 à droite, 2 en haut",
+          "2 à droite, 4 en haut",
+          "2 à gauche, 4 en haut"
+        ],
+        "reponse": 1,
+        "explication": "Le premier nombre donne le déplacement horizontal, le second le déplacement vertical."
+      },
+      "sources": [
+        "qc-pri-ma-021",
+        "qc-pri-ma-018"
+      ],
+      "repere": "M08 · Repérage dans le premier quadrant, PDA p. 14"
+    },
+    {
+      "id": "figures-et-angles",
+      "titre": "Décrire des figures avec un gabarit",
+      "objectif": "Reconnaître côtés, angles droits et directions",
+      "duree": 45,
+      "materiel": [
+        "règle",
+        "crayon",
+        "coin d’une feuille",
+        "quadrillage"
+      ],
+      "modelage": "Sur un rectangle de 5 cases par 3, les côtés opposés sont parallèles et les côtés voisins ⟂. Le coin de ma feuille coïncide avec chacun des quatre angles droits. Un losange incliné peut avoir quatre côtés égaux et des angles autres que droits.",
+      "pratique": "Trace un rectangle à partir de (1, 1), (5, 1), (5, 4), (1, 4). Trace ensuite un carré de 3 cases de côté. Dessine une figure à quatre côtés dont un angle est plus petit que le gabarit et un autre plus grand.",
+      "transfert": "Relie P (0, 0), Q (4, 0), R (6, 3) et S (0, 3), puis ferme. Trouve une paire de côtés parallèles et une paire perpendiculaire. Indique quels sommets produisent des angles droits.",
+      "critere": "Trace le quadrilatère, repère PQ parallèle à SR, PS perpendiculaire à PQ ou SR et justifie P et S avec le gabarit.",
+      "correction": "Rectangles et carré ont quatre angles droits. Une figure inclinée avec un angle aigu et un angle obtus convient. Attendu au transfert · P et S droits. Q obtus et R aigu, vérifiables au gabarit.",
+      "question": {
+        "enonce": "Quels segments se rencontrent perpendiculairement dans un rectangle?",
+        "choix": [
+          "Deux côtés voisins",
+          "Les côtés de deux longueurs opposées",
+          "Deux côtés opposés quelconques"
+        ],
+        "reponse": 0,
+        "explication": "Un angle droit au sommet indique deux côtés voisins perpendiculaires."
+      },
+      "sources": [
+        "qc-pri-ma-023",
+        "qc-pri-ma-024"
+      ],
+      "repere": "M10 · Figures, parallélisme et perpendicularité, PDA p. 15–16"
+    },
+    {
+      "id": "reflets",
+      "titre": "Construire des reflets et une frise",
+      "objectif": "Vérifier la distance à l’axe et répéter un motif réfléchi",
+      "duree": 45,
+      "materiel": [
+        "quadrillage",
+        "papier calque facultatif"
+      ],
+      "modelage": "Pour refléter le point (2, 3) par rapport à la droite x = 5, je garde la hauteur 3 et je reporte trois cases de l’autre côté — (8, 3). Si un point est déjà sur l’axe, il ne se déplace pas.",
+      "pratique": "Avec l’axe x = 4, reflète les points (1, 1), (3, 4), (4, 2), puis relie les images. Dessine un motif en L dans une case de 3 × 3 et reflète-le dans la case voisine de même taille.",
+      "transfert": "Trace un triangle de sommets (1, 1), (3, 1), (3, 4) et l’axe x = 5. Construis le reflet, indique les trois coordonnées et explique comment répéter le motif avec son reflet dans une frise.",
+      "critere": "Construit le reflet à égale distance, garde les hauteurs et décrit une alternance régulière motif-reflet.",
+      "correction": "(7, 1), (5, 4) et (4, 2) pour l’axe x = 4. Attendu au transfert · (9, 1), (7, 1) et (7, 4). Répéter le couple de motifs sans les chevaucher.",
+      "question": {
+        "enonce": "Si le point (2, 3) se reflète autour de x = 4, quelle est son image?",
+        "choix": [
+          "(6, 3)",
+          "(2, 5)",
+          "(4, 3)"
+        ],
+        "reponse": 0,
+        "explication": "Deux cases de chaque côté de x = 4, avec la même hauteur."
+      },
+      "sources": [
+        "qc-pri-ma-024"
+      ],
+      "repere": "M10 · Réflexion et frises, PDA p. 16 et 18"
+    },
+    {
+      "id": "solides",
+      "titre": "Assembler des solides à partir de faces",
+      "objectif": "Comparer un prisme et une pyramide, puis repérer un patron",
+      "duree": 45,
+      "materiel": [
+        "boîte en carton propre",
+        "papier quadrillé",
+        "ruban adhésif"
+      ],
+      "modelage": "Une boîte rectangulaire a 6 faces, 12 arêtes et 8 sommets. Une pyramide à base carrée a une base carrée et 4 faces latérales triangulaires. Je plie une bande de quatre carrés et j’ajoute un carré de chaque côté du deuxième pour fabriquer un cube.",
+      "pratique": "Compte les faces, arêtes et sommets d’un cube et d’une pyramide à base carrée en pointant ou en traçant. Dessine un patron de cube avec quatre carrés alignés et deux faces de fermeture. Essaie le pliage puis corrige les positionnements.",
+      "transfert": "On donne deux lots — un carré et quatre triangles identiques, ou six carrés identiques. Nomme le solide de chaque lot, dessine un patron réalisable pour l’un et explique comment vérifier qu’il se ferme.",
+      "critere": "Associe les deux jeux de faces, propose un patron sans chevauchement et décrit le pliage ou la correspondance des arêtes.",
+      "correction": "Cube · 6, 12, 8. Pyramide à base carrée · 5, 8, 5. Attendu au transfert · pyramide et cube. Placer les 4 triangles autour du carré, ou patron de cube proposé et plié.",
+      "question": {
+        "enonce": "Quel jeu de faces correspond à une pyramide à base carrée?",
+        "choix": [
+          "Six carrés",
+          "Un carré et quatre triangles",
+          "Deux carrés et quatre rectangles"
+        ],
+        "reponse": 1,
+        "explication": "Les quatre triangles rejoignent le sommet et le carré forme la base."
+      },
+      "sources": [
+        "qc-pri-ma-022"
+      ],
+      "repere": "M09 · Faces, solides et développements, PDA p. 14–15"
+    },
+    {
+      "id": "perimetre",
+      "titre": "Mesurer le tour d’une figure",
+      "objectif": "Trouver le périmètre, y compris sur un contour irrégulier",
+      "duree": 45,
+      "materiel": [
+        "quadrillage",
+        "règle",
+        "ficelle"
+      ],
+      "modelage": "Pour un bac de 4 cm par 3 cm, je fais le tour — 4 + 3 + 4 + 3 = 14 cm. Sur une figure en L, je marque mon point de départ et j’additionne chaque segment du contour une seule fois.",
+      "pratique": "Calcule le périmètre d’un carré de 4 cm et d’un rectangle de 5 cm par 3 cm. Sur quadrillage de 1 cm, parcours (0, 0), (4, 0), (4, 2), (2, 2), (2, 4), (0, 4), puis reviens à l’origine. Vérifie avec une ficelle ou en comptant les arêtes parcourues.",
+      "transfert": "Trace la figure de sommets (0, 0), (6, 0), (6, 2), (3, 2), (3, 4), (0, 4) sur quadrillage de 1 cm. Détermine le périmètre et compare-le à un rectangle de 6 cm par 4 cm.",
+      "critere": "Additionne les six longueurs, conserve le cm et explique que les deux contours mesurent 20 cm.",
+      "correction": "16 cm pour chaque première figure. L de pratique 16 cm. Attendu au transfert · 6 + 2 + 3 + 2 + 3 + 4 = 20 cm. 6 + 4 + 6 + 4 = 20 cm.",
+      "question": {
+        "enonce": "Quel est le périmètre d’un rectangle de 6 cm sur 2 cm?",
+        "choix": [
+          "12 cm",
+          "16 cm",
+          "8 cm"
+        ],
+        "reponse": 1,
+        "explication": "Le contour comprend les deux longueurs et les deux largeurs."
+      },
+      "sources": [
+        "qc-pri-ma-027",
+        "qc-pri-ma-018"
+      ],
+      "repere": "M11 · Périmètre, PDA p. 17"
+    },
+    {
+      "id": "paver-empiler",
+      "titre": "Distinguer l’aire et le volume",
+      "objectif": "Mesurer avec des tuiles ou des cubes unitaires",
+      "duree": 45,
+      "materiel": [
+        "tuiles de même taille",
+        "cubes de même taille",
+        "quadrillage"
+      ],
+      "modelage": "Je recouvre un rectangle de 3 cases sur 4 avec 12 tuiles sans trous ni chevauchement — c’est l’aire. Deux couches de 3 × 4 cubes occupent 24 cubes unités — c’est le volume. Le tour du rectangle mesure 14 côtés de tuile.",
+      "pratique": "Construis deux rectangles de 8 tuiles, l’un 1 × 8 et l’autre 2 × 4. Compare leurs contours. Assemble ensuite une couche 2 × 3 de cubes et compte le total avec trois couches identiques.",
+      "transfert": "Une boîte possède 2 couches de cubes. Chaque couche a 4 rangées de 3 cubes. Donne l’aire de l’empreinte en tuiles et le volume en cubes unités. Explique pourquoi les deux nombres diffèrent.",
+      "critere": "Donne 12 tuiles et 24 cubes unités, identifie la surface ou l’espace et justifie le comptage par couche.",
+      "correction": "Deux aires de 8 tuiles. Contours de 18 et 12 côtés. Pratique volume 6 cubes par couche, total 18. Attendu au transfert · 12 unités pour recouvrir la base. Deux couches de 12, soit 24 cubes.",
+      "question": {
+        "enonce": "Quel matériel permet de mesurer le volume d’un assemblage?",
+        "choix": [
+          "Des ficelles autour du bord",
+          "Des tuiles sur le fond seulement",
+          "Des cubes identiques, rangés sans trous"
+        ],
+        "reponse": 2,
+        "explication": "Les cubes occupent l’espace. Les tuiles mesurent une surface, la ficelle un contour."
+      },
+      "sources": [
+        "qc-pri-ma-028",
+        "qc-pri-ma-029"
+      ],
+      "repere": "M12 · Aire et volume en unités non conventionnelles, PDA p. 18"
+    }
+  ],
+  "qc-pri-ma-019": [
+    {
+      "id": "situations-additives",
+      "titre": "Choisir le bon schéma",
+      "objectif": "Reconnaître réunion, transformation et comparaison",
+      "duree": 45,
+      "materiel": [
+        "bandelettes",
+        "jetons",
+        "feuille"
+      ],
+      "modelage": "Lina a 31 graines et en plante 9 — c’est une transformation, le départ est 31 et il en reste 22. Si elle en a 31 et Noah 22, 31 − 22 = 9 compare les quantités sans enlever de graines. Les mêmes nombres modélisent deux situations.",
+      "pratique": "Trace des barres pour réunir 18 et 14 cartes, trouver le départ d’une collection où il reste 26 après avoir donné 8 et comparer 43 et 37. Explique la place du nombre inconnu.",
+      "transfert": "Dans le jardin A, 36 plants poussent. Dans le jardin B, il y a 9 plants de moins. Une classe veut étiqueter tous les plants. Calcule le nombre d’étiquettes et montre le schéma des deux jardins.",
+      "critere": "Calcule 27 en B puis 63 au total. Différencie la comparaison et la réunion et indique l’unité.",
+      "correction": "Réunion 32, départ 34, écart 6. Attendu au transfert · 36 − 9 = 27 en B. 36 + 27 = 63 étiquettes.",
+      "question": {
+        "enonce": "On donne 7 graines et il en reste 18. Combien y en avait-il au départ?",
+        "choix": [
+          "25",
+          "11",
+          "21"
+        ],
+        "reponse": 0,
+        "explication": "Le départ comprend les 18 graines qui restent et les 7 données."
+      },
+      "sources": [
+        "qc-pri-ma-019",
+        "qc-pri-ma-006",
+        "qc-pri-ma-007"
+      ],
+      "repere": "M03 · Structures additives, PDA p. 9 et 11–12"
+    },
+    {
+      "id": "addition-ecrite",
+      "titre": "Écrire une addition avec échanges",
+      "objectif": "Aligner les rangs et vérifier le résultat",
+      "duree": 45,
+      "materiel": [
+        "matériel de base dix",
+        "tableau de numération"
+      ],
+      "modelage": "Pour 278 + 154, j’échange 12 unités contre 1 dizaine et 2 unités. J’additionne 7 + 5 + 1 dizaines, puis transforme 13 dizaines en 1 centaine et 3 dizaines. J’obtiens 432, proche de 300 + 150.",
+      "pratique": "Pose 368 + 257, 2 784 + 1 538 et 429 + 156. Avant chacun, estime et prévois où un échange sera nécessaire. Repère l’erreur si on écrit 2 784 + 1 538 = 4 212.",
+      "transfert": "Additionne 1 967 et 758. Montre les échanges d’unités et de dizaines et vérifie par un arrondi ou par décomposition.",
+      "critere": "Donne 2 725, respecte les rangs, montre les échanges et contrôle la grandeur du total.",
+      "correction": "625, 4 322 et 585. Le calcul erroné oublie les échanges apportés aux rangs suivants. Attendu au transfert · 7 + 8 = 15 unités, 6 + 5 + 1 = 12 dizaines, 9 + 7 + 1 = 17 centaines, total 2 725. Estimation 2 000 + 800.",
+      "question": {
+        "enonce": "Après avoir ajouté 8 unités et 7 unités, qu’écrit-on au rang des unités?",
+        "choix": [
+          "15",
+          "5",
+          "1"
+        ],
+        "reponse": 1,
+        "explication": "Quinze unités donnent une dizaine échangée et cinq unités qui restent."
+      },
+      "sources": [
+        "qc-pri-ma-006",
+        "qc-pri-ma-011"
+      ],
+      "repere": "M03 · Addition écrite, PDA p. 11–12"
+    },
+    {
+      "id": "soustraction-ecrite",
+      "titre": "Écrire une soustraction avec échanges",
+      "objectif": "Utiliser l’échange et vérifier avec l’addition",
+      "duree": 45,
+      "materiel": [
+        "matériel de base dix",
+        "papier quadrillé"
+      ],
+      "modelage": "Pour 503 − 278, je décompose une centaine en dix dizaines. J’utilise ensuite une dizaine pour ajouter dix unités aux trois. Il reste 4 centaines, 9 dizaines et 13 unités à comparer aux 2 centaines, 7 dizaines et 8 unités. Le résultat est 225.",
+      "pratique": "Pose 634 − 258, 902 − 467 et 1 250 − 486. Au moins une fois, dessine les échanges avant de les écrire et vérifie en additionnant différence et nombre soustrait.",
+      "transfert": "Un atelier prépare 1 503 macarons en papier. Il en a distribué 827. Écris la soustraction avec échanges, annonce ce qui reste et vérifie par l’addition.",
+      "critere": "Trouve 676, montre l’échange à travers un rang vide et vérifie 827 + 676 = 1 503.",
+      "correction": "376, 435, 764. Attendu au transfert · après échanges, 14 centaines, 9 dizaines et 13 unités. 13 − 7 = 6, 9 − 2 = 7 et 14 − 8 = 6.",
+      "question": {
+        "enonce": "Que faut-il faire en premier pour préparer les unités dans 402 − 186?",
+        "choix": [
+          "Transformer une centaine en dix dizaines",
+          "Remplacer le 0 par 9 sans changer les centaines",
+          "Soustraire 2 de 6 pour obtenir 4"
+        ],
+        "reponse": 0,
+        "explication": "Il n’y a aucune dizaine à échanger. On transforme une centaine en dix dizaines, puis on en échange une."
+      },
+      "sources": [
+        "qc-pri-ma-007",
+        "qc-pri-ma-011"
+      ],
+      "repere": "M03 · Soustraction écrite et vérification, PDA p. 11–12"
+    },
+    {
+      "id": "bilan-additif",
+      "titre": "Résoudre et contrôler une commande",
+      "objectif": "Mobiliser estimation, calcul et comparaison",
+      "duree": 45,
+      "materiel": [
+        "feuille à deux colonnes",
+        "bande numérique"
+      ],
+      "modelage": "Une boîte contient 142 marqueurs. On en ajoute 59 et en utilise 87. J’estime autour de 200 puis autour de 110. Le stock passe à 201 puis à 114. Je compare cet état à l’objectif de 120, il en manque 6.",
+      "pratique": "Fais un tableau de départ, changement et fin. Essaye 205 + 58 et 300 − 126, puis vérifie tes résultats avec l’opération inverse ou une compensation.",
+      "transfert": "La bibliothèque reçoit 175 albums en plus des 289 déjà prêts. Elle en place 247 en classe. Estime le nombre restant, calcule-le, puis dis combien il manque pour conserver une réserve de 250.",
+      "critere": "Modélise les deux transformations, donne 217 en réserve et 33 manquants. Appuie le résultat par une estimation ou une vérification.",
+      "correction": "263 et 174. Attendu au transfert · environ 300 + 180 − 250 = 230. Calcul exact 289 + 175 = 464, 464 − 247 = 217, 250 − 217 = 33.",
+      "question": {
+        "enonce": "Quel calcul indique combien il manque pour passer de 183 à 200?",
+        "choix": [
+          "183 + 200",
+          "200 − 183",
+          "183 − 17"
+        ],
+        "reponse": 1,
+        "explication": "Il faut comparer la cible et la quantité déjà disponible. La différence vaut 17."
+      },
+      "sources": [
+        "qc-pri-ma-019",
+        "qc-pri-ma-011"
+      ],
+      "repere": "M03 · Situation intégratrice et trace de calcul, PDA p. 9 et 11–12"
+    }
+  ],
+  "qc-pri-ma-031": [
+    {
+      "id": "enquete",
+      "titre": "Collecter puis organiser des données",
+      "objectif": "Poser une question et garder une réponse par répondant",
+      "duree": 45,
+      "materiel": [
+        "feuille de collecte",
+        "tableau",
+        "crayons"
+      ],
+      "modelage": "Je demande à 12 élèves quelle activité choisir parmi semer, dessiner, lire. Une réponse par personne donne 5, 4 et 3. Je vérifie que 5 + 4 + 3 = 12, puis je trace des bandes avec une même graduation de 1.",
+      "pratique": "Fais le tableau des choix observés « lire, semer, lire, dessiner, semer, semer, dessiner, lire ». Représente les 8 réponses avec des bandes. Compare avec une autre classe — lire 4, semer 1, dessiner 3.",
+      "transfert": "Six réponses donnent « bus, marche, bus, vélo, marche, marche ». Pose une question compatible, produis un tableau et un diagramme à bandes, puis écris une conclusion et précise combien d’élèves ont répondu.",
+      "critere": "Utilise les trois catégories et une échelle claire, compte 2, 3, 1 et formule une conclusion limitée au groupe.",
+      "correction": "Premier groupe · lire 3, semer 3, dessiner 2. Deuxième · lire arrive seul premier. Attendu au transfert · marche 3, bus 2, vélo 1. La marche est la réponse la plus fréquente des six élèves.",
+      "question": {
+        "enonce": "Lors d’un sondage à un choix par élève, le total indique quoi?",
+        "choix": [
+          "Le nombre de catégories",
+          "Le nombre de répondants",
+          "Le choix le plus populaire"
+        ],
+        "reponse": 1,
+        "explication": "Chaque personne apporte une réponse, donc la somme des catégories retrouve le nombre de personnes."
+      },
+      "sources": [
+        "qc-pri-ma-030",
+        "qc-pri-ma-031"
+      ],
+      "repere": "M13 · Enquête, tableau et bandes, PDA p. 20"
+    },
+    {
+      "id": "pictogrammes",
+      "titre": "Lire et produire un pictogramme",
+      "objectif": "Choisir et interpréter une légende commune",
+      "duree": 40,
+      "materiel": [
+        "crayons",
+        "cases quadrillées"
+      ],
+      "modelage": "Comme il y a 8, 6 et 4 oiseaux près de trois arbres, je dessine un symbole pour 2 oiseaux. L’arbre A reçoit quatre symboles. La légende est indispensable.",
+      "pratique": "Avec un symbole pour 2, montre 10, 6 et 2 plants dans trois bacs. Puis lis un tableau où 3 symboles et 5 symboles valent chacun deux oiseaux. Écris l’écart représenté.",
+      "transfert": "Pour trois activités, 6 élèves choisissent l’atelier A, 10 le B et 4 le C. Réalise un pictogramme avec une légende « un symbole vaut deux élèves » puis donne l’écart entre B et C.",
+      "critere": "Affiche 3, 5, 2 symboles et une légende sans ambiguïté. Donne l’écart de 6 élèves.",
+      "correction": "5, 3 et 1 symboles. 6 et 10 oiseaux, écart 4. Attendu au transfert · 3, 5, 2 symboles. 10 − 4 = 6 élèves.",
+      "question": {
+        "enonce": "Quatre symboles représentent combien d’objets si chacun vaut deux?",
+        "choix": [
+          "4",
+          "6",
+          "8"
+        ],
+        "reponse": 2,
+        "explication": "Quatre groupes de deux objets donnent huit."
+      },
+      "sources": [
+        "qc-pri-ma-031"
+      ],
+      "repere": "M13 · Pictogrammes et légendes, PDA p. 20"
+    },
+    {
+      "id": "ligne-brisee",
+      "titre": "Suivre une mesure dans le temps",
+      "objectif": "Produire et interpréter un diagramme à ligne brisée",
+      "duree": 45,
+      "materiel": [
+        "papier quadrillé",
+        "règle"
+      ],
+      "modelage": "Je place les relevés de 13, 17 et 15 °C des jours 1, 2 et 3. Les jours sont ordonnés sur l’axe horizontal et les températures graduées sur l’axe vertical. Je relie les points successifs pour lire l’augmentation puis la diminution entre relevés.",
+      "pratique": "Place les hauteurs 3, 5, 6 et 9 cm des semaines 1 à 4. Identifie la plus grande augmentation. Sur une deuxième série 7, 7, 9, 8, distingue stabilité, hausse et baisse.",
+      "transfert": "De lundi à vendredi, on mesure 12, 14, 16, 16 et 11 °C à la même heure. Construis le diagramme avec titre et unités, puis explique la variation la plus importante d’un jour au suivant.",
+      "critere": "Place et relie les cinq points par ordre, indique axes et °C et identifie la baisse de 5 °C du jeudi au vendredi.",
+      "correction": "Série 1 · +2, +1, +3 cm. Série 2 · 0, +2, −1. Attendu au transfert · +2, +2, 0, −5 °C. Baisse maximale entre les deux derniers jours.",
+      "question": {
+        "enonce": "Quelle représentation convient pour suivre la hauteur d’un plant durant cinq semaines?",
+        "choix": [
+          "Un diagramme à ligne brisée",
+          "Un diagramme où l’ordre des semaines est mélangé",
+          "Une liste sans dates"
+        ],
+        "reponse": 0,
+        "explication": "La ligne brisée relie des mesures prises successivement dans le temps."
+      },
+      "sources": [
+        "qc-pri-ma-031"
+      ],
+      "repere": "M13 · Évolution dans le temps, PDA p. 20"
+    },
+    {
+      "id": "hasard",
+      "titre": "Prévoir et expérimenter",
+      "objectif": "Comparer des chances et distinguer prévision et observation",
+      "duree": 45,
+      "materiel": [
+        "sac opaque",
+        "6 jetons verts et 2 bleus de même taille",
+        "tableau"
+      ],
+      "modelage": "Dans un sac de 6 jetons verts et 2 bleus, tirer un vert est plus probable qu’un bleu. Tirer un rouge est impossible. Pour comparer des tirages aux mêmes conditions, je remets le jeton et je mélange.",
+      "pratique": "Prédis la couleur la plus probable puis fais deux séries de dix tirages avec remise. Compte et compare les deux séries. Recommence avec 4 verts et 4 bleus et explique ce qui change dans la prédiction.",
+      "transfert": "Un sac contient 5 jetons rouges, 3 jaunes et aucun bleu. Indique une couleur plus probable et un événement impossible. Le relevé de 10 tirages avec remise indique 4 rouges et 6 jaunes. Explique pourquoi ce résultat ne contredit pas la comparaison des chances.",
+      "critere": "Cite rouge et bleu correctement, lit les données et distingue une série variable de la composition du sac.",
+      "correction": "Les fréquences observées peuvent varier entre séries. À 4 et 4 les chances sont égales avant chaque tirage. Attendu au transfert · rouge plus probable, bleu impossible. Une série de dix peut contenir plus de jaunes sans changer le sac.",
+      "question": {
+        "enonce": "Un sac contient uniquement des jetons bleus et verts. Lequel est certain au prochain tirage?",
+        "choix": [
+          "Sortir un bleu",
+          "Sortir un rouge",
+          "Sortir un bleu ou un vert"
+        ],
+        "reponse": 2,
+        "explication": "Le sac contient seulement ces deux couleurs. Chacune seule peut sortir, les deux réunies couvrent tous les résultats."
+      },
+      "sources": [
+        "qc-pri-ma-032",
+        "qc-pri-ma-031"
+      ],
+      "repere": "M14 · Événements et expérience aléatoire, PDA p. 21"
+    },
+    {
+      "id": "possibilites",
+      "titre": "Lister les résultats de deux tirages",
+      "objectif": "Utiliser un tableau ou un arbre simple en situation de hasard",
+      "duree": 40,
+      "materiel": [
+        "jetons rouges et verts",
+        "pièces de couleur en carton",
+        "papier"
+      ],
+      "modelage": "Je tire une couleur parmi R et V, je remets le jeton, puis je tire encore. Les résultats ordonnés sont RR, RV, VR et VV. RV et VR se distinguent parce que le premier tirage diffère.",
+      "pratique": "Prépare un tableau pour deux tirages avec remise de R et B. Fais ensuite un arbre pour un choix au hasard de bleu ou rouge suivi d’un choix de grand ou petit. Repère les paires de même couleur dans le premier tableau.",
+      "transfert": "On tire au hasard une carte parmi triangle, carré et rond, puis un jeton parmi vert et bleu. Énumère toutes les issues et repère celles qui contiennent un triangle. Décris aussi un résultat impossible.",
+      "critere": "Donne six paires distinctes, identifie deux issues avec triangle et justifie un résultat impossible avec le matériel.",
+      "correction": "RR, RB, BR, BB. Mêmes couleurs RR et BB. Deuxième essai · quatre couples couleur-taille. Attendu au transfert · chaque forme associée à vert puis bleu, soit six. Impossible de tirer une étoile.",
+      "question": {
+        "enonce": "Pour deux tirages de R ou V, quelle liste est complète si l’ordre compte?",
+        "choix": [
+          "RR, RV, VV",
+          "RR, RV, VR, VV",
+          "RV, VR"
+        ],
+        "reponse": 1,
+        "explication": "Chaque possibilité du premier tirage s’associe à chacune des deux possibilités du second."
+      },
+      "sources": [
+        "qc-pri-ma-032"
+      ],
+      "repere": "M14 · Dénombrement des issues, PDA p. 21"
+    }
+  ],
+  "qc-pri-st-008": [
+    {
+      "id": "chaine-energie",
+      "titre": "Comprendre une transformation d’énergie",
+      "objectif": "Relier une source, un objet et un effet observable",
+      "duree": 40,
+      "materiel": [
+        "lampe de poche fermée",
+        "moulinet en papier",
+        "schémas"
+      ],
+      "modelage": "Une lampe à piles transforme une partie de l’énergie fournie par les piles en lumière. Elle peut aussi s’échauffer. Je trace pile → lampe → lumière. Le point de départ est différent de l’effet observé.",
+      "pratique": "Compare lampe fermée allumée, moulinet devant un ventilateur protégé ou éventail en papier, et jouet à remontoir. Pour chacun, nomme la source et note un effet observable en marche puis à l’arrêt.",
+      "transfert": "Un élève tourne la manivelle d’une petite lampe prévue à cet effet. La lampe émet de la lumière tant que la manivelle tourne. Dessine la chaîne et explique le rôle du mouvement.",
+      "critere": "Relie l’action de tourner, le fonctionnement de la lampe et la lumière. Décrit le changement entre l’arrêt et le mouvement.",
+      "correction": "Lampe · pile et lumière. Moulinet · air en mouvement et rotation. Jouet · ressort remonté et mouvement. Attendu au transfert · énergie du mouvement de la manivelle → mécanisme de la lampe → lumière observable.",
+      "question": {
+        "enonce": "Quand un moulinet tourne devant un éventail, quel effet observes-tu?",
+        "choix": [
+          "Une variation de couleur du papier",
+          "La rotation du moulinet",
+          "Une émission de lumière"
+        ],
+        "reponse": 1,
+        "explication": "L’air en mouvement pousse les pales. La rotation est visible."
+      },
+      "sources": [
+        "qc-pri-st-008"
+      ],
+      "repere": "Science et technologie · Univers matériel, énergie, PDA p. 4–7"
+    },
+    {
+      "id": "trier-vivant",
+      "titre": "Reconnaître et regrouper le vivant",
+      "objectif": "Utiliser des caractéristiques observables pour classer",
+      "duree": 45,
+      "materiel": [
+        "cartes textuelles originales",
+        "feuille de tri"
+      ],
+      "modelage": "Une jeune plante a grandi et produit des feuilles au cours de plusieurs jours. Un caillou ne montre pas ces étapes de développement. Une feuille sèche vient d’un être vivant mais ne grandit plus. Un mouvement seul ne suffit pas — un jouet peut bouger.",
+      "pratique": "Trie les cartes suivantes avec une raison — escargot, gomme, pissenlit, feuille morte, érable décrit au fil des saisons. Puis compare escargot, fourmi et ver de terre en utilisant la présence de pattes visibles.",
+      "transfert": "Classe une pousse de pois, une bille, une larve et une roue. Relève un indice pour deux cartes, puis propose un autre tri sur une caractéristique observable des organismes vivants.",
+      "critere": "Classe les organismes et objets, justifie avec au moins deux indices distincts et annonce le critère du second tri.",
+      "correction": "Escargot, pissenlit et érable sont vivants. Gomme non vivante. Feuille morte issue du vivant. Fourmi avec pattes, escargot et ver sans pattes visibles. Attendu au transfert · pousse et larve vivantes. Bille et roue non vivantes. Exemple de second tri · organisme avec feuilles ou sans feuilles.",
+      "question": {
+        "enonce": "Un jouet télécommandé bouge. Pourquoi ce seul indice ne prouve-t-il pas qu’il est vivant?",
+        "choix": [
+          "Le mouvement existe aussi chez des objets",
+          "Tous les êtres vivants restent immobiles",
+          "Un jouet bouge seulement quand il grandit"
+        ],
+        "reponse": 0,
+        "explication": "Le mouvement se trouve chez certains êtres vivants et chez des objets. On observe d’autres indices, dont le développement."
+      },
+      "sources": [
+        "qc-pri-st-001",
+        "qc-pri-st-017"
+      ],
+      "repere": "Science et technologie · Univers vivant, caractéristiques, PDA p. 11–13"
+    },
+    {
+      "id": "besoins-plante",
+      "titre": "Comparer deux conditions de croissance",
+      "objectif": "Formuler une prédiction et tenir un relevé simple",
+      "duree": 50,
+      "materiel": [
+        "deux pots identiques avec pousses de haricot ou relevés fournis",
+        "règle",
+        "tableau"
+      ],
+      "modelage": "Deux pousses de 5 cm reçoivent la même quantité d’eau et sont à même température. Je place l’une dans la lumière et l’autre à l’abri de la lumière, puis je compare des tailles relevées au même moment. Je note aussi la couleur. Les deux pousses de cet exemple sont ensuite remises près de la fenêtre.",
+      "pratique": "Trace un tableau pour les jours 1, 3, 5. Dans un exemple fictif, le pot A reste vert et mesure 5, 6, 8 cm. Le pot B devient pâle et mesure 5, 6, 7 cm. Écris deux observations. Ensuite, explique pourquoi changer l’eau et la lumière ensemble compliquerait la comparaison.",
+      "transfert": "Dans un nouvel essai, A et B partent à 6 cm. Les pots et la lumière sont semblables. A reçoit de l’eau et atteint 9 cm, B reçoit beaucoup moins d’eau et atteint 6 cm. Écris une observation mesurée, une conclusion prudente et un élément à garder pareil pour refaire le test.",
+      "critere": "Sépare mesure et conclusion, nomme l’eau comme condition étudiée et garde au moins une autre condition identique.",
+      "correction": "Exemple initial · A gagne 3 cm et reste vert, B gagne 2 cm et devient pâle. Avec deux changements attribuer l’effet devient difficile. Attendu au transfert · +3 cm contre 0. Les résultats suggèrent que l’eau a aidé la croissance dans cet essai. Même lumière, même type de pot ou même plant de départ.",
+      "question": {
+        "enonce": "Pour étudier l’effet de la quantité d’eau, quelle mesure doit rester identique?",
+        "choix": [
+          "La quantité d’eau donnée, nécessairement",
+          "L’emplacement par rapport à la lumière",
+          "La taille finale de chaque plant"
+        ],
+        "reponse": 1,
+        "explication": "La lumière reste la même pour que la quantité d’eau soit la condition qui change dans l’essai."
+      },
+      "sources": [
+        "qc-pri-st-008",
+        "qc-pri-st-003",
+        "qc-pri-st-019"
+      ],
+      "repere": "Science et technologie · Univers vivant, besoins et développement, PDA p. 11–13"
+    },
+    {
+      "id": "cycles-vie",
+      "titre": "Décrire un cycle de vie",
+      "objectif": "Comparer deux cycles et justifier l’ordre des étapes",
+      "duree": 45,
+      "materiel": [
+        "cartes textuelles",
+        "flèches dessinées"
+      ],
+      "modelage": "Pour un haricot, je représente graine → germination → jeune plant → plante avec fleurs et gousses → nouvelles graines. Les nouvelles graines permettent de recommencer le cycle.",
+      "pratique": "Remets en ordre les cartes « plant fleuri, graine, gousse, jeune pousse ». Compare au papillon avec les cartes « adulte, œuf, chrysalide, chenille ». Entoure une étape qui donne un nouveau départ au cycle.",
+      "transfert": "Fais deux schémas circulaires, pour le haricot et le papillon. Rédige une ressemblance et une différence en te servant d’une étape de chaque schéma.",
+      "critere": "Ordonne les deux cycles, indique la reprise et appuie la comparaison sur des exemples corrects.",
+      "correction": "Haricot · graine, jeune pousse, floraison, gousse avec graines. Papillon · œuf, chenille, chrysalide, adulte qui pond. Attendu au transfert · les deux grandissent et se reproduisent. Le papillon passe par la chrysalide, le haricot pousse et fleurit.",
+      "question": {
+        "enonce": "Quelle étape suit la chenille dans le cycle du papillon?",
+        "choix": [
+          "La chrysalide",
+          "L’œuf",
+          "La gousse"
+        ],
+        "reponse": 0,
+        "explication": "La chenille devient une chrysalide, d’où l’adulte sort ensuite."
+      },
+      "sources": [
+        "qc-pri-st-019"
+      ],
+      "repere": "Science et technologie · Univers vivant, croissance et cycle, PDA p. 11–13"
+    },
+    {
+      "id": "habitats-et-alimentation",
+      "titre": "Relier un animal à ses ressources",
+      "objectif": "Justifier la présence d’un être vivant dans un milieu",
+      "duree": 45,
+      "materiel": [
+        "cartes textuelles de milieux et d’organismes",
+        "papier"
+      ],
+      "modelage": "Dans un étang, une plante aquatique sert de nourriture à certains escargots, qui peuvent aussi servir de nourriture à un poisson. Sur mon schéma, la flèche va de ce qui est mangé vers l’animal qui s’en nourrit. L’étang fournit des ressources et des abris.",
+      "pratique": "Associe une chenille qui mange des feuilles au jardin, un poisson à une mare et un écureuil qui mange des graines à un boisé. Explique l’association par un indice. Trace la chaîne « feuilles, chenille, oiseau mangeur d’insectes » et lis chaque flèche.",
+      "transfert": "Dans une prairie, le lièvre se nourrit de plusieurs plantes et le renard mange parfois des lièvres. Trace une chaîne avec trois éléments. Si le nombre de plantes baisse fortement, explique une conséquence possible et cite une limite de ta prédiction.",
+      "critere": "Oriente deux flèches correctement, relie la baisse des plantes à une ressource et utilise une formulation prudente.",
+      "correction": "Jardin avec plantes à feuilles, mare avec eau, boisé avec graines et abris. Feuilles → chenille → oiseau. Pour le transfert, plantes → lièvre → renard. Une baisse des plantes peut réduire la nourriture des lièvres. D’autres plantes peuvent demeurer disponibles.",
+      "question": {
+        "enonce": "Dans « plante → escargot → poisson », que veut dire la flèche entre escargot et poisson?",
+        "choix": [
+          "Le poisson peut manger l’escargot",
+          "L’escargot mange le poisson",
+          "Les deux ont le même régime"
+        ],
+        "reponse": 0,
+        "explication": "La flèche part de l’aliment et mène à l’animal qui le mange."
+      },
+      "sources": [
+        "qc-pri-st-017",
+        "qc-pri-st-019"
+      ],
+      "repere": "Science et technologie · Univers vivant, habitat et alimentation, PDA p. 11–13"
+    }
+  ],
+  "qc-pri-st-009": [
+    {
+      "id": "ombre-source",
+      "titre": "Explorer la formation d’une ombre",
+      "objectif": "Décrire l’effet d’un objet sur la lumière et distinguer des matériaux",
+      "duree": 45,
+      "materiel": [
+        "lampe froide à piles",
+        "écran blanc",
+        "carton",
+        "papier calque",
+        "feuille transparente"
+      ],
+      "modelage": "Une lampe éclaire une feuille blanche. Un carton placé entre eux bloque une partie de la lumière. Une zone sombre apparaît du côté opposé à la lampe. Avec du papier calque, une partie de la lumière traverse et l’image est diffuse.",
+      "pratique": "Place carton, calque et feuille transparente à la même distance de la lampe. Observe ce qui se voit de l’autre côté. Près de l’écran puis près de la lampe, compare la taille de l’ombre du même carton.",
+      "transfert": "Schématise deux situations, écran fixe et carton placé près de la lampe puis près de l’écran. Prédis laquelle donne l’ombre la plus large dans ce montage et explique en invoquant les rayons bloqués.",
+      "critere": "Place la lampe, le carton et l’écran dans le bon ordre, compare l’ombre dans les deux positions et relie l’ombre au blocage de la lumière.",
+      "correction": "Carton opaque, calque translucide, feuille transparente. À écran fixe, ombre généralement plus large quand le carton est proche de la petite source. Attendu au transfert · même raisonnement avec un schéma distinct pour chaque position.",
+      "question": {
+        "enonce": "Dans quel ordre doit-on placer les éléments pour voir l’ombre d’un carton sur l’écran?",
+        "choix": [
+          "Écran, carton, lampe",
+          "Lampe, carton, écran",
+          "Carton, lampe, écran"
+        ],
+        "reponse": 1,
+        "explication": "Le carton doit couper la lumière entre la lampe et l’écran."
+      },
+      "sources": [
+        "qc-pri-st-009",
+        "qc-pri-st-005"
+      ],
+      "repere": "Science et technologie · Univers matériel, lumière, PDA p. 4–7"
+    },
+    {
+      "id": "vibrations",
+      "titre": "Voir comment les sons commencent",
+      "objectif": "Relier une vibration à un son et comparer deux hauteurs",
+      "duree": 45,
+      "materiel": [
+        "règle en plastique souple à bout rond",
+        "coin de table",
+        "carnet"
+      ],
+      "modelage": "Je garde une partie de la règle sur la table et fais vibrer doucement l’extrémité libre. Quand la partie libre est courte, elle tremble plus vite et produit un son généralement plus aigu. J’observe la vibration avant de conclure.",
+      "pratique": "Teste les longueurs libres de 4 cm, 8 cm et 12 cm à force douce semblable. Note quelle vibration semble plus rapide et classe les sons du grave à l’aigu. Observe ensuite ce qui arrive lorsque tu immobilises l’extrémité.",
+      "transfert": "On obtient un son grave avec 12 cm libres et un son aigu avec 5 cm libres. Dessine les deux montages, pose une conclusion et indique ce que la personne doit garder pareil pour vérifier.",
+      "critere": "Relie longueur libre, vibration et hauteur, décrit deux montages comparables et cite une condition stable.",
+      "correction": "12 cm donne généralement le plus grave, 4 cm le plus aigu, 8 cm intermédiaire. Arrêter la vibration arrête le son. Attendu au transfert · même règle et même façon douce de la faire vibrer. Seule la longueur libre varie.",
+      "question": {
+        "enonce": "Qu’est-ce qui produit le son quand on pince la règle?",
+        "choix": [
+          "La couleur de la règle",
+          "La vibration de la règle",
+          "Le nombre écrit sur son bord"
+        ],
+        "reponse": 1,
+        "explication": "Le son vient de la vibration de la partie libre."
+      },
+      "sources": [
+        "qc-pri-st-009"
+      ],
+      "repere": "Science et technologie · Univers matériel, vibration et son, PDA p. 4–7"
+    },
+    {
+      "id": "jour-nuit",
+      "titre": "Modéliser le jour et la nuit",
+      "objectif": "Distinguer la source lumineuse et la rotation terrestre",
+      "duree": 45,
+      "materiel": [
+        "balle avec un repère",
+        "lampe à piles fermée",
+        "table"
+      ],
+      "modelage": "Sur la balle, je marque un point représentant un lieu. La lampe reste au même endroit. Quand le point est du côté éclairé, il fait jour dans le modèle. En faisant tourner la balle, le point passe dans la partie sombre — c’est la nuit.",
+      "pratique": "Tourne lentement la balle sur elle-même depuis la position éclairée. Arrête au passage vers l’ombre, puis du côté sombre. Trace pour chaque arrêt la lampe et le point. Indique ce qui tourne dans ce modèle.",
+      "transfert": "Étiquette les deux côtés de la Terre sur deux croquis séparés. Sur le premier, un village fait face à la lampe. Sur le second, il se trouve de l’autre côté. Explique comment le village passe de l’une à l’autre des situations.",
+      "critere": "Associe le côté éclairé au jour, le côté opposé à la nuit et explique par la rotation de la Terre.",
+      "correction": "Lampe fixe. Balle en rotation. L’observation de l’éclairage d’un lieu change pendant cette rotation. Attendu au transfert · un demi-tour simplifié amène le village du côté sombre ou inversement.",
+      "question": {
+        "enonce": "Dans le modèle de la classe, que fait-on tourner pour expliquer la succession du jour et de la nuit?",
+        "choix": [
+          "La lampe",
+          "La table",
+          "La balle qui représente la Terre"
+        ],
+        "reponse": 2,
+        "explication": "La Terre tourne sur elle-même. Cela change quel côté fait face à la lumière du Soleil."
+      },
+      "sources": [
+        "qc-pri-st-016",
+        "qc-pri-st-009"
+      ],
+      "repere": "Science et technologie · Terre et espace, rotation et éclairage, PDA p. 8–10"
+    },
+    {
+      "id": "meteo-eau",
+      "titre": "Suivre l’eau et les observations météo",
+      "objectif": "Distinguer précipitation, évaporation et condensation",
+      "duree": 45,
+      "materiel": [
+        "tableau d’observations",
+        "deux verres avec l’adulte",
+        "eau froide et glaçons"
+      ],
+      "modelage": "Des gouttes apparaissent à l’extérieur d’un verre froid sec au départ. Elles peuvent se former quand la vapeur d’eau de l’air touche une surface plus froide. Une flaque qui diminue sans s’écouler fournit un exemple d’évaporation. La pluie est une précipitation.",
+      "pratique": "Observe les faces extérieures d’un verre froid et d’un verre à température ambiante pendant quelques minutes. Compare les traces sans boire. Dans un relevé fictif mardi 8 °C et pluie, mercredi 12 °C et ciel clair, jeudi 9 °C et pluie, distingue ce que tu observes de tes explications.",
+      "transfert": "Dessine un trajet simplifié de l’eau — flaque exposée à l’air, formation de gouttes dans des nuages, pluie. Relie chaque flèche au bon mot et ajoute une phrase sur ce que montre le verre froid.",
+      "critere": "Nomme évaporation, condensation et précipitation aux bons endroits et explique les gouttes extérieures par l’air humide refroidi.",
+      "correction": "Le verre froid peut devenir humide à l’extérieur. Le verre ambiant en général beaucoup moins. Relevés · mercredi le plus chaud. Pluie mardi et jeudi. Attendu au transfert · flaque → évaporation → condensation en gouttes → précipitation.",
+      "question": {
+        "enonce": "Qu’observe-t-on lorsqu’une pluie tombe d’un nuage?",
+        "choix": [
+          "Une précipitation",
+          "Une fusion du sol",
+          "Une évaporation de la pluie avant sa chute"
+        ],
+        "reponse": 0,
+        "explication": "Les gouttes qui tombent du nuage sont une précipitation."
+      },
+      "sources": [
+        "qc-pri-st-014",
+        "qc-pri-st-015",
+        "qc-pri-st-009"
+      ],
+      "repere": "Science et technologie · Terre et espace, eau et météo, PDA p. 8–10"
+    },
+    {
+      "id": "sols-et-eau",
+      "titre": "Observer l’eau dans deux types de sol",
+      "objectif": "Comparer des observations et contrôler les conditions",
+      "duree": 45,
+      "materiel": [
+        "deux pots préparés par l’adulte",
+        "sable propre",
+        "gravier propre",
+        "deux récipients",
+        "minuteur"
+      ],
+      "modelage": "Je verse 50 mL d’eau sur le même volume de deux matériaux. J’utilise des pots troués identiques et mesure l’eau recueillie après 1 minute. Une grande différence indique que l’eau n’a pas traversé les deux matériaux de la même façon dans cet essai.",
+      "pratique": "Prédis lequel laissera passer plus vite l’eau. Dessine le montage en nommant pot, matériau et récipient. Entre les essais, garde la quantité d’eau, le volume de matériau et la durée identiques. Si le matériel manque, utilise les relevés de transfert.",
+      "transfert": "Après 1 minute, un récipient a reçu 42 mL sous le gravier et l’autre 23 mL sous le sable. Donne l’écart, rédige une conclusion limitée à cet essai et nomme une condition à garder égale.",
+      "critere": "Calcule 19 mL, compare correctement les deux matériaux et cite une condition de comparaison.",
+      "correction": "Prédiction libre si justifiée. Attendu au transfert · 42 − 23 = 19 mL. Le gravier a laissé recueillir plus d’eau dans ces conditions. Même quantité d’eau et même temps, par exemple.",
+      "question": {
+        "enonce": "Qu’est-ce qui doit être pareil quand on compare les deux matériaux?",
+        "choix": [
+          "L’observation finale",
+          "Le type de matériau",
+          "La quantité d’eau versée"
+        ],
+        "reponse": 2,
+        "explication": "Le matériau est le facteur comparé. On garde l’eau versée identique pour interpréter l’écart."
+      },
+      "sources": [
+        "qc-pri-st-013",
+        "qc-pri-st-003"
+      ],
+      "repere": "Science et technologie · Terre et espace, propriétés des sols, PDA p. 8–10"
+    },
+    {
+      "id": "terre-et-paysages",
+      "titre": "Repérer les formes de la surface terrestre",
+      "objectif": "Décrire un lieu par des indices d’eau et de relief",
+      "duree": 45,
+      "materiel": [
+        "croquis sur papier",
+        "crayons",
+        "carte simplifiée fournie ou dessin"
+      ],
+      "modelage": "Je dessine un continent entouré d’océan, une zone de montagnes et une rivière qui descend vers l’océan. La montagne est une partie du relief sur la terre ferme. Sur le croquis, la rivière rejoint l’océan, et l’eau de ce dernier est salée.",
+      "pratique": "Compare la description A, où une rivière coule entre deux pentes, et B, où une grande surface d’eau salée s’étend jusqu’à l’horizon. Fais un croquis de chacune et trouve un indice pour distinguer rivière, vallée et océan.",
+      "transfert": "Trace un continent fictif, ses eaux voisines, une montagne à l’intérieur et une rivière qui rejoint l’océan. Prépare une légende à quatre symboles. Dans ton dessin, distingue un exemple d’eau douce et un d’eau salée.",
+      "critere": "Représente et nomme les quatre éléments, emploie une légende cohérente et distingue les deux types d’eau dans le modèle.",
+      "correction": "A, rivière dans une vallée. B, océan. Pour le transfert, vérifier continent, océan, montagne, rivière et quatre repères. La rivière est l’exemple d’eau douce et l’océan d’eau salée dans ce croquis.",
+      "question": {
+        "enonce": "Dans quel milieu trouve-t-on normalement de l’eau salée?",
+        "choix": [
+          "Un ruisseau de montagne",
+          "Un océan",
+          "Un lac ordinaire alimenté par un ruisseau"
+        ],
+        "reponse": 1,
+        "explication": "L’océan contient de l’eau salée. Dans les autres situations proposées, on étudie l’eau douce."
+      },
+      "sources": [
+        "qc-pri-st-013",
+        "qc-pri-st-014"
+      ],
+      "repere": "Science et technologie · Terre et espace, eau et relief, PDA p. 8–10"
+    }
+  ],
+  "qc-pri-st-010": [
+    {
+      "id": "circuit-simple",
+      "titre": "Reconnaître un circuit ouvert ou fermé",
+      "objectif": "Représenter les éléments d’un circuit dans une boucle",
+      "duree": 45,
+      "materiel": [
+        "trousse scolaire à piles, lampe et interrupteur prévus pour la trousse",
+        "schéma préparé"
+      ],
+      "modelage": "L’adulte assemble un porte-piles, une mini-lampe de la trousse et un interrupteur dans une boucle. Lorsque l’interrupteur interrompt cette boucle, la lampe s’éteint. Lorsqu’il la referme, la lampe peut s’allumer. On utilise seulement une trousse à piles et on suit ses consignes.",
+      "pratique": "Observe la démonstration de l’adulte. Dessine le circuit avec l’interrupteur ouvert et fermé. Lis deux autres schémas, l’un avec une liaison manquante après la lampe et l’autre en boucle complète. Prédis le résultat avant de regarder la trousse.",
+      "transfert": "Sur une feuille, dessine une boucle comportant le porte-piles, la lampe et l’interrupteur. Romps une liaison sur une copie et explique, par écrit ou à l’oral, ce qui arrive dans chaque version.",
+      "critere": "Représente les trois composants et un chemin complet ou interrompu. Justifie la prédiction de l’état de la lampe dans chaque version.",
+      "correction": "Dans une boucle fermée avec une trousse qui fonctionne, la lampe s’allume. Une rupture l’empêche. Accepter position arbitraire des éléments en série sur une boucle cohérente. Aucune manipulation du réseau électrique.",
+      "question": {
+        "enonce": "Dans une trousse qui fonctionne, quand la lampe peut-elle s’allumer?",
+        "choix": [
+          "Quand la boucle est fermée",
+          "Quand la source est débranchée",
+          "Quand l’interrupteur coupe le trajet"
+        ],
+        "reponse": 0,
+        "explication": "Le circuit doit former un trajet continu qui comprend la source et la lampe."
+      },
+      "sources": [
+        "qc-pri-st-010"
+      ],
+      "repere": "Science et technologie · Univers matériel, circuit simple, PDA p. 4–7"
+    },
+    {
+      "id": "magnetisme",
+      "titre": "Tester l’attraction d’un aimant",
+      "objectif": "Classer des objets par leur réaction observée",
+      "duree": 45,
+      "materiel": [
+        "gros aimant scolaire encapsulé",
+        "trombone d’acier",
+        "feuille de papier",
+        "aluminium",
+        "règle en bois"
+      ],
+      "modelage": "Je rapproche un gros aimant scolaire d’un trombone en acier. Il bouge avant le contact. Du papier ou un objet d’aluminium courant ne réagit généralement pas. Je note l’observation plutôt que de supposer que tous les métaux sont attirés.",
+      "pratique": "Prédis la réaction du trombone en acier, du papier, de l’aluminium et du bois. Teste avec le même aimant prêté par l’adulte, puis refais le test du trombone à travers une feuille de papier. Si tu ne peux pas manipuler, utilise les observations du modelage.",
+      "transfert": "Une fiche indique — trombone d’acier attiré, papier non attiré, feuille d’aluminium non attirée. Construis un tableau et explique pourquoi « tout objet métallique est attiré » ne concorde pas avec ces résultats.",
+      "critere": "Représente les trois résultats et cite l’aluminium comme contre-exemple en s’appuyant sur l’essai.",
+      "correction": "Acier attiré, papier, bois et aluminium ordinaire non attirés par l’aimant de classe. À travers une feuille mince, le trombone peut être attiré. Attendu au transfert · la feuille d’aluminium est métallique et n’a pas montré d’attraction.",
+      "question": {
+        "enonce": "Quel résultat montre que « tous les métaux sont attirés » n’est pas une règle fiable?",
+        "choix": [
+          "Le trombone en acier est attiré",
+          "L’aluminium testé n’est pas attiré",
+          "Le papier non métallique n’est pas attiré"
+        ],
+        "reponse": 1,
+        "explication": "L’aluminium est un métal. Un cas métallique sans attraction suffit comme contre-exemple."
+      },
+      "sources": [
+        "qc-pri-st-010"
+      ],
+      "repere": "Science et technologie · Univers matériel, attraction magnétique, PDA p. 4–7"
+    },
+    {
+      "id": "surface-frottement",
+      "titre": "Comparer le mouvement sur deux surfaces",
+      "objectif": "Tester ce qui change quand une surface freine le glissement",
+      "duree": 45,
+      "materiel": [
+        "carton plat",
+        "bloc léger en bois",
+        "tissu",
+        "règle"
+      ],
+      "modelage": "Je donne la même petite pente à une planche en carton, puis je lâche un bloc immobile. Une fois, le bas de la piste est lisse. L’autre fois, il est recouvert d’un tissu. Je compare la distance parcourue sur la partie horizontale.",
+      "pratique": "Prépare deux pistes de même longueur et répète trois fois en ne changeant que la surface horizontale. Pour un essai fictif, la piste lisse donne 23, 24, 23 cm. La piste en tissu donne 8, 10, 9 cm. Compare les groupes de données.",
+      "transfert": "Le bloc parcourt 18 cm sur la première surface et 6 cm sur la deuxième. Écris une conclusion possible et explique pourquoi changer aussi la pente rendrait la comparaison incertaine.",
+      "critere": "Cite les distances, relie la différence au frottement dans l’essai et explique le rôle d’une condition stable.",
+      "correction": "Les valeurs sur la piste lisse dépassent celles de la piste en tissu. Des répétitions similaires soutiennent la conclusion. Attendu au transfert · 12 cm d’écart. La pente change la vitesse de départ, donc l’effet ne serait plus attribuable seulement à la surface.",
+      "question": {
+        "enonce": "Pour comparer le frottement de deux surfaces, quel facteur faut-il changer entre les essais?",
+        "choix": [
+          "La surface uniquement",
+          "La pente uniquement",
+          "La surface et le bloc ensemble"
+        ],
+        "reponse": 0,
+        "explication": "Un seul facteur change dans la comparaison. Les autres conditions restent aussi semblables que possible."
+      },
+      "sources": [
+        "qc-pri-st-007",
+        "qc-pri-st-003"
+      ],
+      "repere": "Science et technologie · Univers matériel, forces et mouvement, PDA p. 4–7"
+    },
+    {
+      "id": "objet-technique",
+      "titre": "Concevoir un pont de papier",
+      "objectif": "Tester un objet et améliorer sa forme",
+      "duree": 50,
+      "materiel": [
+        "papier",
+        "deux supports stables de même hauteur",
+        "jetons légers",
+        "règle"
+      ],
+      "modelage": "Je place une feuille à plat entre deux supports espacés de 12 cm et pose des jetons au milieu un par un. Puis je plie une feuille identique en accordéon et répète. La forme change, la quantité de papier et la distance entre supports restent les mêmes.",
+      "pratique": "Teste d’abord la feuille plate puis deux formes pliées. Note combien de jetons chaque forme supporte avant de toucher la table. Utilise toujours les mêmes supports, les mêmes jetons et la même position de charge. Compare tes résultats sans dépasser le matériel léger fourni.",
+      "transfert": "Dans un essai fictif, une feuille plate tient 2 jetons, une forme en U en tient 5 et une forme en accordéon en tient 8. Choisis une forme pour supporter 6 jetons, justifie ton choix et propose une modification à tester.",
+      "critere": "Choisit une forme attestée pour la charge, utilise la donnée chiffrée et propose une seule variable de modification.",
+      "correction": "Les valeurs de l’expérience peuvent varier selon le papier. Données du transfert · l’accordéon convient, 8 ≥ 6. Comparer ensuite avec une autre largeur de plis en gardant le reste du montage.",
+      "question": {
+        "enonce": "Dans le test d’un pont en papier, quelle condition permet de comparer la forme des feuilles?",
+        "choix": [
+          "Prendre des jetons différents à chaque essai",
+          "Garder le même écart entre les supports",
+          "Changer en même temps l’écart et le papier"
+        ],
+        "reponse": 1,
+        "explication": "L’écartement des appuis influence le résultat. Le garder identique aide à observer l’effet de la forme."
+      },
+      "sources": [
+        "qc-pri-st-011",
+        "qc-pri-st-012"
+      ],
+      "repere": "Science et technologie · Univers matériel, conception, PDA p. 4–7"
+    },
+    {
+      "id": "melanges-matiere",
+      "titre": "Observer deux mélanges avec de l’eau",
+      "objectif": "Décrire ce qui reste visible et reconnaître une dissolution",
+      "duree": 45,
+      "materiel": [
+        "deux verres d’eau préparés par l’adulte",
+        "sucre",
+        "sable propre",
+        "cuillères"
+      ],
+      "modelage": "Je mélange une petite cuillère de sucre dans un verre d’eau. Après avoir remué, je ne distingue plus de grains. Dans un deuxième verre, je vois encore des grains de sable. Le sucre est dissous dans l’eau. Le sable reste visible.",
+      "pratique": "Note l’aspect du sucre et du sable avant le mélange. Prends des verres semblables, verse la même quantité d’eau et remue chaque mélange le même nombre de fois. Note l’apparence dès l’arrêt et après une minute. Observe seulement, sans goûter.",
+      "transfert": "Dans un relevé fictif, les grains du verre A ne sont plus visibles après agitation. Des grains du verre B s’accumulent au fond. Fais le tableau de tes observations, propose quel verre contient du sucre et appuie ton choix sur un indice.",
+      "critere": "Distingue les observations et l’explication, identifie le verre A et justifie à l’aide de la dissolution observée.",
+      "correction": "Pratique attendue avec de petites quantités, grains de sucre non visibles et sable visible ou déposé. Pour le transfert, A est le sucre dissous, B contient le sable visible au fond.",
+      "question": {
+        "enonce": "Dans quel cas reconnaît-on une dissolution d’après les observations de l’atelier?",
+        "choix": [
+          "Le sable reste au fond du verre",
+          "Le papier flotte sur l’eau",
+          "Les grains de sucre ne sont plus distinguables dans l’eau"
+        ],
+        "reponse": 2,
+        "explication": "Le sucre se disperse dans l’eau et ses grains ne se distinguent plus à l’œil dans cet essai."
+      },
+      "sources": [
+        "qc-pri-st-005",
+        "qc-pri-st-003"
+      ],
+      "repere": "Science et technologie · Univers matériel, propriétés et mélanges, PDA p. 4–7"
+    }
+  ]
+}

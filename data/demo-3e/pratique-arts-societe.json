@@ -1,0 +1,223 @@
+{
+  "qc-pri-ad-004": {
+    "reponse": 1,
+    "fr-CA": {
+      "question": "Une équipe veut jouer une graine qui devient une fleur. Dans quel ordre les trois images rendent-elles le changement le plus clair?",
+      "choix": ["La fleur se ferme, la graine tombe, puis la tige se déplie.", "La graine repose, la tige se déplie, puis les pétales s’ouvrent.", "Les pétales s’ouvrent, la graine repose, puis les pétales s’ouvrent de nouveau."],
+      "explication": "L’ordre montre un début, une transformation et une fin. Chaque image aide le public à suivre ce qui change.",
+      "transfert": "Invente trois images fixes pour raconter la découverte d’un objet. Nomme le début, le changement et la fin. Joue-les dans l’ordre avec un court arrêt entre elles.",
+      "critere": "Les trois images présentent un ordre compréhensible et une transformation que le public peut reconnaître."
+    },
+    "en": {
+      "question": "A team wants to act out a seed becoming a flower. Which sequence of three frozen pictures makes the change clearest?",
+      "choix": ["The flower closes, the seed falls, then the stem unfolds.", "The seed rests, the stem unfolds, then the petals open.", "The petals open, the seed rests, then the petals open again."],
+      "explication": "This order shows a beginning, a change and an ending. Each picture helps the audience follow the change.",
+      "transfert": "Invent three frozen pictures that show an object being found. Name the beginning, the change and the ending. Act them out in order with a short pause between them.",
+      "critere": "The three pictures follow a clear sequence, and the audience can recognise what changes."
+    }
+  },
+  "qc-pri-ad-005": {
+    "reponse": 2,
+    "fr-CA": {
+      "question": "Dans une scène, une personne tient la carte qu’il faut montrer au public. Où devrait se placer son partenaire?",
+      "choix": ["Juste devant la carte.", "Le dos au public, en cachant la carte avec les bras.", "Un peu de côté pour que le public voie la carte et les deux personnages."],
+      "explication": "Le placement de côté laisse l’accessoire visible et aide le public à comprendre l’action.",
+      "transfert": "Prépare une courte scène où deux personnes découvrent une lettre. Dessine la position initiale de chaque personne et indique un geste qui rend la découverte visible.",
+      "critere": "La proposition place les personnages de façon lisible et utilise un geste qui attire l’attention sur la lettre."
+    },
+    "en": {
+      "question": "In a scene, one actor is holding a map the audience needs to see. Where should the other actor stand?",
+      "choix": ["Directly in front of the map.", "Facing away from the audience and covering the map with their arms.", "A little to the side so the audience can see the map and both actors."],
+      "explication": "Standing to the side keeps the prop visible and helps the audience understand the action.",
+      "transfert": "Plan a short scene in which two people find a letter. Draw each person's starting position and name a gesture that makes the discovery visible.",
+      "critere": "The actors' positions are clear to the audience and the gesture draws attention to the letter."
+    }
+  },
+  "qc-pri-ap-004": {
+    "reponse": 0,
+    "fr-CA": {
+      "question": "Tu veux obtenir une trace répétée en relief, sans dessiner chaque feuille. Quel procédé convient?",
+      "choix": ["Presser plusieurs fois une forme texturée enduite de peinture sur le papier.", "Effacer la même marque sur une feuille blanche.", "Choisir un titre sans faire d’essai de matériau."],
+      "explication": "L’impression d’une forme texturée permet de répéter une empreinte et de comparer comment le matériau laisse sa trace.",
+      "transfert": "Sur une feuille d’essai, utilise deux matériaux autorisés pour représenter le sol et le feuillage. Nomme un effet visible de chacun et explique lequel tu choisirais.",
+      "critere": "Les deux essais produisent des effets observables et le choix est expliqué par une caractéristique visuelle."
+    },
+    "en": {
+      "question": "You want to make a repeated textured mark without drawing each leaf. Which technique works?",
+      "choix": ["Press a paint-covered textured shape onto paper several times.", "Erase the same mark on a white sheet.", "Choose a title without testing a material."],
+      "explication": "Printing with a textured shape repeats an imprint and lets you compare the marks the material makes.",
+      "transfert": "On scrap paper, use two approved materials to represent soil and leaves. Name a visible effect from each and explain which one you would choose.",
+      "critere": "Both tests have observable effects, and the choice is explained using a visual feature."
+    }
+  },
+  "qc-pri-ap-005": {
+    "reponse": 1,
+    "fr-CA": {
+      "question": "Tu veux que l’on remarque d’abord une grande fleur jaune. Quel choix de composition aide à la mettre en valeur?",
+      "choix": ["Remplir chaque espace de fleurs jaunes de taille identique.", "Placer une grande fleur jaune devant des formes plus petites et plus pâles.", "Cacher la fleur sous une feuille opaque."],
+      "explication": "Une différence de taille et de couleur attire le regard vers la fleur choisie.",
+      "transfert": "Fais un croquis sur le thème du jardin. Choisis un détail important et une façon de le faire ressortir. Décris l’effet voulu en une phrase.",
+      "critere": "Le croquis porte une intention personnelle et le contraste ou le placement expliqué sert cette intention."
+    },
+    "en": {
+      "question": "You want people to notice one large yellow flower first. Which composition helps it stand out?",
+      "choix": ["Fill every space with yellow flowers of the same size.", "Put one large yellow flower in front of smaller, paler shapes.", "Hide the flower under an opaque leaf."],
+      "explication": "A difference in size and colour draws the viewer's eye to the chosen flower.",
+      "transfert": "Sketch a garden image. Choose an important detail and a way to emphasise it. Describe the intended effect in one sentence.",
+      "critere": "The sketch shows a personal intention, and the explained contrast or placement supports that intention."
+    }
+  },
+  "qc-pri-ccq-005": {
+    "reponse": 2,
+    "fr-CA": {
+      "question": "Une affiche dit « Huit places sont disponibles. C’est le plus bel atelier du monde! » Quelle information peut-on vérifier par un décompte?",
+      "choix": ["C’est le plus bel atelier du monde.", "Tout le monde aimera l’activité.", "Huit places sont disponibles."],
+      "explication": "On peut vérifier le nombre de places en consultant une liste ou en demandant à l’organisateur. « Le plus bel » exprime une appréciation.",
+      "transfert": "Invente un court message pour un atelier fictif. Sépare un détail vérifiable et une opinion. Explique comment quelqu’un vérifierait le détail.",
+      "critere": "La réponse distingue le détail observable de l’appréciation et propose une façon crédible de vérifier le détail."
+    },
+    "en": {
+      "question": "A poster says, “Eight places are available. This is the best workshop in the world!” Which statement can be checked by counting?",
+      "choix": ["This is the best workshop in the world.", "Everyone will enjoy the activity.", "Eight places are available."],
+      "explication": "The number of places can be checked on a list or with the organiser. “The best” expresses an opinion.",
+      "transfert": "Invent a short message for an imaginary workshop. Separate one checkable detail and one opinion. Explain how someone could check the detail.",
+      "critere": "The response separates an observable detail from an opinion and gives a credible way to check the detail."
+    }
+  },
+  "qc-pri-ccq-006": {
+    "reponse": 0,
+    "fr-CA": {
+      "question": "Dans un reportage, des personnes d’un quartier partagent une soupe lors d’une fête. Quelle phrase décrit seulement ce qu’on observe?",
+      "choix": ["Des personnes partagent une soupe lors de la fête.", "Toutes les familles du quartier mangent la même soupe.", "La soupe est le plat préféré de tous les participants."],
+      "explication": "La première phrase reste liée à la scène. Les deux autres supposent des choses que le reportage ne montre pas.",
+      "transfert": "Imagine une photo d’un jardin collectif un jour de fête. Écris une observation possible et une question ouverte que tu poserais pour comprendre l’activité.",
+      "critere": "L’observation décrit un détail visible et la question invite à comprendre la situation sans généraliser à tous les participants."
+    },
+    "en": {
+      "question": "In a report, people in a neighbourhood share soup at a celebration. Which sentence describes only what was observed?",
+      "choix": ["People share soup at the celebration.", "Every family in the neighbourhood eats the same soup.", "Soup is every participant's favourite food."],
+      "explication": "The first sentence stays with what the scene shows. The other statements go beyond the evidence.",
+      "transfert": "Imagine a photo of a community garden during a celebration. Write one possible observation and one open question to understand the event.",
+      "critere": "The observation describes a visible detail and the question invites understanding without generalising about all participants."
+    }
+  },
+  "qc-pri-da-004": {
+    "reponse": 1,
+    "fr-CA": {
+      "question": "Ta composition commence avec un geste bas, se poursuit par un déplacement lent, puis se termine immobile. Quel choix rend la fin perceptible?",
+      "choix": ["Ajouter immédiatement de nouveaux déplacements.", "Garder la dernière position pendant un bref arrêt.", "Faire tout le début sans changer de mouvement."],
+      "explication": "L’arrêt marque la dernière image et permet de distinguer la fin du déplacement.",
+      "transfert": "Compose trois mouvements debout ou assis. Prévois un changement de niveau ou de direction, puis une fin reconnaissable. Représente-les par trois dessins ou trois mots.",
+      "critere": "La séquence propose un ordre clair, un changement identifiable et un signe de fin."
+    },
+    "en": {
+      "question": "Your dance begins with a low movement, continues with a slow travelling step, and ends still. What makes the ending clear?",
+      "choix": ["Immediately add new travelling steps.", "Hold the last position for a short pause.", "Use the same movement throughout the beginning."],
+      "explication": "The pause marks a final image and distinguishes it from the movement that came before.",
+      "transfert": "Compose three movements standing or seated. Include a change in level or direction and a recognisable ending. Record them with three sketches or three words.",
+      "critere": "The sequence has a clear order, an identifiable change and a sign that it has ended."
+    }
+  },
+  "qc-pri-da-005": {
+    "reponse": 2,
+    "fr-CA": {
+      "question": "Ton partenaire improvise un mouvement lent de la main. Comment peux-tu lui répondre tout en gardant chacun votre espace?",
+      "choix": ["Prendre sa place sans le prévenir.", "Toucher son bras pour changer son mouvement.", "Reprendre le geste lent avec une autre hauteur, à distance."],
+      "explication": "Tu reprends une qualité du geste et tu en changes une autre. Chacun conserve un espace confortable.",
+      "transfert": "Choisis deux qualités à explorer, par exemple lent et rapide. Propose une réponse à un geste de ton partenaire et explique ce que tu as gardé ou changé.",
+      "critere": "La réponse dansée se rattache au geste proposé et la description identifie au moins une qualité gardée ou transformée."
+    },
+    "en": {
+      "question": "Your partner improvises a slow hand movement. How can you respond while keeping a comfortable space between you?",
+      "choix": ["Move into their place without warning.", "Touch their arm to change their movement.", "Echo the slow gesture at a different height, with space between you."],
+      "explication": "You keep one movement quality and change another, while giving each person comfortable space.",
+      "transfert": "Choose two qualities to explore, such as slow and quick. Respond to a partner's gesture and explain what you kept or changed.",
+      "critere": "The movement responds to the partner and the description identifies at least one quality that stayed or changed."
+    }
+  },
+  "qc-pri-eps-005": {
+    "reponse": 1,
+    "fr-CA": {
+      "question": "Deux élèves font une suite de gestes à tour de rôle. Quel choix facilite la coopération et le passage de l’un à l’autre?",
+      "choix": ["Changer de place en même temps sans se regarder.", "S’entendre sur un signal, puis laisser le premier terminer avant de commencer.", "Accélérer jusqu’à dépasser l’autre élève."],
+      "explication": "Le signal commun donne à chacun le temps de préparer sa transition. Attendre son tour garde l’espace dégagé.",
+      "transfert": "Avec ton partenaire et l’enseignant, propose trois gestes simples et un signal de relais. Après un essai confortable, explique un changement qui améliore la transition ou la participation des deux partenaires.",
+      "critere": "La proposition décrit des gestes adaptés, un signal commun et un changement concret qui améliore la coopération."
+    },
+    "en": {
+      "question": "Two students take turns performing a sequence. Which choice helps them cooperate and change turns?",
+      "choix": ["Change places at the same time without looking.", "Agree on a signal and let the first student finish before the next starts.", "Move faster until you pass the other student."],
+      "explication": "A shared signal gives each person time to prepare. Taking turns keeps the space clear.",
+      "transfert": "With your partner and teacher, choose three comfortable actions and a turn-taking signal. After a trial, explain one change that improves the transition or helps both partners take part.",
+      "critere": "The plan includes suitable actions, a shared signal and a specific change that improves cooperation."
+    }
+  },
+  "qc-pri-mu-004": {
+    "reponse": 0,
+    "fr-CA": {
+      "question": "Deux instruments produisent un son aussi aigu et aussi fort l’un que l’autre. L’un semble doux, l’autre brillant. Quelle qualité aide à les reconnaître?",
+      "choix": ["Le timbre.", "La durée d’une minute.", "La distance sur la portée."],
+      "explication": "Le timbre est la couleur du son. Des sources sonores peuvent avoir des timbres différents à hauteur et intensité semblables.",
+      "transfert": "Avec la personne qui enseigne, compare le son de deux objets simples de la classe. Décris chaque son avec deux mots et relève une différence de timbre.",
+      "critere": "Les mots décrivent une qualité sonore observable et la comparaison ne se limite pas à « plus fort » ou « plus aigu »."
+    },
+    "en": {
+      "question": "Two instruments make sounds at the same pitch and loudness. One sounds soft-edged and the other sounds bright. What quality helps tell them apart?",
+      "choix": ["Timbre.", "The length of a minute.", "Distance on a music staff."],
+      "explication": "Timbre is the colour of a sound. Two sources can sound different at the same pitch and loudness.",
+      "transfert": "With your teacher, compare sounds made by two classroom objects. Describe each sound in two words and name one difference in timbre.",
+      "critere": "The words describe observable sound qualities, and the comparison goes beyond louder or higher."
+    }
+  },
+  "qc-pri-mu-005": {
+    "reponse": 2,
+    "fr-CA": {
+      "question": "Tu prépares une petite phrase chantée avec ton groupe. Quel choix aide à utiliser la voix confortablement?",
+      "choix": ["Commencer en criant pour couvrir le groupe.", "Retenir sa respiration le plus longtemps possible.", "Commencer doucement à une hauteur confortable et reprendre son souffle entre les phrases."],
+      "explication": "Un départ doux et des pauses permettent d’écouter sa voix et les autres sans forcer.",
+      "transfert": "Dis une courte phrase inventée à un volume confortable, puis redis-la avec un rythme différent. Indique où tu as choisi de respirer.",
+      "critere": "L’élève propose deux rythmes reconnaissables pour une phrase et nomme un endroit approprié pour respirer."
+    },
+    "en": {
+      "question": "You are preparing a short sung phrase with your group. Which choice helps you use your voice comfortably?",
+      "choix": ["Start by shouting over the group.", "Hold your breath as long as possible.", "Start softly at a comfortable pitch and breathe between phrases."],
+      "explication": "A soft start and pauses let you listen to your voice and the group without forcing your voice.",
+      "transfert": "Say a short phrase you made up at a comfortable volume. Say it again with a different rhythm, and note where you chose to breathe.",
+      "critere": "The learner proposes two recognisable rhythms for one phrase and names a sensible place to breathe."
+    }
+  },
+  "qc-pri-us-007": {
+    "reponse": 0,
+    "fr-CA": {
+      "question": "Une fiche situe une communauté côtière au Nunavik et décrit un déplacement près du littoral. Quelle conclusion peut-on tirer de cette seule fiche?",
+      "choix": ["Le littoral joue un rôle dans le déplacement décrit.", "Toutes les communautés inuites se déplacent de la même manière.", "La fiche décrit tous les déplacements de toutes les saisons."],
+      "explication": "La fiche permet de parler de cet exemple situé. Pour élargir l’observation, il faut comparer d’autres sources et d’autres lieux.",
+      "transfert": "Compare la fiche A, sur une communauté côtière, et la fiche B, sur une initiative de transmission locale. Donne un détail de chacune et indique ce que ces exemples ne suffisent pas à affirmer.",
+      "critere": "La réponse utilise deux indices du dossier et formule une limite sans généraliser aux communautés inuites."
+    },
+    "en": {
+      "question": "A note locates a coastal community in Nunavik and describes a trip along the coast. What can you conclude from this note alone?",
+      "choix": ["The coast is relevant to the trip described.", "All Inuit communities travel in the same way.", "The note describes every trip in every season."],
+      "explication": "The note supports a claim about this specific example. To make a wider claim, compare other sources and places.",
+      "transfert": "Compare note A about a coastal community and note B about a local learning initiative. Give one detail from each and say what these examples are not enough to establish.",
+      "critere": "The response uses two details from the lesson and gives a limit without generalising to all Inuit communities."
+    }
+  },
+  "qc-pri-us-008": {
+    "reponse": 1,
+    "fr-CA": {
+      "question": "Une frise présente des sociétés autochtones vers 1500, la fondation de Québec en 1608 et la reprise de l’administration par le roi en 1663. Quel repère vient en premier?",
+      "choix": ["La fondation de Québec.", "Les sociétés autochtones vers 1500.", "La reprise de l’administration par le roi."],
+      "explication": "Vers 1500 vient avant 1608 et 1663. Des sociétés autochtones occupaient et utilisaient déjà leurs territoires avant la fondation de Québec.",
+      "transfert": "Ajoute 1645 à la frise. Choisis un exemple de village et un exemple de déplacement saisonnier dans le dossier vers 1500. Indique quelle fiche appuie chacun de tes exemples.",
+      "critere": "La réponse place 1645 entre 1608 et 1663 et rattache deux exemples précis aux fiches pertinentes sans les généraliser."
+    },
+    "en": {
+      "question": "A timeline shows Indigenous societies around 1500, the founding of Québec in 1608, and the Crown taking over administration in 1663. Which entry comes first?",
+      "choix": ["The founding of Québec.", "Indigenous societies around 1500.", "The Crown taking over administration."],
+      "explication": "Around 1500 comes before 1608 and 1663. Indigenous societies already occupied and used their territories before Québec was founded.",
+      "transfert": "Add 1645 to the timeline. Choose one example of village life and one example of seasonal travel from the notes about 1500. Say which note supports each example.",
+      "critere": "The response places 1645 between 1608 and 1663 and cites two relevant examples without generalising beyond them."
+    }
+  }
+}

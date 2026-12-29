@@ -1,0 +1,1538 @@
+{
+  "qc-pri-ad-004": [
+    {
+      "id": "personnage-action",
+      "titre": "Un personnage a un but",
+      "objectif": "Montrer un personnage fictif et son intention par des indices de jeu.",
+      "duree": 45,
+      "materiel": [
+        "Papier pour trois cartes",
+        "Deux objets légers",
+        "Espace de jeu dégagé"
+      ],
+      "modelage": "Le personnage de Pomme veut déposer une lettre. Il regarde le panier, serre l’enveloppe, puis dit doucement « Je dois la remettre ici ». Son regard et sa réplique rendent son but visible. Le même personnage qui revient en hésitant garde son but en changeant son attitude.",
+      "pratique": "En duo, jouez une gardienne qui veut retrouver une clé, puis un visiteur qui veut repartir avec son carnet. Faites deviner chaque but avec un geste ou le mouvement d’un personnage en papier et une courte réplique. L’observateur nomme un indice puis les rôles changent.",
+      "transfert": "Crée un personnage qui veut récupérer une graine avant le rangement. Présente son but en vingt secondes ou avec trois images accompagnées de mots. Rends ce but visible par deux indices et explique-les ensuite.",
+      "critere": "Le jeu rend le but identifiable. Deux indices précis de geste, d’espace, de voix ou d’objet concordent avec ce but.",
+      "correction": "Attendus possibles pour la gardienne : regarder sous la table et dire « Où est ma clé ? ». Pour la graine, tendre la main vers l’enveloppe et annoncer l’heure de rangement constitue une preuve. Observer les indices, sans évaluer la mobilité ou l’expressivité naturelle.",
+      "question": {
+        "enonce": "Quel geste aide le public à comprendre qui cherche sa clé ?",
+        "choix": [
+          "Faire tourner une carte sans regarder autour de soi",
+          "Écarter des papiers en disant « Ma clé est sûrement ici »",
+          "S’immobiliser hors de la scène"
+        ],
+        "reponse": 1,
+        "explication": "Le geste de recherche et les mots convergent vers un but précis."
+      },
+      "sources": [
+        "qc-pri-ad-004"
+      ],
+      "repere": "Art dramatique · Exploiter des moyens corporels et vocaux dans une improvisation au 2e cycle"
+    },
+    {
+      "id": "obstacle-choix",
+      "titre": "Du but à l’obstacle",
+      "objectif": "Inventer une action qui change à cause d’un obstacle.",
+      "duree": 45,
+      "materiel": [
+        "Trois cartons début, changement et fin",
+        "Accessoires en papier",
+        "Chronomètre facultatif"
+      ],
+      "modelage": "Rami doit poser une pancarte au portail. Le vent la replie. Il change donc de stratégie et la tient avec deux pinces. Un second plan montre une boîte fermée qui pousse un autre personnage à demander de l’aide. Le résultat répond au problème introduit.",
+      "pratique": "Choisissez la situation « une invitation doit être lue sous la pluie » ou « un plan est caché derrière un gros livre ». Posez les trois cartes, jouez d’abord les étapes en images immobiles, puis ajoutez une transition. Dans une reprise, changez seulement l’obstacle et adaptez la fin. Présenter les images sur la table est possible.",
+      "transfert": "Joue ou manipule trois images pour une scène où un personnage veut signaler l’ouverture d’un kiosque mais découvre que l’écriteau est illisible. Choisis une action nouvelle et montre ce qu’elle produit. Ajoute une phrase expliquant le lien entre les étapes.",
+      "critere": "Scène avec but lisible, obstacle distinct, action modifiée et résultat cohérent. Un choix de jeu ou d’accessoire rend le changement observable.",
+      "correction": "Pour la pluie, protéger l’invitation sous un abri la rend lisible; pour le plan, déplacer un livre léger représenté par une carte peut suffire. Accepter un résultat qui échoue si la scène explique clairement la conséquence de l’action.",
+      "question": {
+        "enonce": "Quelle fin répond au problème de l’écriteau ?",
+        "choix": [
+          "Le personnage dit qu’il a réussi avant de le lire",
+          "Le personnage change de sujet et dessine un chat",
+          "Le personnage utilise des gros caractères et demande si le public peut les lire"
+        ],
+        "reponse": 2,
+        "explication": "La nouvelle action est liée à l’obstacle et son effet peut être vérifié."
+      },
+      "sources": [
+        "qc-pri-ad-004"
+      ],
+      "repere": "Art dramatique · Inventer une séquence avec développement de l’action"
+    },
+    {
+      "id": "reprise-spectateur",
+      "titre": "Réviser une scène avec un indice",
+      "objectif": "Apprécier un essai dramatique et modifier un choix de jeu.",
+      "duree": 45,
+      "materiel": [
+        "Fiche début, obstacle, action, fin",
+        "Deux objets légers"
+      ],
+      "modelage": "Après une scène de rangement, une spectatrice affirme « J’ai compris le début, car elle a dit qu’elle cherchait le panier. J’ai manqué l’arrivée du messager. » La troupe ajoute un temps d’arrêt, regarde vers l’entrée et reprend. L’observation décrit un passage précis.",
+      "pratique": "Jouez une courte scène où une carte a glissé derrière un pot. Le même duo joue d’abord sans pause, puis avec une pause avant de déplacer le pot. Les observateurs notent ce qui a rendu le changement lisible. Échangez les rôles avec une scène de boîte vide et comparez les deux essais.",
+      "transfert": "Présente à un observateur une scène originale d’au plus une minute où un message arrive au mauvais kiosque. Après son commentaire, change un geste, une pause ou un placement. Remets un relevé en trois phrases : indice observé, modification, effet constaté.",
+      "critere": "Rétroaction liée à un indice repérable et choix modifié à partir de cet indice. Le lien entre but, obstacle et fin est reconnaissable.",
+      "correction": "Une observation comme « J’ai vu le messager montrer la seconde carte après sa pause » fournit une preuve. Accueillir une interprétation différente et demander un détail du jeu qui la soutient.",
+      "question": {
+        "enonce": "Quel commentaire permet d’améliorer la scène ?",
+        "choix": [
+          "Je repère l’obstacle dès que la boîte vide est ouverte",
+          "Ça ne ressemble pas à mon idée",
+          "Tu devrais jouer comme moi"
+        ],
+        "reponse": 0,
+        "explication": "Le commentaire indique un moment vécu et un indice que la troupe peut discuter."
+      },
+      "sources": [
+        "qc-pri-ad-004"
+      ],
+      "repere": "Art dramatique · Apprécier en s’appuyant sur le langage dramatique"
+    }
+  ],
+  "qc-pri-ad-005": [
+    {
+      "id": "entrees-regards",
+      "titre": "Une scène visible du public",
+      "objectif": "Organiser le placement et les entrées pour rendre une interaction lisible.",
+      "duree": 45,
+      "materiel": [
+        "Plan rectangulaire sur feuille",
+        "Trois jetons ou figurines",
+        "Zone de jeu sans obstacle"
+      ],
+      "modelage": "Dessine un rectangle. Le public se trouve au bord du bas. Place une table à droite, un personnage derrière elle et l’autre à gauche. La réplique « Voilà le courrier » est le signal d’entrée. Après l’entrée, l’échange se déroule au milieu, sans table devant les gestes.",
+      "pratique": "Dessinez deux versions du plan pour une course de messages jouée au ralenti : dans A un bloc cache l’échange et dans B la table est sur le côté. Avec des jetons, testez la scène depuis le bord public. Changez ensuite le côté d’entrée et indiquez ce qui doit se déplacer.",
+      "transfert": "Organise la scène « Les deux livres échangés ». Deux personnes arrivent de côtés différents. Le signal est « La bibliothèque ferme ». Sur le plan, place le public, les deux accès et un espace de rencontre visible. Présente un essai avec des jetons ou de courts déplacements.",
+      "critere": "Plan légendé, signal observable et espace de rencontre visible du public. La version jouée respecte les repères proposés.",
+      "correction": "Un plan peut placer les accès aux coins et la rencontre au centre. Demander à un pair de regarder du bord public. Accepter les plans asymétriques et les jeux d’objets si la visibilité et le signal fonctionnent.",
+      "question": {
+        "enonce": "Où inscrire le repère qui aide à juger si une table cache l’échange ?",
+        "choix": [
+          "À la place du public",
+          "Au verso uniquement",
+          "À l’arrière de l’acteur qui ne bouge pas"
+        ],
+        "reponse": 0,
+        "explication": "Le plan se vérifie du point de vue des personnes qui verront la scène."
+      },
+      "sources": [
+        "qc-pri-ad-005"
+      ],
+      "repere": "Art dramatique · Organisation de l’espace et conventions de jeu"
+    },
+    {
+      "id": "replique-signal",
+      "titre": "Lire, jouer et donner un signal",
+      "objectif": "Interpréter un dialogue original à partir d’intentions et de signaux.",
+      "duree": 45,
+      "materiel": [
+        "Cartes de répliques",
+        "Deux cartes personnages"
+      ],
+      "modelage": "Dans le texte « Iris : J’ai une clé. » « Rémi : Montre-la après mon signe. » « Iris : Je la vois briller ! », tenir l’objet, attendre le signe de la main puis montrer la carte produit un enchaînement lisible. Une pause change l’effet sans changer les mots.",
+      "pratique": "Lisez ce dialogue en duo : « Jo : On cherche une carte bleue. » « Safia : Approche et regarde. » « Jo : Elle était dans le livre ! ». Essayez une fois le mystère et une fois le soulagement en choisissant une pause ou une orientation. L’observateur repère le signal dans chaque interprétation.",
+      "transfert": "Interprète ce texte en duo ou avec deux objets : « Ari : La boîte est arrivée. » « Noé : Attendons le feu vert. » « Ari : Voilà, on peut l’ouvrir. » Prévois un signal non sonore possible et montre le passage de l’attente au soulagement. Explique un choix de jeu.",
+      "critere": "Chaque réplique est repérable par la voix, un carton de dialogue ou un geste. L’action suit le signal. L’interprétation rend le passage perceptible.",
+      "correction": "Accepter un carton vert ou une main levée comme signal; l’ouverture vient après le signal. Un jeu calme qui détend l’objet ou les gestes après le signal peut rendre le soulagement.",
+      "question": {
+        "enonce": "Que fait le signal dans cette scène ?",
+        "choix": [
+          "Il désigne le costume le plus joli",
+          "Il indique le moment où l’action suivante commence",
+          "Il compte le nombre de spectateurs"
+        ],
+        "reponse": 1,
+        "explication": "Le signal coordonne l’action des deux rôles et rend l’enchaînement lisible."
+      },
+      "sources": [
+        "qc-pri-ad-005"
+      ],
+      "repere": "Art dramatique · Interpréter une courte séquence et observer ses conventions"
+    },
+    {
+      "id": "traces-de-scene",
+      "titre": "Deux lectures d’une mise en scène",
+      "objectif": "Comparer deux choix de mise en scène à partir de l’effet sur le public.",
+      "duree": 45,
+      "materiel": [
+        "Scène miniature en papier",
+        "Fiche de comparaison"
+      ],
+      "modelage": "Dans la scène d’un objet perdu, un personnage montre l’objet de dos (version A), puis montre le même objet de côté (version B). Un spectateur sur la gauche voit la version B, un spectateur éloigné doit aussi entendre ou lire une indication. On consigne ce que chacun a perçu.",
+      "pratique": "En petits groupes, essayez une scène de colis livré au bon endroit. Faites varier la position des personnages, puis le signal. Les observateurs disent « J’ai vu ou entendu… », puis « J’ai compris… ». Comparez une présentation avec figurines et une présentation avec jeu si souhaité.",
+      "transfert": "Présente deux versions du passage « un visiteur remet un billet au mauvais personnage ». Change un seul élément, puis fais observer les deux versions. Produis une fiche qui identifie ce qui a changé, ce que le public a compris dans chaque cas et ton choix pour le prochain essai.",
+      "critere": "Deux versions comparables, seul changement identifié, effet justifié par une observation plutôt que par une appréciation personnelle de l’interprète.",
+      "correction": "Exemple: l’observateur identifie mieux le destinataire lorsque le personnage s’oriente vers lui. Garder une conclusion nuancée si deux observateurs proposent des lectures différentes.",
+      "question": {
+        "enonce": "Quelle comparaison donne l’indice le plus utile ?",
+        "choix": [
+          "J’aime A, point final",
+          "B est plus difficile à jouer",
+          "Dans B, j’ai vu le billet changer de main au centre"
+        ],
+        "reponse": 2,
+        "explication": "L’indice visible précise ce que le public a compris grâce au placement."
+      },
+      "sources": [
+        "qc-pri-ad-005"
+      ],
+      "repere": "Art dramatique · Apprécier une représentation et communiquer son appréciation"
+    }
+  ],
+  "qc-pri-ap-004": [
+    {
+      "id": "laboratoire-textures",
+      "titre": "Deux façons de montrer la pluie",
+      "objectif": "Comparer deux procédés et choisir celui qui produit l’effet visé.",
+      "duree": 50,
+      "materiel": [
+        "Papier à dessin",
+        "Carton ondulé nettoyé et préparé par l’adulte",
+        "Crayons de cire non toxiques"
+      ],
+      "modelage": "Je vise des lignes de pluie nettes. Sur A, je dessine des lignes directement. Sur B, je pose la feuille sur un carton ondulé et frotte à plat avec la cire. B montre des lignes répétées, A permet de contrôler leur départ et leur longueur.",
+      "pratique": "Trace sur A des obliques espacées puis rapprochées. Fais sur B un frottage horizontal puis oblique en orientant le carton. Compare les quatre petites cases sur la même feuille. Décris au moins une différence de rythme ou de texture, puis dis laquelle convient à un rideau de pluie.",
+      "transfert": "Choisis l’intention « un vent doux » ou « un rideau de pluie ». Fais deux essais de format égal par deux procédés et crée une image de 15 à 20 cm qui emploie le procédé retenu. Annote l’endroit où l’effet est visible.",
+      "critere": "Deux essais comparables et à procédés distincts; choix justifié par une trace (texture, direction ou espacement) et réinvesti dans une production personnelle.",
+      "correction": "B peut montrer une répétition régulière; A peut donner des lignes qui varient progressivement. Accepter plusieurs solutions si les traces sont décrites. Prévoir l’observation de traces déjà réalisées comme alternative au toucher.",
+      "question": {
+        "enonce": "Quelle démarche explique le mieux ton choix de matériau ?",
+        "choix": [
+          "Choisir le plus cher",
+          "Comparer les deux textures sous le même éclairage et choisir selon l’effet",
+          "Changer de sujet à chaque essai"
+        ],
+        "reponse": 1,
+        "explication": "Comparer le même effet dans des conditions proches aide à relier l’observation au procédé choisi."
+      },
+      "sources": [
+        "qc-pri-ap-004"
+      ],
+      "repere": "Arts plastiques · Gestes transformateurs et textures au 2e cycle"
+    },
+    {
+      "id": "assemblage-contraste",
+      "titre": "Un relief à partir de formes simples",
+      "objectif": "Fabriquer une composition en relief qui attire le regard vers une forme.",
+      "duree": 50,
+      "materiel": [
+        "Papier de deux tons",
+        "Formes de carton souple préparées",
+        "Colle en bâton"
+      ],
+      "modelage": "Sur un fond clair, une petite forme sombre chevauche deux formes pâles. Je replie ses extrémités sur des appuis de papier pour qu’elle se détache légèrement. Le contraste de valeur attire le regard et l’ombre du relief renforce sa présence.",
+      "pratique": "Composez un abri à partir de trois formes. Dans le premier essai, juxtaposez-les; dans le second, superposez-les. Placez une forme sombre d’abord au centre, puis en bordure. Changez une variable à la fois et décrivez comment le regard circule.",
+      "transfert": "Avec quatre formes préparées, réalise « une arrivée au jardin ». Fais ressortir un élément grâce à un contraste et à une superposition. Présente un premier agencement, ton assemblage final et une phrase sur l’effet recherché.",
+      "critere": "Choix volontaire et lisible de contraste et de superposition. Comparaison entre deux états de l’assemblage. Collage stable sans outil dangereux.",
+      "correction": "Une forme sombre sur un fond clair visible au-dessus de deux formes illustre le contraste et la profondeur; d’autres solutions sont possibles. Le regard peut commencer ailleurs; la justification pointe une relation dans l’image.",
+      "question": {
+        "enonce": "Quelle option crée un chevauchement visible ?",
+        "choix": [
+          "Placer chaque forme à des coins opposés",
+          "Coller toutes les formes exactement au même endroit",
+          "Poser une forme en partie sur une autre en laissant voir leurs bords"
+        ],
+        "reponse": 2,
+        "explication": "Deux bords visibles et une zone commune rendent la superposition perceptible."
+      },
+      "sources": [
+        "qc-pri-ap-004"
+      ],
+      "repere": "Arts plastiques · Volume, superposition et contraste"
+    },
+    {
+      "id": "regards-sur-matiere",
+      "titre": "Décrire comment une matière produit un effet",
+      "objectif": "Comparer deux essais visuels en nommant des indices.",
+      "duree": 45,
+      "materiel": [
+        "Échantillons originaux faits en classe",
+        "Feuille séparée en deux colonnes"
+      ],
+      "modelage": "Dans un échantillon A, je vois cinq petits points sombres très serrés; dans un B, ils sont écartés au-dessus d’une ligne pâle. Je peux interpréter A comme une zone chargée et B comme une zone calme. Je nomme la densité des points qui soutient cette lecture.",
+      "pratique": "Fabrique deux petits échantillons de « chemin ». A utilise lignes longues et lisses, B des traits interrompus ou du papier froissé. En duo, chacun relève deux indices et écoute une interprétation différente. Reformule l’autre point de vue sans évoquer la personnalité de l’auteur.",
+      "transfert": "Sur les deux compositions originales décrites, A : rectangles empilés et striés, B : rectangles séparés et lisses, écris une phrase d’observation par composition, puis une phrase qui propose quel effet évoque le mieux une file d’attente et pourquoi. Illustre une observation par un petit croquis annoté.",
+      "critere": "Au moins deux faits visuels comparés; effet proposé relié au regroupement ou à la texture plutôt qu’à une note de goût.",
+      "correction": "Les rectangles rapprochés peuvent évoquer des personnes serrées; les rectangles séparés peuvent évoquer une file où l’on garde de l’espace. Les deux choix sont recevables si l’argument se rattache à l’image.",
+      "question": {
+        "enonce": "Quelle phrase décrit une forme observable ?",
+        "choix": [
+          "Les rectangles ont des traits répétés et sont proches",
+          "C’est réussi parce que j’adore les rectangles",
+          "La personne qui a fait ça est forcément pressée"
+        ],
+        "reponse": 0,
+        "explication": "La répétition et l’espacement des traits sont des indices qu’un autre observateur peut vérifier."
+      },
+      "sources": [
+        "qc-pri-ap-004"
+      ],
+      "repere": "Arts plastiques · Apprécier des images par le langage plastique"
+    }
+  ],
+  "qc-pri-ap-005": [
+    {
+      "id": "croquis-mouvement",
+      "titre": "Imaginer une image qui bouge",
+      "objectif": "Transformer une idée en image par le déplacement du regard.",
+      "duree": 50,
+      "materiel": [
+        "Feuilles",
+        "Crayons de couleur",
+        "Petits cartons pour isoler deux croquis"
+      ],
+      "modelage": "J’imagine une graine qui voyage. Je garde la même forme ovale dans deux croquis. Dans A elle est au centre avec des lignes horizontales; dans B je la place près du bas avec des obliques derrière elle et de l’espace devant. Je choisis B pour évoquer un mouvement montant.",
+      "pratique": "Dessine un objet de jardin inattendu. Teste une fois la répétition des lignes et une fois l’orientation des lignes. Trace une flèche au dos de chaque croquis pour toi-même; demande à un pair où son regard part. Modifie une orientation ou un espace libre avant de refaire l’essai.",
+      "transfert": "Invente un objet qui semble s’éloigner ou se rapprocher. Réalise deux croquis puis une composition personnelle. Sur une copie ou à côté de l’image, montre deux indices qui soutiennent ton intention.",
+      "critere": "Deux essais et une production; deux choix visibles en lien avec l’intention (placement, orientation, répétition, taille ou espace).",
+      "correction": "Les diagonales peuvent évoquer plusieurs directions selon leur placement. Le commentaire de l’élève doit relier choix et intention en pointant des indices. Laisser la liberté de dessiner, découper ou assembler.",
+      "question": {
+        "enonce": "Qu’est-ce qu’une intention de création ?",
+        "choix": [
+          "Une note reçue à la fin",
+          "L’effet ou l’idée que la création cherche à communiquer",
+          "La liste de tous les objets de la classe"
+        ],
+        "reponse": 1,
+        "explication": "« Donner l’idée d’un objet qui accélère » guide des choix visuels, même avant le premier trait."
+      },
+      "sources": [
+        "qc-pri-ap-005"
+      ],
+      "repere": "Arts plastiques · Réaliser une création personnelle avec intention"
+    },
+    {
+      "id": "affiche-public",
+      "titre": "Composer pour un visiteur",
+      "objectif": "Choisir des signes visuels lisibles pour un public et une fonction.",
+      "duree": 50,
+      "materiel": [
+        "Feuille A4",
+        "Crayons ou feutres non toxiques",
+        "Formes papier"
+      ],
+      "modelage": "Sur une affiche de prêt de livres, j’entoure un pictogramme de livre en sombre sur un fond clair. Je place « Prêt » au-dessus en grand et laisse les heures dans un coin en plus petit. À deux pas, l’observateur reconnaît d’abord le sujet, puis lit les détails en se rapprochant.",
+      "pratique": "Prépare deux versions d’un repère « Retour des outils ». Dans la première, remplis le fond; dans la seconde, laisse une marge claire autour du signe. Teste à distance sûre avec un pair qui ne connaît pas le sujet. Fais une seconde variation en modifiant le contraste.",
+      "transfert": "Crée une affiche pour « Échange de graines, samedi 10 h, table du parc ». Utilise un signe original, organise l’information principale et les renseignements. Fais lire l’affiche à un pair puis modifie un élément en précisant pourquoi.",
+      "critere": "Sujet, lieu et heure lisibles; distinction visible entre information principale et détail; une modification fondée sur un essai de lecture.",
+      "correction": "Un signe de deux mains et une graine accompagné d’un titre suffit s’il est clair. Accepter une affiche à texte dicté ou des lettres imprimées selon les besoins. L’élève doit décider de la composition.",
+      "question": {
+        "enonce": "Qu’est-ce qui aide un visiteur à comprendre une affiche en un coup d’œil ?",
+        "choix": [
+          "Placer les renseignements sur des bords que l’on coupe",
+          "Recouvrir le titre de formes sombres",
+          "Faire ressortir le titre ou le signe et regrouper les détails utiles"
+        ],
+        "reponse": 2,
+        "explication": "Une hiérarchie visible et des renseignements groupés rendent l’affiche facile à lire."
+      },
+      "sources": [
+        "qc-pri-ap-005"
+      ],
+      "repere": "Arts plastiques · Réaliser une création médiatique pour un destinataire"
+    },
+    {
+      "id": "mini-galerie",
+      "titre": "Chercher des indices dans une image",
+      "objectif": "Apprécier une composition et présenter une justification nuancée.",
+      "duree": 45,
+      "materiel": [
+        "Deux croquis originaux",
+        "Carnet",
+        "Crayons"
+      ],
+      "modelage": "A : un gros rond bleu au centre avec quatre petits ronds autour. B : cinq ronds de même taille alignés près du bord. Je peux repérer une forme dominante dans A grâce à sa taille. Dans B aucun rond ne domine par la taille, mais le groupe attire le regard vers le bord.",
+      "pratique": "Dessinez les deux images du modelage. Comparez-les d’abord en couleur, puis en niveaux de gris avec des crayons pâles et foncés. Chacun écrit une observation et une interprétation. Échangez les commentaires et soulignez les mots qui renvoient à des éléments visibles.",
+      "transfert": "Décris deux versions d’une affiche à partir des plans suivants. C : trois triangles larges près du haut et un petit carré isolé en bas. D : les mêmes formes serrées au centre. Choisis l’image qui t’évoque le mieux un groupe qui s’agrandit et explique ton interprétation avec deux indices.",
+      "critere": "Observation factuelle dans les deux versions; interprétation motivée par taille, arrangement ou espace. Respect des interprétations différentes.",
+      "correction": "Dans C, le carré éloigné peut évoquer quelqu’un qui s’approche. Dans D, la composition serrée peut évoquer un groupe rassemblé. Les arguments peuvent diverger; vérifier qu’ils reposent sur les formes décrites.",
+      "question": {
+        "enonce": "Quel énoncé est une observation commune aux deux affiches ?",
+        "choix": [
+          "Les deux montrent trois triangles et un carré",
+          "Les deux racontent que le carré a peur",
+          "Les deux évoquent la même émotion"
+        ],
+        "reponse": 0,
+        "explication": "Les formes et leur nombre sont décrits; une émotion serait une interprétation."
+      },
+      "sources": [
+        "qc-pri-ap-005"
+      ],
+      "repere": "Arts plastiques · Apprécier des créations à partir de la composition"
+    }
+  ],
+  "qc-pri-ccq-005": [
+    {
+      "id": "indices-message",
+      "titre": "Fait vérifiable, opinion et publicité",
+      "objectif": "Décrire l’intention d’un message fictif à partir de deux indices.",
+      "duree": 45,
+      "materiel": [
+        "Trois encadrés de texte fictifs",
+        "Crayons ou cartes de classement"
+      ],
+      "modelage": "L’avis « La bibliothèque ouvre samedi à 10 h » présente un horaire qu’on peut vérifier. « C’est le plus beau lieu du quartier » est une opinion. Dans « Prends vite notre sac de semences, il en reste peu », le verbe d’action et l’urgence soutiennent l’intention publicitaire.",
+      "pratique": "Avec les messages « Le kiosque est ouvert de midi à 15 h », « Ces graines sont les meilleures » et « Inscris-toi avant jeudi pour réserver », souligne l’information vérifiable, entoure l’opinion et repère l’invitation. Imagine une affiche dont une phrase contient à la fois un horaire et une invitation.",
+      "transfert": "Lis « L’échange de graines a lieu samedi à 10 h. Notre équipe a les plus beaux sacs. Inscris-toi aujourd’hui, les places sont limitées. » Classe chaque phrase et justifie l’intention d’influencer par deux indices du message.",
+      "critere": "Trois types de phrase correctement distingués et deux indices précis reliés à une intention possible de l’auteur.",
+      "correction": "Horaire = information vérifiable; plus beaux = jugement; inscris-toi aujourd’hui et places limitées = invitation et rareté. Distinguer « vérifiable » et « déjà vérifié ».",
+      "question": {
+        "enonce": "Quelle phrase contient surtout une opinion ?",
+        "choix": [
+          "« Le présentoir ouvre à 9 h. »",
+          "« La salle 2 est au premier étage. »",
+          "« C’est le plus joli présentoir du quartier. »"
+        ],
+        "reponse": 2,
+        "explication": "« Le plus joli » exprime un jugement qui dépend de la personne qui le formule."
+      },
+      "sources": [
+        "qc-pri-ccq-005"
+      ],
+      "repere": "PDA CCQ, p. 13–14 · Cibler les faits, les opinions et la publicité"
+    },
+    {
+      "id": "verifier-source",
+      "titre": "Un horaire, trois sources",
+      "objectif": "Vérifier une affirmation en comparant l’auteur, la date et l’information.",
+      "duree": 45,
+      "materiel": [
+        "Trois avis fictifs imprimés",
+        "Tableau auteur, date, objectif"
+      ],
+      "modelage": "A : programme de la bibliothèque daté du 8 mai, « jeudi 10 h »; B : blogue personnel du 2 mai, « je crois que c’est jeudi après-midi »; C : boutique qui annonce « viens acheter ton sac avant l’activité ». Je vérifie l’horaire auprès de la bibliothèque, qui organise l’activité et a publié une date précise.",
+      "pratique": "Pour le kiosque de plants, compare un avis du comité daté du 14 juin (« 9 h »), un souvenir raconté dans un blogue (« l’an dernier : 11 h ») et une annonce commerciale de sacs (« ce matin »). Cherche les dates et la relation de chaque auteur avec le kiosque. Refais avec l’annonce du comité non datée.",
+      "transfert": "Une messagerie écrit « l’atelier commence à 11 h ». La fiche de l’école du 6 octobre annonce 9 h. Un programme rectificatif de l’école du 8 octobre annonce 10 h. Quelle source utiliserais-tu et quelle question poserais-tu si les deux fiches restaient visibles ?",
+      "critere": "Choix motivé par l’auteur et la date, distinction entre la date du message et l’heure, et question de vérification réalisable.",
+      "correction": "Prendre d’abord le rectificatif du 8 octobre fourni par l’organisateur et vérifier que c’est pour le même atelier. L’ancienne fiche et le message peuvent avoir circulé de bonne foi. Aucun profil personnel ni compte nécessaire.",
+      "question": {
+        "enonce": "Quel indice aide le plus à vérifier le changement d’heure ?",
+        "choix": [
+          "Le nombre de couleurs sur la page",
+          "Un avis rectificatif, daté et provenant de l’organisateur",
+          "Une répétition du message sur plusieurs écrans sans auteur"
+        ],
+        "reponse": 1,
+        "explication": "La source qui organise l’activité et annonce une correction datée répond directement à la question."
+      },
+      "sources": [
+        "qc-pri-ccq-005"
+      ],
+      "repere": "PDA CCQ, p. 14 · Types de sources et critères de fiabilité"
+    },
+    {
+      "id": "choisir-de-partager",
+      "titre": "Décider avant de partager",
+      "objectif": "Évaluer un message pressant et choisir une action responsable.",
+      "duree": 45,
+      "materiel": [
+        "Cartons partager, vérifier, demander",
+        "Messages fictifs"
+      ],
+      "modelage": "Le message « Partage maintenant, sinon le jardin ferme » est pressant mais ne donne ni auteur ni date. Je choisis de vérifier auprès du comité du jardin. S’il contenait une image d’une personne, demander sa permission compterait aussi.",
+      "pratique": "Pour chaque cas, choisissez un carton et justifiez votre décision en duo. A : la ville publie un avis public daté. B : un blogue répète une rumeur et demande de faire vite. C : un ami propose une photo d’un élève et la personne représentée demande de la garder privée. Comparez deux raisons possibles de choisir attendre.",
+      "transfert": "Une affiche partagée dans un groupe affirme « Tous les kiosques sont annulés, transfère à tes amis ! ». Elle n’a ni date ni source. Écris une réponse à un camarade qui veut la diffuser. Donne deux indices et propose auprès de qui vérifier.",
+      "critere": "Deux indices repérés; décision de vérifier avant de relayer; formulation respectueuse envers le camarade.",
+      "correction": "Indices possibles : ordre pressant, absence de date, absence d’auteur, mot « tous » qui généralise. La vérification peut se faire auprès de l’école, de la bibliothèque ou du comité organisateur.",
+      "question": {
+        "enonce": "Quelle réponse aide à vérifier une rumeur ?",
+        "choix": [
+          "« Le message est urgent, je le transfère tout de suite. »",
+          "« Trouvons qui organise le kiosque et demandons si l’avis est à jour. »",
+          "« Si tout le monde le répète, c’est sûrement vrai. »"
+        ],
+        "reponse": 1,
+        "explication": "Le message manque d’indices vérifiables; la question posée à l’organisateur apporte une source."
+      },
+      "sources": [
+        "qc-pri-ccq-005"
+      ],
+      "repere": "PDA CCQ, p. 14 · Intention des auteurs et fiabilité"
+    },
+    {
+      "id": "informer-public",
+      "titre": "Créer un avis qui indique sa provenance",
+      "objectif": "Produire un message informatif qu’un destinataire peut vérifier.",
+      "duree": 45,
+      "materiel": [
+        "Feuille ou carton",
+        "Crayons",
+        "Fiche du kiosque fictif fournie dans l’activité"
+      ],
+      "modelage": "Je transforme « Notre activité est imbattable » en « Atelier de semis samedi de 10 h à 11 h, salle du Canal. Avis du Comité du Jardin, mis à jour le 15 mai. » L’heure, le lieu et l’auteur sont vérifiables. L’avis peut aussi dire ce qui est une invitation.",
+      "pratique": "Compare deux façons d’annoncer une exposition : « Venez, tout le monde adore cette expo ! » et « Images de plantes, samedi 14 h, bibliothèque, avis de la classe du 7 juin ». Réécris le premier texte avec trois détails de la seconde version. Ajoute ensuite une opinion en précisant qui la donne.",
+      "transfert": "Prépare un avis à propos de cette situation fictive : échange de sachets de graines, mercredi de 13 h à 14 h, cour du centre communautaire; l’équipe du centre a écrit l’avis le 20 septembre. Intègre une invitation identifiable et explique comment le lecteur peut vérifier l’information.",
+      "critere": "Provenance, date de l’avis, heure et lieu lisibles; invitation clairement identifiée; méthode de vérification pertinente.",
+      "correction": "L’avis peut contenir le texte « Apporte un sachet si tu le souhaites ». L’important est que cette invitation soit séparée de l’horaire et que la source soit clairement indiquée.",
+      "question": {
+        "enonce": "Quel ajout permet de vérifier l’avis sans deviner ?",
+        "choix": [
+          "Le nom de l’organisateur et la date de l’avis",
+          "Un point d’exclamation de plus",
+          "Une opinion anonyme"
+        ],
+        "reponse": 0,
+        "explication": "L’auteur et la date donnent des indices concrets pour confirmer le contenu."
+      },
+      "sources": [
+        "qc-pri-ccq-005"
+      ],
+      "repere": "PDA CCQ, p. 4 et p. 14 · Étayer une description et reconnaître la provenance"
+    }
+  ],
+  "qc-pri-ccq-006": [
+    {
+      "id": "observer-culture",
+      "titre": "Deux avis, deux observations",
+      "objectif": "Décrire une activité culturelle à partir du lieu, du moment et des pratiques annoncées.",
+      "duree": 45,
+      "materiel": [
+        "Deux notices fictives",
+        "Tableau lieu, moment et activité"
+      ],
+      "modelage": "L’avis « Place du Canal, samedi, cercle de contes à 10 h » annonce un lieu, un moment et une pratique. J’écris « Un cercle de contes est prévu » puisque je lis une annonce. Pour savoir ce qui a eu lieu, il me faudrait une observation ou un bilan.",
+      "pratique": "Comparez l’avis A « La bibliothèque invite à échanger des livres vendredi à 15 h » et B « La maison de quartier propose des jeux d’ombres samedi matin ». Relevez un point commun et une différence. Un pair vérifie que votre description correspond aux mots des avis.",
+      "transfert": "Décris l’avis fictif « Un atelier de fabrication de cerfs-volants est proposé dimanche à 11 h au parc du Ruisseau. On peut venir comme observateur ou fabriquer. » Rédige deux phrases neutres, puis une question sur ce que cet avis ne permet pas d’établir.",
+      "critere": "Lieu, moment et activité correctement relevés; distinction entre une annonce et une observation; question pertinente.",
+      "correction": "« Le parc du Ruisseau annonce un atelier dimanche à 11 h. Les deux façons de participer prévues sont observer ou fabriquer. » Une question possible porte sur le matériel réellement disponible.",
+      "question": {
+        "enonce": "Quelle formulation respecte le statut du document ?",
+        "choix": [
+          "« L’avis annonce un atelier dimanche. »",
+          "« Tous les enfants ont fabriqué un cerf-volant dimanche. »",
+          "« L’atelier a forcément été bruyant. »"
+        ],
+        "reponse": 0,
+        "explication": "Une annonce indique ce qui est prévu; les deux autres propositions ajoutent des conclusions que le document ne donne pas."
+      },
+      "sources": [
+        "qc-pri-ccq-006"
+      ],
+      "repere": "PDA CCQ, p. 3–5 et 14 · Observer et décrire avec contexte"
+    },
+    {
+      "id": "inclure-par-le-dialogue",
+      "titre": "Deux façons d’ouvrir un groupe",
+      "objectif": "Repérer un obstacle à la participation et proposer des adaptations en dialoguant.",
+      "duree": 45,
+      "materiel": [
+        "Scénarios écrits fictifs",
+        "Cartes de prise de parole"
+      ],
+      "modelage": "L’équipe d’Inès décide tout en parlant vite, puis Zoé arrive sans connaître la règle. On peut expliquer la règle avec un schéma ou organiser un premier tour accompagné. Les deux options visent l’obstacle de l’information; demander à Zoé permet de connaître sa préférence.",
+      "pratique": "Dans un groupe fictif, un élève veut jouer mais n’atteint pas les cartes au centre de la table. Proposez deux adaptations et discutez des effets. Comparez avec un cas où un élève préfère observer avant d’essayer. Reformulez le point de vue entendu avant de répondre.",
+      "transfert": "À l’atelier, un seul rôle est proposé à Léo car un autre participant dit qu’il « ne peut pas » faire le reste. Propose deux façons d’offrir un choix réel à Léo. Choisis une solution avec un pair et prépare une phrase à dire au groupe.",
+      "critere": "L’obstacle est identifié, deux options réalisables sont expliquées, et la solution donne à la personne une possibilité de choisir. Une reformulation fidèle fait partie de la démarche.",
+      "correction": "Exemples recevables : proposer un essai accompagné, présenter les rôles avec cartes ou adapter le matériel selon le choix de Léo. Ne pas lui attribuer une préférence sans lui demander.",
+      "question": {
+        "enonce": "Quelle phrase laisse une place au choix de Léo ?",
+        "choix": [
+          "« Tu seras observateur toute la journée. »",
+          "« Quels rôles aimerais-tu essayer, avec quelle aide si tu en veux une ? »",
+          "« On choisit pour toi parce qu’on te connaît déjà. »"
+        ],
+        "reponse": 1,
+        "explication": "La question permet de connaître sa préférence et son besoin avant de décider."
+      },
+      "sources": [
+        "qc-pri-ccq-006"
+      ],
+      "repere": "PDA CCQ, p. 6 et 14 · Dialoguer, inclusion et exclusion"
+    },
+    {
+      "id": "questionner-stereotype",
+      "titre": "Chacun peut choisir son rôle",
+      "objectif": "Reconnaître un stéréotype et décrire un effet sur les possibilités d’agir.",
+      "duree": 45,
+      "materiel": [
+        "Cartes de rôles fictifs",
+        "Feuille pour une règle de groupe"
+      ],
+      "modelage": "Une équipe affirme « seuls les garçons peuvent porter la pancarte ». Le choix repose sur une idée générale à propos des garçons plutôt que sur l’envie et les capacités de chaque personne. Un effet possible est de décourager quelqu’un qui voulait essayer. Je propose des rôles choisis ou un tour volontaire.",
+      "pratique": "Discutez de deux affirmations fictives : « les filles ne font que dessiner » et « les personnes qui parlent doucement n’ont pas d’idées ». Pour chacune, trouvez le groupe visé, proposez un effet possible et récrivez la phrase comme une règle équitable.",
+      "transfert": "Dans une histoire d’atelier, les responsables pensent que les plus jeunes ne peuvent pas accueillir les visiteurs. Décris un effet possible de cette idée et écris une règle qui permet à tous les volontaires d’essayer. Explique comment un soutien peut aider sans décider à leur place.",
+      "critere": "Stéréotype repéré, effet plausible identifié et proposition réalisable qui élargit les possibilités de participation.",
+      "correction": "Une règle possible est de demander qui souhaite accueillir puis de proposer une répétition en duo. Une personne peut aussi choisir de ne pas participer; aucun témoignage personnel demandé.",
+      "question": {
+        "enonce": "Qu’est-ce qui rend la première affirmation stéréotypée ?",
+        "choix": [
+          "Elle décrit le choix d’une personne précise",
+          "Elle propose un tour d’essai à tout le monde",
+          "Elle attribue une même capacité ou préférence à tout un groupe"
+        ],
+        "reponse": 2,
+        "explication": "Une affirmation générale sur un groupe ne dit pas ce que chaque personne veut ou peut faire."
+      },
+      "sources": [
+        "qc-pri-ccq-006"
+      ],
+      "repere": "PDA CCQ, p. 14 · Stéréotypes sexuels et de genre, vision de soi"
+    },
+    {
+      "id": "dire-et-respecter-une-limite",
+      "titre": "Une limite mérite d’être écoutée",
+      "objectif": "Distinguer un désir d’une limite personnelle et demander l’accord avant d’agir.",
+      "duree": 45,
+      "materiel": [
+        "Cartes de scènes fictives",
+        "Cartons choix, autre option et arrêt"
+      ],
+      "modelage": "Une participante veut un portrait du groupe. Noémie souhaite être dessinée, mais refuse que le dessin soit affiché. Son accord concernait le dessin seulement. Le groupe respecte cette limite et propose d’afficher un dessin de la table sans personne.",
+      "pratique": "Compare ces scènes fictives : un pair veut emprunter un objet; une personne préfère saluer de loin; une personne change d’idée sur la diffusion de son dessin. Propose une question pour demander l’accord et une réaction si la réponse est non. On peut répondre en choisissant des cartes.",
+      "transfert": "Dans une histoire, Aïda veut faire une photo souvenir et Yann veut participer au jeu sans paraître sur la photo. Écris deux répliques respectueuses pour comprendre sa limite et propose une façon de prendre la photo qui la respecte. Aucun récit personnel ni vraie image à partager.",
+      "critere": "Différence entre désir et limite formulée; demande d’accord claire; option qui respecte le refus sans pression.",
+      "correction": "Exemple : « Veux-tu rester hors de l’image ? On peut photographier les objets. » La limite doit être respectée si la personne refuse ou change d’idée.",
+      "question": {
+        "enonce": "Une personne avait accepté une photo privée et refuse sa diffusion. Que faire ?",
+        "choix": [
+          "Respecter le refus de diffuser",
+          "Diffuser quand même en petit groupe",
+          "Demander à la majorité de choisir pour elle"
+        ],
+        "reponse": 0,
+        "explication": "L’accord doit porter sur l’action précise. Une personne peut refuser la diffusion ou changer d’avis."
+      },
+      "sources": [
+        "qc-pri-ccq-006"
+      ],
+      "repere": "PDA CCQ, p. 14 · Désirs, limites personnelles et consentement"
+    },
+    {
+      "id": "demander-de-laide",
+      "titre": "Savoir à qui demander de l’aide",
+      "objectif": "Nommer des réactions possibles si un geste franchit une limite personnelle.",
+      "duree": 45,
+      "materiel": [
+        "Scène fictive à lire par l’adulte",
+        "Cartes aide, lieu sûr et adulte de confiance"
+      ],
+      "modelage": "Une personne insiste pour toucher Lila alors qu’elle se recule. Lila peut rejoindre un lieu où elle se sent plus en sécurité et en parler à un adulte de confiance. Si elle se fige ou qu’elle n’arrive pas à dire non, ce n’est pas sa faute. L’adulte l’écoute et prend en charge la suite.",
+      "pratique": "Avec l’adulte, classez les réactions possibles dans trois vignettes fictives : refuser un contact, partir si c’est possible, parler à un adulte maintenant ou plus tard. Pour une vignette où le premier adulte ne comprend pas, proposez comment parler à un autre. Les élèves peuvent passer leur tour. Aucun vécu personnel demandé.",
+      "transfert": "Dans une scène fictive, une personne demande à un enfant de garder secret un contact qui le met mal à l’aise. Choisis deux actions qui peuvent l’aider, et une phrase simple pour demander de l’aide. Tu peux répondre oralement à l’enseignant ou choisir des cartes neutres.",
+      "critere": "Deux actions appropriées ou deux personnes sûres identifiées dans la vignette et un message clair de demande d’aide. Responsabilité placée sur la personne qui franchit la limite.",
+      "correction": "L’adulte peut employer les mots « prévention des agressions sexuelles » et rappeler qu’un contact à caractère sexuel imposé n’est jamais la faute de l’enfant. Accueillir à part toute révélation, sans l’inscrire dans la plateforme ni demander de détails devant le groupe; suivre le protocole de l’école.",
+      "question": {
+        "enonce": "Si un premier adulte ne comprend pas, que peut faire le personnage ?",
+        "choix": [
+          "Attendre sans jamais en reparler",
+          "Expliquer la situation à tous ses camarades sans adulte",
+          "En parler à un autre adulte de confiance"
+        ],
+        "reponse": 2,
+        "explication": "Chercher un autre adulte aide à se faire entendre. L’enfant peut demander de l’aide même longtemps après."
+      },
+      "sources": [
+        "qc-pri-ccq-006"
+      ],
+      "repere": "PDA CCQ, p. 14 · Intégrité physique et prévention des agressions sexuelles"
+    },
+    {
+      "id": "croyances-points-de-vue",
+      "titre": "Des réponses différentes à une grande question",
+      "objectif": "Écouter des représentations variées du sens et indiquer ce qu’elles signifient.",
+      "duree": 45,
+      "materiel": [
+        "Cartes de paroles fictives",
+        "Mots de reformulation"
+      ],
+      "modelage": "À la question « Qu’est-ce qui donne du sens à une fête ? », un personnage dit « on se souvient ensemble », un autre « c’est une tradition religieuse importante pour moi », un autre « j’aime pouvoir aider le voisinage ». Je reformule chacune sans lui attribuer une croyance supplémentaire.",
+      "pratique": "Comparez deux descriptions fictives d’une célébration où les personnes expliquent leur raison de participer : transmettre une histoire familiale, apprécier un rituel religieux, retrouver des amis. Formulez une question ouverte qui permet d’en apprendre davantage sans demander les convictions des personnes de la classe.",
+      "transfert": "Un personnage allume une lumière pour se rappeler une personne; un autre interprète le même geste comme un symbole d’espoir; un troisième préfère lui rendre hommage par un dessin. Explique deux significations possibles et écris une question respectueuse qui ouvrirait le dialogue.",
+      "critere": "Deux points de vue correctement reformulés sans jugement ni généralisation. Question ouverte liée au sens de la pratique.",
+      "correction": "Les trois propositions décrivent des façons différentes d’attribuer un sens à un geste. Accepter « Qu’est-ce que cette lumière représente pour ton personnage ? ». Ne pas demander aux élèves d’identifier leur confession ou leur expérience de deuil.",
+      "question": {
+        "enonce": "Quelle question permet de mieux comprendre le point de vue du personnage ?",
+        "choix": [
+          "« Que représente ce geste pour toi dans l’histoire ? »",
+          "« Pourquoi ne fais-tu pas comme moi ? »",
+          "« Peux-tu prouver que ton geste est le seul bon ? »"
+        ],
+        "reponse": 0,
+        "explication": "Une question ouverte permet de préciser un sens sans le juger ni en imposer un autre."
+      },
+      "sources": [
+        "qc-pri-ccq-006"
+      ],
+      "repere": "PDA CCQ, p. 14 · Spiritualité et diversité des convictions"
+    },
+    {
+      "id": "stades-et-transition",
+      "titre": "Des étapes et des changements",
+      "objectif": "Reconnaître des étapes de vie et des façons diverses de vivre une transition.",
+      "duree": 45,
+      "materiel": [
+        "Cartes d’âges de la vie",
+        "Frise sans dates obligatoires",
+        "Texte fictif fourni"
+      ],
+      "modelage": "La frise « enfance, adolescence, âge adulte, vieillissement » aide à situer des étapes. Dans l’histoire de Mari, un adulte change de région et apprend à utiliser le transport local. On peut vivre des changements à plusieurs étapes; la frise situe le temps mais ne prédit pas le vécu.",
+      "pratique": "Classez ces scènes fictives : un enfant entre dans une nouvelle école, une adolescente s’occupe d’un projet de quartier, un adulte apprend un nouvel emploi, une personne âgée participe au jardin. Comparez les soutiens que pourraient choisir deux personnages. Lisez aussi « Une famille conserve une recette en souvenir d’une personne décédée » avec neutralité.",
+      "transfert": "Prépare une frise de quatre étapes. Pour deux histoires fictives, un enfant qui change de groupe et une personne âgée qui commence un loisir, propose un besoin et une forme de soutien. Dis comment la frise aide à comparer les histoires sans décider à la place des personnages.",
+      "critere": "Quatre étapes générales dans l’ordre; deux besoins ou soutiens plausibles; propos respectueux sur la diversité des expériences et les transitions.",
+      "correction": "Ne pas imposer un âge exact pour débuter chaque étape. Un besoin de repères, de compagnie ou d’information est recevable avec justification. Possibilité de choisir un exemple de transition sans faire de récit familial.",
+      "question": {
+        "enonce": "Que montre une frise des âges de la vie ?",
+        "choix": [
+          "Une façon obligatoire de vivre à chaque âge",
+          "Une suite générale d’étapes que les personnes vivent de façons diverses",
+          "La date précise de chaque changement chez toute personne"
+        ],
+        "reponse": 1,
+        "explication": "La frise donne des repères temporels. Les événements, les besoins et les soutiens varient d’une personne à l’autre."
+      },
+      "sources": [
+        "qc-pri-ccq-006"
+      ],
+      "repere": "PDA CCQ, p. 14 · Cycle de la vie et accompagnement des transitions"
+    },
+    {
+      "id": "habiter-et-observer",
+      "titre": "Habiter près de l’eau ou des champs",
+      "objectif": "Comparer des relations au territoire à partir de descriptions situées.",
+      "duree": 45,
+      "materiel": [
+        "Deux schémas textuels fictifs",
+        "Tableau milieu, activité et question"
+      ],
+      "modelage": "Dans le village fictif de la Rivière, une carte montre un quai et un sentier. Dans un quartier urbain fictif, elle montre un jardin collectif et une piste près d’un ruisseau. Je peux observer que les deux groupes ont accès à l’eau; leurs activités décrites diffèrent. La carte ne dit pas ce que chaque famille aime y faire.",
+      "pratique": "A : des résidents de la Côte organisent des promenades guidées et signalent les zones en travaux. B : une classe urbaine cultive des plants dans des bacs et récupère une partie de l’eau de pluie. Comparez l’utilisation du lieu et une façon d’en prendre soin. Reformulez le point de vue du partenaire.",
+      "transfert": "Deux lieux imaginés veulent organiser une activité : un groupe près d’une forêt propose d’observer les feuilles depuis le sentier, un groupe dans un quartier dense propose d’observer les arbres de rue. Décris un point commun, une différence et une question qui permettrait de mieux connaître la relation du groupe avec son milieu.",
+      "critere": "Deux éléments issus des descriptions, relation activité-milieu expliquée, question ouverte sans attribuer un intérêt identique à toutes les personnes.",
+      "correction": "Point commun : observer des arbres. Différence : sentier forestier ou rue. Une question peut porter sur ce qui change selon les saisons. Les lieux sont des exemples et non des descriptions générales du Québec.",
+      "question": {
+        "enonce": "Quelle observation se vérifie dans les deux cas ?",
+        "choix": [
+          "Les deux groupes entourent les mêmes arbres",
+          "Toutes les personnes préfèrent vivre en forêt",
+          "Les deux groupes prévoient d’observer des végétaux"
+        ],
+        "reponse": 2,
+        "explication": "Les deux fiches parlent d’arbres ou de feuilles, dans deux milieux différents."
+      },
+      "sources": [
+        "qc-pri-ccq-006"
+      ],
+      "repere": "PDA CCQ, p. 14 · Relation avec la nature, façons d’habiter le territoire"
+    }
+  ],
+  "qc-pri-da-004": [
+    {
+      "id": "temps-espace",
+      "titre": "Deux phrases et une pause",
+      "objectif": "Composer deux phrases dansées avec un contraste de durée.",
+      "duree": 45,
+      "materiel": [
+        "Espace dégagé et délimité",
+        "Cartes A, B et pause",
+        "Chaise stable facultative"
+      ],
+      "modelage": "A : les mains tracent une courbe pendant quatre temps, puis s’arrêtent deux temps. B : les poignets dessinent trois petits angles, un par temps, puis on tient un temps. Une pause sépare le trajet tranquille et le mouvement découpé. Les gestes se font assis, debout ou avec un objet léger.",
+      "pratique": "Convenez d’un espace où chacun peut étendre le bras confortablement sans toucher un autre élève. Essayez A–pause–B puis B–pause–A. Reprenez avec deux durées de pause et demandez à l’observateur de nommer le passage qui lui semble marquer le changement.",
+      "transfert": "Compose deux phrases de trois actions au plus pour évoquer « vent calme, vent agité ». Choisis l’ordre, place une pause et présente deux essais. Note le rôle de la pause et dessine un signe pour chaque phrase.",
+      "critere": "Les deux phrases sont distinctes, la pause est volontaire et l’ordre peut être refait. Le choix est expliqué à partir d’une qualité visible.",
+      "correction": "Un premier trajet continu et un second plus découpé suffisent. Observer les variations du mouvement, pas l’amplitude ou la vitesse maximale. Éviter contact, saut, course et pivots brusques.",
+      "question": {
+        "enonce": "Quel élément aide à distinguer deux phrases sans ajouter de geste ?",
+        "choix": [
+          "Un costume plus coloré",
+          "Un temps d’arrêt entre les phrases",
+          "Un changement du nom de l’élève"
+        ],
+        "reponse": 1,
+        "explication": "La pause marque le passage entre deux parties de la composition."
+      },
+      "sources": [
+        "qc-pri-da-004"
+      ],
+      "repere": "Danse · Agencer le temps et les qualités du mouvement"
+    },
+    {
+      "id": "reprendre-a-b-a",
+      "titre": "Reconnaître un motif qui revient",
+      "objectif": "Interpréter une composition originale et rendre visible le retour d’un motif.",
+      "duree": 45,
+      "materiel": [
+        "Cartes A et B",
+        "Espace personnel",
+        "Comptage parlé facultatif"
+      ],
+      "modelage": "A se joue sur quatre temps : ouvrir doucement les mains, les garder ouvertes, fermer doucement, rester immobile. B fait deux petits gestes latéraux, puis une pause. Rejouer A produit la forme A–B–A. Les spectateurs reconnaissent les ouvertures et fermetures à leur retour.",
+      "pratique": "En duo, jouez A–B–A au ralenti. Dans la deuxième version, changez seulement le niveau de B, par exemple des mains à hauteur de taille plutôt qu’au milieu du buste. Un observateur lève une carte quand il reconnaît le retour de A. Exécutez tout dans l’espace personnel.",
+      "transfert": "Prépare un enchaînement A–B–A sur le thème « ouvrir, chercher, rouvrir ». Trace ton aide-mémoire. Présente-le avec la même phrase A au début et à la fin, puis explique deux indices que le groupe pouvait reconnaître.",
+      "critere": "Les trois parties s’enchaînent dans l’ordre prévu. La reprise reste identifiable par deux éléments (forme, rythme, direction, pause).",
+      "correction": "Accepter des gestes du regard, d’une main ou d’un objet. Vérifier que les changements de B n’effacent pas le retour de A. Un observateur peut confirmer l’indice indépendamment de la forme choisie.",
+      "question": {
+        "enonce": "À quel moment un motif A revient-il dans A–B–A ?",
+        "choix": [
+          "Au début du B",
+          "Deux fois de suite avant B",
+          "Après la partie B"
+        ],
+        "reponse": 2,
+        "explication": "Dans la forme A–B–A, le premier motif encadre la deuxième partie."
+      },
+      "sources": [
+        "qc-pri-da-004"
+      ],
+      "repere": "Danse · Interpréter des phrases et reconnaître les structures"
+    },
+    {
+      "id": "apprecier-qualites",
+      "titre": "Observer un trajet dansé",
+      "objectif": "Décrire deux qualités de mouvement et comparer leurs effets.",
+      "duree": 45,
+      "materiel": [
+        "Deux cartes de phrases originales",
+        "Feuille d’observation",
+        "Espace sécuritaire"
+      ],
+      "modelage": "Deux versions d’une même phrase : A trace une vague continue vers la droite; B trace la même vague en trois segments entrecoupés de pauses. La direction reste la même, la continuité change. Un spectateur peut ressentir le calme dans A et la surprise dans B et donner des indices.",
+      "pratique": "Avec un partenaire, montrez une petite trajectoire droite et une courbe, puis changez le débit d’une des deux. L’observateur note deux faits vérifiables sans commentaire sur le corps du partenaire. Alternez les rôles. Comparez les mots « continu », « découpé », « lent » et « rapide » à votre échelle confortable.",
+      "transfert": "Compare la phrase A « deux gestes courbes et un arrêt net » et B « deux gestes droits et un arrêt progressif ». Fais-les jouer ou montre-les avec un objet. Décris deux différences et choisis une version pour illustrer de la surprise en justifiant par un détail.",
+      "critere": "Deux qualités repérées et formulées avec du vocabulaire de mouvement. Un choix est appuyé sur un indice qui a été observé.",
+      "correction": "Un arrêt net ou une rupture de direction peut faire penser à la surprise. Distinguer vitesse d’exécution et amplitude. Un dessin séquentiel ou une description peut compléter l’observation orale.",
+      "question": {
+        "enonce": "Quel énoncé décrit la qualité du mouvement ?",
+        "choix": [
+          "Le geste ralentit avant de s’arrêter",
+          "Le partenaire est meilleur que moi",
+          "L’histoire mérite une note élevée"
+        ],
+        "reponse": 0,
+        "explication": "Ralentir est une variation concrète qui peut être revue dans l’exécution."
+      },
+      "sources": [
+        "qc-pri-da-004"
+      ],
+      "repere": "Danse · Apprécier une danse à l’aide de critères observables"
+    }
+  ],
+  "qc-pri-da-005": [
+    {
+      "id": "regle-improvisee",
+      "titre": "Inventer à partir d’une règle",
+      "objectif": "Improviser deux réponses différentes à une même contrainte expressive.",
+      "duree": 45,
+      "materiel": [
+        "Cartes courbe, droit, arrêt",
+        "Espace libre marqué au sol",
+        "Assise stable si nécessaire"
+      ],
+      "modelage": "La règle est « dessiner une courbe continue ». Je peux la montrer avec ma main le long d’un trajet vers le haut, puis avec mon regard le long d’une courbe plus basse. La règle reste perceptible malgré deux choix différents. Les gestes restent petits et sans contact.",
+      "pratique": "Tire une carte et invente deux réponses à « avancer par à-coups ». Reprends avec « traverser un nuage au ralenti ». Un partenaire note l’indice qu’il a vu, puis vous inversez les rôles. Le mouvement peut être mis en œuvre avec un objet tenu sans lancer.",
+      "transfert": "Choisis la règle « s’arrêter deux fois puis reprendre ». Improvise deux phrases brèves dont les directions ou niveaux diffèrent. Explique ce qui est resté commun et une décision prise sur le moment.",
+      "critere": "Deux propositions différentes, deux arrêts perceptibles par proposition et un élément commun nommé; respect de l’espace.",
+      "correction": "Une main peut s’arrêter, reprendre et s’arrêter ailleurs ou l’objet peut marquer deux pauses. Éviter les postures forcées, les sauts, contacts ou vitesse imposés.",
+      "question": {
+        "enonce": "Que peux-tu changer en conservant la règle des deux arrêts ?",
+        "choix": [
+          "Le nombre d’arrêts",
+          "La direction des mouvements entre les arrêts",
+          "L’obligation d’attendre chaque arrêt"
+        ],
+        "reponse": 1,
+        "explication": "On peut varier le trajet tant que la contrainte reste visible."
+      },
+      "sources": [
+        "qc-pri-da-005"
+      ],
+      "repere": "Danse · Inventer en explorant un principe de mouvement"
+    },
+    {
+      "id": "repondre-sans-contact",
+      "titre": "Improviser en écho",
+      "objectif": "Reprendre un élément du geste d’un pair et le transformer dans son espace.",
+      "duree": 45,
+      "materiel": [
+        "Deux repères de place",
+        "Cartes rythme, direction et niveau"
+      ],
+      "modelage": "Lina dessine un zigzag avec sa main dans son espace. Idriss garde le zigzag et le fait plus lentement. Il attend l’arrêt de Lina pour commencer. Les deux gestes sont reliés par la forme, tout en restant distincts.",
+      "pratique": "En duo et à distance confortable, proposez un geste, marquez l’arrêt, puis laissez le partenaire en garder la forme et changer le niveau. Essayez l’inverse en changeant la direction ou la durée. Si un partenaire utilise une carte, montrez votre réponse avec un objet ou une autre carte.",
+      "transfert": "Construisez un échange de quatre tours à partir d’une règle commune : conserver le trajet choisi par le partenaire et changer la durée. Faites observer la reprise et la transformation. Dessinez deux flèches ou dictez une description qui permet de reconnaître un tour.",
+      "critere": "Quatre interventions alternées; un trajet repris et une durée changée de façon visible; attente du signal et respect des espaces.",
+      "correction": "L’observateur peut dire « le second trajet est aussi courbe, mais il prend quatre temps ». Éviter le contact et les gestes imposés; si le signal sonore est inaccessible, choisir une carte.",
+      "question": {
+        "enonce": "Le partenaire fait une courbe lente. Pour suivre « même trajet, autre durée », que peux-tu faire ?",
+        "choix": [
+          "Une ligne droite à la même vitesse",
+          "Une courbe un peu plus brève",
+          "Un geste sans regarder le début et la fin"
+        ],
+        "reponse": 1,
+        "explication": "La forme est conservée et la durée varie."
+      },
+      "sources": [
+        "qc-pri-da-005"
+      ],
+      "repere": "Danse · Répondre au mouvement d’autrui et composer une interaction"
+    },
+    {
+      "id": "observer-et-ajuster",
+      "titre": "Transformer après observation",
+      "objectif": "Expliquer l’effet d’une improvisation, puis la reprendre en gardant sa règle.",
+      "duree": 45,
+      "materiel": [
+        "Trace d’observation papier",
+        "Deux cartes de qualité"
+      ],
+      "modelage": "On improvise sur « doux puis net ». Une observatrice repère le changement grâce à l’effet d’une pause, mais elle ne voit pas l’élan du début. À la reprise, l’élève augmente légèrement la durée continue sans agrandir son geste.",
+      "pratique": "Interprétez en petit groupe une contrainte « court, long, court ». Un observateur nomme un passage très lisible et un passage à clarifier. Essayez ensuite « bas, moyen, bas » ou une variante avec objets posés. Refaites une seule modification choisie.",
+      "transfert": "Choisis une contrainte « fluide puis saccadé ». Improvise un premier essai et écoute une observation. Présente un second essai avec une modification. Nomme le détail changé et explique l’effet que tu recherches.",
+      "critere": "Contrainte perceptible aux deux essais; commentaire lié à une qualité visible; modification volontaire justifiée.",
+      "correction": "Pour clarifier, l’élève peut rallonger la première phase ou insérer un arrêt avant les gestes découpés. Accepter une explication dictée ou présentée par des cartes.",
+      "question": {
+        "enonce": "Quel retour aide à reprendre un mouvement ?",
+        "choix": [
+          "« J’ai vu l’arrêt, mais la partie fluide était très courte. »",
+          "« Je n’aime pas cette personne. »",
+          "« La prochaine fois, fais autre chose. »"
+        ],
+        "reponse": 0,
+        "explication": "Le commentaire cite une observation que l’élève peut utiliser pour ajuster sa phrase."
+      },
+      "sources": [
+        "qc-pri-da-005"
+      ],
+      "repere": "Danse · Appréciation descriptive entre deux essais"
+    }
+  ],
+  "qc-pri-eps-005": [
+    {
+      "id": "departs-freins",
+      "titre": "Se déplacer et s’arrêter avec contrôle",
+      "objectif": "Enchaîner départ, déplacement et arrêt dans un espace personnel.",
+      "duree": 45,
+      "materiel": [
+        "Sol plat et dégagé",
+        "Repères en papier ou cônes souples",
+        "Cartes départ et arrêt"
+      ],
+      "modelage": "Je pars au signal, avance à mon rythme vers le premier repère, ralentis avant le second et m’arrête sans le toucher. Assis, je peux déplacer une main vers deux repères à portée et freiner le geste au second. L’adulte montre comment regarder le trajet avant de partir.",
+      "pratique": "Reproduis deux fois le trajet entre deux cônes séparés d’environ deux mètres, si l’espace est adapté. Essaie ensuite la version avec un repère latéral. Garde une distance confortable, choisis de marcher ou utilise ton aide habituelle. Si le trajet est trop petit, reste en place et dirige un objet souple.",
+      "transfert": "Crée une suite de trois actions au choix : départ vers un repère, changement de direction progressif, arrêt. Montre-la deux fois au même rythme sûr et nomme un détail qui t’aide à contrôler la fin.",
+      "critere": "L’ordre des trois actions est observable, le déplacement reste dans la zone et l’arrêt est contrôlé. Un ajustement est nommé.",
+      "correction": "L’arrêt s’amorce avant le repère, sans choc ni perte de contrôle. Accepter des déplacements d’objet, une position assise, un repère plus proche ou un temps de plus. L’adulte vérifie l’espace; arrêter si douleur.",
+      "question": {
+        "enonce": "Quand préparer l’arrêt ?",
+        "choix": [
+          "Après avoir touché le repère",
+          "Un peu avant le repère",
+          "Au moment de démarrer, sans regarder"
+        ],
+        "reponse": 1,
+        "explication": "Ralentir avant le repère facilite un arrêt maîtrisé."
+      },
+      "sources": [
+        "qc-pri-eps-005"
+      ],
+      "repere": "Éducation physique · Agir : adapter un déplacement et son contrôle"
+    },
+    {
+      "id": "rouler-ajuster",
+      "titre": "Ajuster une action de manipulation",
+      "objectif": "Doser un geste et utiliser les observations pour améliorer la précision.",
+      "duree": 45,
+      "materiel": [
+        "Balle souple légère ou boule de papier",
+        "Deux cibles larges en ruban",
+        "Sol ou table stable"
+      ],
+      "modelage": "Une balle souple roule trop loin lorsque mon geste est ample. Je l’essaie avec moins de force depuis la même ligne. Elle s’arrête plus près de la cible; je change la force seule pour savoir ce qui a aidé.",
+      "pratique": "Fais deux essais vers une ligne proche et deux essais vers une ligne un peu plus éloignée dans un couloir vide. Essaie sur une table avec une boule de papier si le sol est inaccessible. Note « trop court », « près » ou « trop loin », puis dis ce que tu ajustes. Les ramasseurs attendent l’arrêt.",
+      "transfert": "Depuis une ligne choisie, fais trois essais pour arrêter un objet souple dans une zone large. Avant le dernier, annonce un changement de direction ou de force. Montre où l’objet s’est arrêté et explique si le changement a rapproché la trajectoire de ton intention.",
+      "critere": "Contrôle de l’objet; un ajustement explicite à partir d’un indice; respect des règles de circulation.",
+      "correction": "Choisir une force plus douce après un dépassement ou réorienter le geste après un écart latéral. La qualité de la preuve est l’ajustement, même lorsque la cible est manquée. Adapter distance, hauteur et outil.",
+      "question": {
+        "enonce": "La balle dépasse le repère deux fois. Quel essai compare un seul changement utile ?",
+        "choix": [
+          "Rouler avec moins de force depuis la même place",
+          "Changer à la fois de balle, de départ et de cible",
+          "Déplacer la cible pendant que la balle avance"
+        ],
+        "reponse": 0,
+        "explication": "Réduire la force avec les autres conditions stables aide à tester l’effet du geste."
+      },
+      "sources": [
+        "qc-pri-eps-005"
+      ],
+      "repere": "Éducation physique · Agir : manipuler un objet souple en sécurité"
+    },
+    {
+      "id": "equilibre-enchaine",
+      "titre": "Trouver une position stable",
+      "objectif": "Composer une séquence avec équilibre, mouvement et arrêt.",
+      "duree": 45,
+      "materiel": [
+        "Tapis plat si l’adulte le juge utile",
+        "Chaise stable",
+        "Cartes d’actions"
+      ],
+      "modelage": "À partir d’une position stable, je fais glisser doucement les deux mains vers mes côtés, puis je ramène une main au repère devant moi. Je laisse une courte pause au milieu. Je garde des points d’appui confortables, loin des passages.",
+      "pratique": "Essaie deux suites. A : rapprocher les mains, les écarter puis revenir au repos. B : faire un petit déplacement, s’arrêter en gardant ses appuis puis viser un repère avec un geste. Alterne la durée de la pause et demande à l’observateur quel passage a l’air le plus contrôlé.",
+      "transfert": "Choisis trois actions entre orienter, déplacer un objet léger, faire une pause stable, changer le niveau d’une main et revenir à la position de départ. Présente deux répétitions. Choisis la position stable à conserver et explique son utilité.",
+      "critere": "Enchaînement reconnaissable et reproductible, pause stable et transitions adaptées aux capacités de l’élève.",
+      "correction": "Des gestes du haut du corps avec appuis stables suffisent. La position peut être assise, aidée ou debout. Aucun équilibre sur un meuble, aucune posture tenue dans l’inconfort.",
+      "question": {
+        "enonce": "Qu’est-ce qui rend une pause contrôlée ?",
+        "choix": [
+          "Fermer les yeux lorsque la surface est inconnue",
+          "Reprendre une position confortable sur des appuis stables",
+          "Soutenir son poids sur un meuble mobile"
+        ],
+        "reponse": 1,
+        "explication": "Des appuis adaptés permettent de ralentir et de repartir sans perte de contrôle."
+      },
+      "sources": [
+        "qc-pri-eps-005"
+      ],
+      "repere": "Éducation physique · Agir : stabilité et enchaînement"
+    },
+    {
+      "id": "coop-relai",
+      "titre": "Coopérer avec un signal choisi",
+      "objectif": "Planifier et réviser une action coopérative sans contact.",
+      "duree": 45,
+      "materiel": [
+        "Deux couloirs distincts",
+        "Carton vert et carton rouge",
+        "Instrument sonore discret facultatif"
+      ],
+      "modelage": "Au carton vert, Amine se déplace dans son couloir et dépose son repère. Il revient au départ et lève la main. Mina s’engage dans son propre couloir quand elle voit ce signe. Chaque élève peut choisir une façon de se déplacer et d’attendre.",
+      "pratique": "En duo, choisissez un signal visuel ou auditif accessible aux deux personnes. Réalisez un premier passage avec un déplacement ou un geste sur table; échangez les rôles. Reprenez en remplaçant un signal difficile à voir. Discutez de l’effet de ce changement.",
+      "transfert": "En duo, préparez un relais non chronométré, avec deux actions par personne et deux espaces séparés. Montrez deux relais après vous être entendus sur le signal. Chacun explique une adaptation qui l’a aidé ou qui a aidé le partenaire.",
+      "critere": "Les deux rôles participent, le signal commun déclenche la bonne action, l’espace d’autrui est respecté et une amélioration est expliquée.",
+      "correction": "Un carton tenu à hauteur convenue ou une courte indication parlée peut être un signal. La preuve est la coordination et l’écoute du partenaire, sans classement basé sur la vitesse.",
+      "question": {
+        "enonce": "Quel choix aide un partenaire qui voit mal le signe de la main ?",
+        "choix": [
+          "Lever la main encore plus loin de lui",
+          "S’entendre sur un son discret ou un repère visuel accessible",
+          "Le remplacer dans le relais"
+        ],
+        "reponse": 1,
+        "explication": "Une adaptation choisie ensemble donne à chacun un signal qu’il peut percevoir."
+      },
+      "sources": [
+        "qc-pri-eps-005"
+      ],
+      "repere": "Éducation physique · Interagir : plan commun et ajustements"
+    },
+    {
+      "id": "habitude-mouvement",
+      "titre": "Prévoir une pause active",
+      "objectif": "Élaborer une habitude active réaliste et l’ajuster à partir d’observations.",
+      "duree": 45,
+      "materiel": [
+        "Fiche de planification",
+        "Deux espaces de mouvement choisis avec un adulte",
+        "Eau accessible"
+      ],
+      "modelage": "Sam veut bouger après sa lecture. Il choisit de marcher dans un espace autorisé avant de ranger son livre, ou de faire des gestes assis si le lieu est occupé. Après l’essai, il note « j’ai pu continuer confortablement » et garde la version qui lui convient.",
+      "pratique": "Étudie les cas de Leïla, dont le trajet extérieur est fermé, et de Robin, qui se fatigue vite aujourd’hui. Propose une version simple d’activité à chacun et un signal qui leur indique de ralentir ou de prendre une pause. Essaie une variante avec l’accord d’un adulte.",
+      "transfert": "Planifie un court moment actif dans une journée fictive ou dans une journée réelle avec un adulte. Décris le moment, l’espace, la façon de s’arrêter et une variante plus douce. Après un essai supervisé, dicte ou note un indice de confort et une amélioration.",
+      "critere": "Plan réaliste, limite de confort respectée, variante accessible et réflexion appuyée par un indice dégagé après l’essai.",
+      "correction": "Une marche dans la cour autorisée ou des gestes de bras assis peuvent fonctionner. Vérifier qu’un adulte est informé, que l’arrêt est possible et qu’aucune donnée médicale ou privée n’est demandée.",
+      "question": {
+        "enonce": "Quel élément rend un plan plus adaptable ?",
+        "choix": [
+          "Choisir le même effort tous les jours même en cas de gêne",
+          "Prévoir une activité accessible et une variante plus calme",
+          "Demander un résultat avant le premier essai"
+        ],
+        "reponse": 1,
+        "explication": "Une variante permet d’ajuster l’activité au lieu, aux besoins et au confort."
+      },
+      "sources": [
+        "qc-pri-eps-005"
+      ],
+      "repere": "Éducation physique · Adopter un mode de vie sain et actif : planifier et réfléchir"
+    }
+  ],
+  "qc-pri-mu-004": [
+    {
+      "id": "ecouter-timbres",
+      "titre": "Écouter sans voir",
+      "objectif": "Distinguer des timbres par des indices entendus.",
+      "duree": 45,
+      "materiel": [
+        "Papier froissé",
+        "Deux crayons solides manipulés doucement",
+        "Petite boîte de carton vide",
+        "Paravent"
+      ],
+      "modelage": "L’adulte froisse légèrement le papier : de petits crépitements rapprochés se succèdent. Il frappe ensuite doucement les crayons l’un contre l’autre : l’attaque est plus nette et se termine vite. Il joue à intensité confortable. Le timbre est la qualité qui aide à distinguer deux sources d’un même volume.",
+      "pratique": "Écoutez et décrivez papier, crayons et boîte frappée doucement. L’adulte fait les paires papier–boîte puis crayons–papier en cachant les sources. Comparez « sec », « qui vibre », « série de petits sons » à vos essais. Prévoir l’observation des vibrations de papiers et un affichage visuel selon le besoin.",
+      "transfert": "Prépare deux sons parmi papier, crayons ou boîte. Fais-les entendre dans un ordre que tu choisis. Ton partenaire note la source devinée et un indice pour chacune. Remets la liste des sources réelles et une phrase de comparaison.",
+      "critere": "Deux sons produits à intensité confortable, deux indices perceptibles distingués et lien entre l’action et le timbre; observations vérifiables par essai.",
+      "correction": "Le papier crépite de façon irrégulière et la boîte peut donner une frappe sourde; les sons varient selon le matériel. Accepter les indices réellement perceptibles. Ne pas juger la sensibilité auditive ni utiliser un volume fort.",
+      "question": {
+        "enonce": "Quelle comparaison porte sur le timbre ?",
+        "choix": [
+          "Le papier et la boîte sont posés à gauche",
+          "Le papier crépite et la boîte donne une frappe sourde",
+          "Le son arrive avant la récréation"
+        ],
+        "reponse": 1,
+        "explication": "Les mots décrivent la qualité des sons qui permet de les distinguer."
+      },
+      "sources": [
+        "qc-pri-mu-004"
+      ],
+      "repere": "Musique · Identifier et apprécier les timbres"
+    },
+    {
+      "id": "ostinato-original",
+      "titre": "Garder une pulsation en équipe",
+      "objectif": "Interpréter un motif original et écouter un motif complémentaire.",
+      "duree": 45,
+      "materiel": [
+        "Cartes de quatre cases",
+        "Table ou petites percussions à volume doux",
+        "Geste de départ"
+      ],
+      "modelage": "La pulsation est le battement régulier. Dans quatre cases, A joue « tape, silence, tape, silence ». B joue « silence, tape, silence, tape ». A et B peuvent s’alterner dans les mêmes quatre battements; une personne montre les temps de la main.",
+      "pratique": "Marquez quatre temps doucement avec une main ou en pointant des cases. Jouez A seul, puis B seul. Essayez ensuite ensemble deux fois de suite. Une variante : A produit un froissement aux temps 1 et 3 et B montre les temps 2 et 4 sur des cartes. Stoppez en regardant le signal.",
+      "transfert": "Choisis un motif de quatre cases avec au moins un silence. Avec un pair, interprète les deux motifs côte à côte deux fois de suite sur la même pulsation. Écris ou dessine les cases et un signal commun, puis explique où ton motif rentre.",
+      "critere": "Pulsation partagée, emplacement des sons et des silences reconnaissable, départ commun et reprise lisible.",
+      "correction": "Accepter la partition jouée en pointant les cases ou en produisant des sons doux. Si la pulsation varie légèrement, vérifier que les deux motifs restent coordonnés.",
+      "question": {
+        "enonce": "Quel mot désigne les battements réguliers qui continuent pendant un silence ?",
+        "choix": [
+          "Pulsation",
+          "Intensité",
+          "Timbre"
+        ],
+        "reponse": 0,
+        "explication": "La pulsation fournit le repère commun, y compris au moment où personne ne joue."
+      },
+      "sources": [
+        "qc-pri-mu-004"
+      ],
+      "repere": "Musique · Interpréter en alternant sons et silences sur une pulsation"
+    },
+    {
+      "id": "partition-sons-objets",
+      "titre": "Inventer un paysage sonore",
+      "objectif": "Choisir et organiser des timbres au service d’une intention.",
+      "duree": 50,
+      "materiel": [
+        "Trois sources sonores de classe validées",
+        "Feuille de huit cases",
+        "Crayon"
+      ],
+      "modelage": "Pour évoquer de la pluie qui diminue, j’utilise une petite boîte pendant les cases 1 et 2, du papier aux cases 3 et 5 et un silence aux cases 7 et 8. J’écoute la décroissance de l’activité des sons. Une légende permet à un pair de refaire ce que j’ai inventé.",
+      "pratique": "Compose un premier motif de quatre cases pour « entrée au jardin » en choisissant deux timbres et un silence. Essaie une autre version avec un seul changement de timbre. Fais jouer ta notation par un pair; échangez un indice d’écoute puis inversez les rôles.",
+      "transfert": "Réalise une partition originale en huit cases pour « le jardin s’éveille ». Choisis deux timbres, un silence et une répétition perceptible. Donne une légende et fais entendre ou visualiser l’enchaînement. Explique à quel endroit l’intention s’entend.",
+      "critere": "Huit cases lisibles, deux timbres désignés, silence et répétition présents. Interprétation concordante et intention soutenue par un indice.",
+      "correction": "Exemple recevable : papier, silence, boîte, boîte, papier, silence, boîte, boîte. L’intention dépend de l’explication. Matériau sonore original fourni par le groupe.",
+      "question": {
+        "enonce": "Qu’est-ce qui permet à un autre groupe de rejouer ta partition ?",
+        "choix": [
+          "Le titre posé à la fin",
+          "La couleur de tes crayons seulement",
+          "Une légende qui relie chaque signe au son ou au silence"
+        ],
+        "reponse": 2,
+        "explication": "La légende rend les signes de la partition compréhensibles et reproductibles."
+      },
+      "sources": [
+        "qc-pri-mu-004"
+      ],
+      "repere": "Musique · Inventer une courte pièce avec des sons du quotidien"
+    }
+  ],
+  "qc-pri-mu-005": [
+    {
+      "id": "respirer-a-l-aise",
+      "titre": "Placer une pause dans le motif",
+      "objectif": "Interpréter des mots rythmiques avec une respiration naturelle.",
+      "duree": 45,
+      "materiel": [
+        "Cartes de mots",
+        "Espace calme",
+        "Eau disponible"
+      ],
+      "modelage": "Je dis doucement « le vent passe », je fais une petite pause, puis « la feuille danse ». Les deux phrases restent audibles à distance de conversation. Le geste de la main marque le retour. La pause stabilise la deuxième entrée et laisse une respiration naturelle.",
+      "pratique": "Prononce « une graine roule » sur quatre temps et « le jardin attend » sur quatre autres. Ménage une pause confortable entre eux. Compare un essai où le rythme est égal et un essai qui allonge le dernier mot sans le forcer. Une autre option est de pointer les mots sans produire de son.",
+      "transfert": "Interprète une version originale de « la pluie descend / la terre boit » avec un débit choisi, une pause entre les deux idées et une intensité de conversation. Trace ou dicte l’emplacement de ta pause et nomme un effet que tu voulais obtenir.",
+      "critere": "Deux idées reconnaissables; pause volontaire, débit régulier ou changement voulu et travail réalisé sans forcer la voix.",
+      "correction": "La pause peut être raccourcie ou prolongée selon le confort. L’enfant peut parler, pointer ou faire jouer un motif par un pair selon le besoin. Observer l’intention et l’organisation.",
+      "question": {
+        "enonce": "Quel choix protège le confort vocal pendant la séance ?",
+        "choix": [
+          "Rester à une intensité confortable et faire une pause si nécessaire",
+          "Monter la voix jusqu’à couvrir tous les groupes",
+          "Continuer malgré une gêne"
+        ],
+        "reponse": 0,
+        "explication": "L’intensité douce et les pauses évitent de forcer la voix pendant l’activité."
+      },
+      "sources": [
+        "qc-pri-mu-005"
+      ],
+      "repere": "Musique · Interpréter un motif vocal à intensité confortable"
+    },
+    {
+      "id": "nuances-vocales",
+      "titre": "Changer une nuance pour évoquer une idée",
+      "objectif": "Distinguer le débit, la hauteur et l’intensité à partir d’essais courts.",
+      "duree": 45,
+      "materiel": [
+        "Cartes doux, soutenu, lent et bref",
+        "Une phrase parlée originale"
+      ],
+      "modelage": "Je prononce « la branche balance » une fois lentement, puis avec des syllabes plus rapprochées au même volume. Je change le débit. En conservant ce débit et en adoucissant ma voix, je change l’intensité. Je peux aussi moduler légèrement la hauteur sans forcer.",
+      "pratique": "En duo, dites « le chemin tourne » de deux façons en ne modifiant que le débit, puis que l’intensité à un niveau confortable. L’observateur nomme ce qui a changé et relit la carte. Prévoyez un équivalent où l’on représente la nuance par un trait ou un symbole.",
+      "transfert": "Sur les mots « la porte s’ouvre, un ami arrive », invente deux versions parlées. Fais varier une seule dimension : débit ou intensité confortable. Indique la variable, l’endroit où elle change et l’effet que tu recherches.",
+      "critere": "Deux versions avec une variation identifiable et un effet expliqué; distinction entre l’intensité de la voix et la rapidité des mots.",
+      "correction": "Pour évoquer l’attente, on peut ralentir les trois premiers mots sans baisser le volume. Si l’adulte effectue la réalisation, l’élève propose et justifie les choix de nuance.",
+      "question": {
+        "enonce": "Un élève dit les mêmes mots au même volume en moins de temps. Quelle dimension change ?",
+        "choix": [
+          "Le timbre de l’instrument",
+          "Le débit",
+          "Le contenu du message"
+        ],
+        "reponse": 1,
+        "explication": "Le nombre de mots et le volume restent fixes; c’est la vitesse d’enchaînement qui change."
+      },
+      "sources": [
+        "qc-pri-mu-005"
+      ],
+      "repere": "Musique · Utiliser et reconnaître des nuances expressives"
+    },
+    {
+      "id": "dialogue-rythmique",
+      "titre": "Créer un dialogue de voix et de gestes",
+      "objectif": "Inventer et interpréter un motif bref en réponse à un partenaire.",
+      "duree": 45,
+      "materiel": [
+        "Deux cartes appel et réponse",
+        "Feuille de notation libre",
+        "Geste de départ"
+      ],
+      "modelage": "En appel, je dis « jardin ouvert » sur quatre temps. Mon partenaire attend ma pause et répond par deux mouvements de main sur les deux premières cases du motif suivant. On recommence une fois. La relation se reconnaît grâce à la même durée des tours.",
+      "pratique": "Proposez un appel de deux à quatre mots (« graines ici », « venons voir ») et deux réponses de durée égale : mots ou gestes. Essayez un premier départ avec un geste de la main et un second avec une carte visible. L’observateur vérifie la succession et nomme un moment qu’il reconnaît.",
+      "transfert": "Crée un appel et une réponse de quatre battements autour d’un kiosque imaginaire. Exécutez le duo deux fois avec le même départ, un silence et une nuance douce. Remets une notation ou explique le déroulement. Choisis un passage réussi en citant un indice.",
+      "critere": "Appel et réponse distincts, début et silence perceptibles, répétition possible et appréciation appuyée sur un indice sonore ou visuel.",
+      "correction": "L’élève peut pointer ou manipuler un signe de départ sans vocaliser. Le silence doit être prévu dans les cases et la reprise reste identifiable. Observer la coordination et le choix de l’élève.",
+      "question": {
+        "enonce": "Quand doit débuter la réponse dans le dialogue ?",
+        "choix": [
+          "Après le signal prévu à la fin de l’appel",
+          "Dès qu’on oublie les derniers mots",
+          "En même temps que le premier mot de l’appel"
+        ],
+        "reponse": 0,
+        "explication": "Le signal et le silence organisent l’alternance des rôles."
+      },
+      "sources": [
+        "qc-pri-mu-005"
+      ],
+      "repere": "Musique · Inventer, interpréter et apprécier un motif rythmique original"
+    }
+  ],
+  "qc-pri-us-007": [
+    {
+      "id": "schema-nord-quebec",
+      "titre": "Lire un croquis du Nunavik",
+      "objectif": "Situer le Nunavik et utiliser les points cardinaux et une légende.",
+      "duree": 50,
+      "materiel": [
+        "Papier quadrillé",
+        "Crayons",
+        "Légende de croquis"
+      ],
+      "modelage": "Le Nunavik se situe au nord du Québec. Sur un schéma orienté nord en haut, je place la baie d’Hudson à gauche à l’ouest et la baie d’Ungava à l’est vers la droite du nord du Québec. J’utilise un point pour signaler Puvirnituq sur la côte ouest. Repères adaptés d’une carte d’Inuit Nunangat d’Inuit Tapiriit Kanatami.",
+      "pratique": "Reproduis un schéma de cinq cases sur cinq, avec colonnes A à E de gauche à droite et rangées 1 à 5 de haut en bas. Place la terre entre C2 et D5; l’eau à l’ouest en B2–B4. Mets un point en C3 pour la collectivité côtière du schéma. Ajoute une flèche du nord et une légende. Lis le schéma d’un pair en expliquant où est l’eau.",
+      "transfert": "Réalise un croquis figurant les éléments suivants, sans échelle : nord du Québec, baie d’Hudson à l’ouest, Puvirnituq sur le littoral de cette baie et baie d’Ungava dans le nord-est. Donne un titre, une orientation et deux symboles distincts. Explique pourquoi ce dessin ne permet pas de mesurer une distance réelle.",
+      "critere": "Les lieux sont placés dans leurs relations spatiales approximatives; orientation et légende permettent de lire le croquis. Limite du document nommée.",
+      "correction": "Fleuve et littoral n’ont pas besoin d’être tracés avec précision. Vérifier la baie d’Hudson du côté ouest de la collectivité. Une échelle est nécessaire à la mesure et le croquis ne comporte pas d’échelle.",
+      "question": {
+        "enonce": "Sur une carte nord en haut, de quel côté tracer la baie d’Hudson par rapport à la côte ouest du Nunavik ?",
+        "choix": [
+          "À gauche, vers l’ouest",
+          "À droite, vers l’est",
+          "En bas, sous le sud du Québec"
+        ],
+        "reponse": 0,
+        "explication": "La baie d’Hudson borde le Nunavik à l’ouest, représenté à gauche sur cette carte."
+      },
+      "sources": [
+        "qc-pri-us-007"
+      ],
+      "repere": "Univers social · Techniques de lecture de carte au 2e cycle · Enrichissement contemporain"
+    },
+    {
+      "id": "paysage-saisons",
+      "titre": "Relier paysage, ressources et déplacements",
+      "objectif": "Associer des caractéristiques d’un milieu côtier à des usages et à des contraintes possibles.",
+      "duree": 50,
+      "materiel": [
+        "Deux fiches de l’activité",
+        "Tableau milieu, activité et lien"
+      ],
+      "modelage": "Fiche A. Inuit Tapiriit Kanatami explique que beaucoup de communautés inuites sont près d’une côte et que des voies d’eau peuvent faciliter des déplacements et l’accès à des ressources marines. Fiche B. Une étude communautaire d’ITK à Hopedale, au Nunatsiavut, rapporte que météo et glace influencent certaines sorties. Je nomme les lieux des sources avant de formuler un lien.",
+      "pratique": "Associe dans A côte et déplacement, puis côte et accès à des ressources. Dans B, entoure les deux conditions qui peuvent changer le déplacement. Explique pourquoi les deux fiches n’autorisent pas la même conclusion sur chaque collectivité. Prépare un petit tableau comparatif.",
+      "transfert": "À partir des deux fiches, rédige deux phrases commençant par « Dans certaines collectivités… » ou « À Hopedale, selon le projet… ». Dans la première, indique un lien entre littoral et déplacement. Dans la seconde, explique l’effet possible de saisons ou de météo. Ajoute une question que ces fiches ne résolvent pas.",
+      "critere": "Deux liens distincts et corrects, sources différenciées et limite de la généralisation explicitée.",
+      "correction": "Déplacement par certaines voies d’eau ou accès à des ressources marines pour la fiche A; modification des possibilités de sortie pour B. Le cas de Hopedale concerne le Nunatsiavut au Labrador, pas une preuve directe sur Puvirnituq.",
+      "question": {
+        "enonce": "Que permet d’affirmer la fiche sur Hopedale ?",
+        "choix": [
+          "Tous les Inuit empruntent toujours la même route",
+          "Des personnes de cette communauté ont rapporté des effets de la météo ou de la glace sur certaines sorties",
+          "L’étude décrit chaque famille du Nunavik"
+        ],
+        "reponse": 1,
+        "explication": "La localisation et le type de source limitent les conclusions possibles."
+      },
+      "sources": [
+        "qc-pri-us-007"
+      ],
+      "repere": "Univers social · Société et territoire, atouts et contraintes · Enrichissement contemporain"
+    },
+    {
+      "id": "avataq-transmettre",
+      "titre": "Décrire une initiative de transmission",
+      "objectif": "Identifier la provenance d’un document et ce qu’il montre sur une institution inuite.",
+      "duree": 45,
+      "materiel": [
+        "Deux fiches de l’activité",
+        "Cartes qui, quoi, où"
+      ],
+      "modelage": "Fiche A. L’Institut culturel Avataq présente sa mission de transmission de la langue et de la culture inuit au Nunavik. Des ressources pédagogiques font partie de ses activités. Fiche B. Une carte d’Inuit Tapiriit Kanatami localise le Nunavik dans l’Inuit Nunangat. Je relève qui produit chaque fiche et ce que chacune permet de vérifier.",
+      "pratique": "Pour A, relève la mission annoncée et un moyen concret. Pour B, relève le nom de la région et le type de source. Compare « L’Institut présente des ressources » et « Toutes les familles choisissent les mêmes activités ». Explique quelle phrase correspond à l’information lue.",
+      "transfert": "Écris une petite notice de médiathèque sur l’Institut Avataq. Indique son nom, le lieu, son objectif et un exemple de moyen. Nomme la fiche utilisée pour l’objectif et celle qui situe le lieu. Propose une question pour approfondir la transmission culturelle.",
+      "critere": "Notice contextualisée, deux sources nommées selon leur apport et question qui ouvre la recherche.",
+      "correction": "La notice cite Avataq pour la mission et ITK pour la situation du Nunavik. Les questions peuvent porter sur des ressources offertes aux élèves ou sur les métiers liés à la transmission. Éviter de parler au nom de toutes les personnes inuites.",
+      "question": {
+        "enonce": "Quelle source utiliser pour expliquer les activités offertes par l’Institut Avataq ?",
+        "choix": [
+          "Le symbole du nord sur une carte",
+          "Un texte sans auteur sur toutes les familles",
+          "La fiche où l’Institut présente son rôle et ses ressources"
+        ],
+        "reponse": 2,
+        "explication": "L’Institut est la source indiquée pour décrire ses propres ressources. La carte renseigne sur le territoire."
+      },
+      "sources": [
+        "qc-pri-us-007"
+      ],
+      "repere": "Univers social · Sources d’information et continuités culturelles · Enrichissement contemporain"
+    },
+    {
+      "id": "passer-du-schema-a-la-preuve",
+      "titre": "Construire une fiche de territoire sourcée",
+      "objectif": "Associer orientation, caractéristique et indice dans une production synthèse.",
+      "duree": 50,
+      "materiel": [
+        "Feuille",
+        "Crayons",
+        "Notices incluses dans l’activité"
+      ],
+      "modelage": "Je prépare une fiche sur Puvirnituq. J’oriente un croquis et affiche deux encadrés : « côte de la baie d’Hudson » pour la situation et « l’Institut Avataq propose des ressources au Nunavik » pour la culture. Je cite la carte d’ITK pour le nord du Québec et Avataq pour sa mission. La fiche parle du présent.",
+      "pratique": "Examine une légende sans orientation puis la même avec une flèche nord. Lequel des deux schémas permet d’identifier l’ouest ? À partir des fiches « ITK, territoire » et « Avataq, transmission », associe chacun des deux indices à sa source et marque une information inconnue comme le tracé exact du village.",
+      "transfert": "Crée une fiche « Un lieu au Nunavik aujourd’hui ». Sur la base des notices ITK et Avataq, place Puvirnituq sur une côte schématique, écris un lien possible avec le littoral et un exemple de transmission culturelle au Nunavik. Ajoute une légende et un encadré « À vérifier ».",
+      "critere": "Croquis orienté, deux rubriques distinctes, au moins deux indices reliés à leurs sources et une limite explicite.",
+      "correction": "Modèle de lien : le littoral peut offrir des voies de déplacement dans certaines communautés. Modèle de limite : ce schéma ne dit pas quels itinéraires les habitants utilisent à une date précise. La production n’est jamais demandée sous forme de témoignage d’un habitant.",
+      "question": {
+        "enonce": "Sur quoi s’appuyer pour dire que la fiche parle du présent ?",
+        "choix": [
+          "Le type de papier utilisé",
+          "Les organismes et les ressources décrits dans les notices contemporaines",
+          "La couleur des baies sur le croquis"
+        ],
+        "reponse": 1,
+        "explication": "Les fiches d’institutions contemporaines renseignent sur leurs activités et leur territoire actuels."
+      },
+      "sources": [
+        "qc-pri-us-007"
+      ],
+      "repere": "Univers social · Lire l’organisation d’un territoire et distinguer le présent du passé"
+    }
+  ],
+  "qc-pri-us-008": [
+    {
+      "id": "carte-et-village-1500",
+      "titre": "Situer des villages vers 1500",
+      "objectif": "Relier des traces de villages iroquoiens du Saint-Laurent à un milieu de vie.",
+      "duree": 50,
+      "materiel": [
+        "Feuille quadrillée",
+        "Cartes avec pictogrammes maison, jardin, rivière",
+        "Fiche historique de l’activité"
+      ],
+      "modelage": "Vers 1500, des Iroquoiens du Saint-Laurent vivent dans des villages de la vallée. Le Musée canadien de l’histoire présente, à partir de traces et d’autres sources, des maisons longues, des jardins et des activités de pêche. Sur un croquis, je trace le fleuve reliant les Grands Lacs à l’ouest au golfe à l’est et j’indique une zone approximative de villages dans la vallée.",
+      "pratique": "Prépare un croquis nord en haut. Place la vallée le long d’un trait ouest-est et les Grands Lacs à son extrémité ouest. Utilise trois symboles : maison longue, parcelle cultivée et pêche près de l’eau. Explique la fonction des jardins et d’une voie d’eau. Ajoute une mention « vers 1500 » et une légende.",
+      "transfert": "Prépare une carte-commentaire qui situe les Basses-terres du Saint-Laurent par rapport au fleuve et aux Grands Lacs, puis explique deux liens entre choix d’un milieu et activités possibles vers 1500. Donne le nom de la source de la fiche et une limite du croquis.",
+      "critere": "Éléments situés au bon endroit relatif, carte datée, deux liens entre organisation et territoire, source et limite indiquées.",
+      "correction": "Le sol approprié aux cultures et l’accès à l’eau pour la pêche sont deux relations possibles. La vallée n’est pas une frontière historique précise. Les fiches W et L de qc-pri-us-006 distinguent les Iroquoiens du Saint-Laurent et la Nation Wendat.",
+      "question": {
+        "enonce": "Quel détail relie le fleuve à une activité ?",
+        "choix": [
+          "La taille du titre de la carte",
+          "La présence de lieux où l’on peut pêcher",
+          "Le nombre de couleurs de la légende"
+        ],
+        "reponse": 1,
+        "explication": "La pêche mobilise directement une ressource du milieu aquatique."
+      },
+      "sources": [
+        "qc-pri-us-008",
+        "qc-pri-us-006"
+      ],
+      "repere": "PDA Univers social, p. 5–6 · Société iroquoienne vers 1500"
+    },
+    {
+      "id": "societes-plurielles",
+      "titre": "Des usages différents du territoire vers 1500",
+      "objectif": "Comparer une information sur deux sociétés autochtones en respectant les limites des sources.",
+      "duree": 50,
+      "materiel": [
+        "Trois fiches historiques incluses",
+        "Tableau territoire, activité, source et période"
+      ],
+      "modelage": "L : le Musée canadien de l’histoire présente des villages iroquoiens du Saint-Laurent où l’on pratique horticulture et pêche. I : Nametau innu décrit des parcours saisonniers innus entre intérieur et littoral du Nitassinan, liés notamment à la pêche et à la chasse. Ce sont deux repères qui n’ont pas les mêmes sources ni le même degré de précision dans le temps.",
+      "pratique": "Compare L et I selon l’habitation, les activités connues et le déplacement. Pour la fiche I, précise qu’il s’agit d’une présentation de pratiques ancestrales. Ajoute la fiche W : la Nation Wendat présente une reconstitution patrimoniale de maison longue et de jardin. Compare ce que montre une reconstitution et ce qu’une synthèse historique décrit.",
+      "transfert": "Écris deux phrases comparant l’usage du territoire dans L et I avec un indice pour chaque société. Puis relève un point commun documenté. Explique pourquoi « certaines personnes se déplacent au fil des saisons » ne veut pas dire « ces personnes n’ont pas de territoire ».",
+      "critere": "Deux sociétés nommées et situées dans leurs contextes, un point commun et une différence appuyés, et distinction entre territoire et mode de déplacement.",
+      "correction": "Point commun possible : pêche. Différence : description villageoise et horticole dans L, parcours saisonniers notamment dans I. Le Nitassinan est un territoire innu connu et utilisé; éviter d’en tracer arbitrairement les frontières historiques.",
+      "question": {
+        "enonce": "Quelle comparaison s’appuie sur les fiches ?",
+        "choix": [
+          "Les deux décrivent les mêmes habitants dans le même village",
+          "Les deux mentionnent la pêche, avec des contextes de déplacement et d’habitation différents",
+          "L’absence d’une date précise empêche de relever toute activité"
+        ],
+        "reponse": 1,
+        "explication": "Les deux documents permettent de comparer la pêche et des formes d’occupation situées, avec leurs limites."
+      },
+      "sources": [
+        "qc-pri-us-008",
+        "qc-pri-us-006"
+      ],
+      "repere": "PDA Univers social, p. 5–6 et 14 · Lire l’organisation et comparer avec des indices"
+    },
+    {
+      "id": "decisions-et-traces",
+      "titre": "Des objets qui renseignent sur la vie collective",
+      "objectif": "Utiliser des traces pour émettre une hypothèse prudente sur l’organisation d’un village.",
+      "duree": 50,
+      "materiel": [
+        "Cartes des trois traces décrites",
+        "Papier pour une fiche de musée"
+      ],
+      "modelage": "La synthèse du Musée canadien de l’histoire sur les peuples avant la Nouvelle-France décrit des maisons longues, leur importance sociale et l’agriculture. Une maison longue où vivent plusieurs personnes aide à poser une question sur le partage des tâches. Une trace de plante aide à parler de l’alimentation. Ces traces renseignent sur des aspects de la vie, sans donner toutes les conversations du village.",
+      "pratique": "Fiches simplifiées : A, empreintes de poteaux dessinant un bâtiment allongé; B, restes de maïs liés à un lieu d’habitation; C, fragments de poterie. Pour chacune, note ce qu’on voit, une hypothèse raisonnable et une information qui demanderait une autre source. Compare en duo tes réponses.",
+      "transfert": "Choisis deux fiches. Rédige un cartel « Des indices près du Saint-Laurent vers 1500 ». Pour chaque trace, nomme un aspect de la vie quotidienne qu’elle aide à étudier et une question que cette trace seule ne tranche pas. Cite l’origine de la synthèse et le caractère pédagogique des dessins.",
+      "critere": "Deux observations distinguées de leurs interprétations, deux hypothèses compatibles avec les indices et une provenance claire.",
+      "correction": "Les restes de maïs permettent d’étudier son usage dans le village. Ils ne donnent ni le nom ni le récit des personnes qui le cultivent. Ces fiches sont des exemples pédagogiques de catégories de traces, pas l’inventaire d’un site précis.",
+      "question": {
+        "enonce": "Que peut-on déduire avec prudence d’un alignement de traces de poteaux ?",
+        "choix": [
+          "Une idée sur la forme d’une construction",
+          "Le prénom de chaque personne qui habite là",
+          "La date exacte à laquelle chaque poteau a été posé"
+        ],
+        "reponse": 0,
+        "explication": "Le plan des traces renseigne sur la forme, alors que le nom et la date précise demandent d’autres sources."
+      },
+      "sources": [
+        "qc-pri-us-008",
+        "qc-pri-us-006"
+      ],
+      "repere": "PDA Univers social, p. 5–6 · Réalité culturelle et traces historiques"
+    },
+    {
+      "id": "frise-et-alliances",
+      "titre": "Placer des événements jusqu’à 1645",
+      "objectif": "Lire une chronologie et expliquer l’importance d’un lien d’échange ou d’alliance.",
+      "duree": 50,
+      "materiel": [
+        "Bande de papier et règle",
+        "Cartes d’événements fournies"
+      ],
+      "modelage": "Place sur une frise 1500, 1550, 1600, 1650 et 1700 à intervalles égaux. 1603, près de Tadoussac, Parcs Canada documente une alliance entre des nations dont les Innus et les Français; 1608, établissement français à Québec; 1627, création de la Compagnie des Cent-Associés. Les nations autochtones habitent et organisent ces régions depuis longtemps.",
+      "pratique": "Ajoute 1634, établissement français de Trois-Rivières; 1642, établissement français de Ville-Marie; et 1663, prise en charge directe de la colonie par le roi. Compare les distances entre 1603 et 1608, puis 1627 et 1642. Entoure les événements antérieurs à 1645. Utilise les fiches du Musée canadien de l’histoire et de Parcs Canada résumées ici.",
+      "transfert": "Trace une frise graduée : vers 1500, alliance de 1603, Québec en 1608, Ville-Marie en 1642 et administration royale en 1663. Écris une phrase précisant ce qui change en 1663 et une phrase expliquant pourquoi la période d’échanges et d’alliances existait avant l’établissement de Québec.",
+      "critere": "Ordre et proportion des positions raisonnables, une continuité ou une antériorité comprise, et changement de gouvernement limité à la colonie.",
+      "correction": "1603 précède 1608 de cinq ans; 1642 précède 1663. L’alliance est un exemple documenté de relations avant l’implantation de Québec. « Établissement à Québec » désigne la fondation du poste colonial français, pas le début de l’histoire du lieu.",
+      "question": {
+        "enonce": "Quel événement se trouve entre l’alliance de 1603 et la Compagnie de 1627 ?",
+        "choix": [
+          "L’établissement français de Québec en 1608",
+          "L’administration royale de 1663",
+          "L’époque repère vers 1500"
+        ],
+        "reponse": 0,
+        "explication": "1608 est plus grand que 1603 et plus petit que 1627."
+      },
+      "sources": [
+        "qc-pri-us-008"
+      ],
+      "repere": "PDA Univers social, p. 6–7 · Nouvelle-France vers 1645 et ligne du temps graduée"
+    },
+    {
+      "id": "territoire-colonie-1645",
+      "titre": "Pourquoi certains établissements longent le fleuve",
+      "objectif": "Relier le fleuve aux activités et à la répartition des établissements vers 1645.",
+      "duree": 50,
+      "materiel": [
+        "Schéma à tracer",
+        "Fiches sur la circulation et le peuplement"
+      ],
+      "modelage": "Sur un croquis de la vallée, place Montréal à l’ouest, Trois-Rivières entre les deux et Québec à l’est. Des voies d’eau favorisent transport et échanges; des rapides peuvent les ralentir. La synthèse du Musée canadien de l’histoire souligne la participation des réseaux autochtones au commerce des fourrures. Le croquis montre des établissements, pas tous les territoires et usages.",
+      "pratique": "Fiche A : le fleuve permet de déplacer des personnes et des marchandises en bateau ou en canot. Fiche B : Parcs Canada décrit le rôle de la Compagnie des Cent-Associés dans les concessions et le peuplement. Associe chaque fiche au bon type de question : circuler ou organiser la colonie. Compare une parcelle près de l’eau et un trajet barré de rapides.",
+      "transfert": "Prépare une carte annotée des trois établissements. Ajoute un atout et une contrainte des voies d’eau. Écris deux phrases expliquant les rôles distincts de réseaux autochtones, de producteurs ou de commerçants locaux et de la Compagnie dans les activités autour de la colonie.",
+      "critere": "Trois lieux dans un ordre spatial plausible, deux relations justifiées entre lieu et activité, et distinction entre réseaux d’échange et pouvoir colonial.",
+      "correction": "La circulation, la rencontre de cours d’eau et l’accès aux ressources soutiennent l’établissement de postes; la glace ou les rapides peuvent gêner certains trajets. La Compagnie reçoit des responsabilités dans la colonie; des partenaires autochtones font partie des réseaux d’échange, avec leurs intérêts propres.",
+      "question": {
+        "enonce": "Quelle légende aide à expliquer pourquoi des postes longent le fleuve ?",
+        "choix": [
+          "« Symbole inconnu »",
+          "« Voie de circulation et d’échanges »",
+          "« Territoire entièrement désert avant les postes »"
+        ],
+        "reponse": 1,
+        "explication": "Le fleuve peut faciliter des échanges; la présence de postes ne décrit pas à elle seule les sociétés et territoires préexistants."
+      },
+      "sources": [
+        "qc-pri-us-008"
+      ],
+      "repere": "PDA Univers social, p. 6–7 · Occupation du territoire et réalités économique et politique"
+    },
+    {
+      "id": "comparer-periodes",
+      "titre": "Croiser deux documents et reconnaître des continuités",
+      "objectif": "Comparer une réalité du passé et du présent en gardant les dates et la source.",
+      "duree": 50,
+      "materiel": [
+        "Deux fiches fournies",
+        "Papier pour deux cartes de période"
+      ],
+      "modelage": "Fiche A : le Musée canadien de l’histoire présente des déplacements et des échanges sur le Saint-Laurent pendant la période de la Nouvelle-France. Fiche B : une mini-carte contemporaine indique un quai, une route, un sentier riverain et un musée à Trois-Rivières. Le fleuve demeure visible, mais le nombre de voies de transport et leurs usages décrits ont changé.",
+      "pratique": "Fais deux cartes : « vers 1645 » et « aujourd’hui ». Sous chacune, place « fleuve », « établissement » et un mode de déplacement attesté dans le texte. Vérifie la différence entre un toponyme toujours utilisé et un usage qui peut avoir évolué. Compare une source historique de synthèse et un plan pour visiteurs.",
+      "transfert": "Rédige une notice « Un fleuve, des usages à différentes époques ». Cite un indice de la fiche historique et un indice de la fiche contemporaine. Explique un point commun et un changement dans les transports ou activités. Ajoute une question pour chercher un point de vue qui manque à la notice.",
+      "critere": "Deux périodes identifiées, deux documents cités, un changement et une continuité raisonnablement justifiés; question pertinente sur une autre perspective.",
+      "correction": "On peut dire que le cours d’eau sert de repère spatial dans les deux documents, tandis que le plan actuel montre aussi une route. Le plan est schématique et ne rend pas compte de tous les déplacements. Accepter une question sur un usage actuel ou sur le point de vue d’une nation concernée.",
+      "question": {
+        "enonce": "Quelle conclusion reste valable à partir des fiches ?",
+        "choix": [
+          "Toutes les personnes ont choisi le même transport à toutes les époques",
+          "Le fleuve est un repère dans les deux documents et le plan récent indique une route",
+          "Le plan récent suffit pour expliquer chaque activité de 1645"
+        ],
+        "reponse": 1,
+        "explication": "Ces deux renseignements sont observables; les deux autres énoncés généralisent au-delà des fiches."
+      },
+      "sources": [
+        "qc-pri-us-008"
+      ],
+      "repere": "PDA Univers social, p. 6–7 · Changement, continuités et sources"
+    }
+  ]
+}

@@ -1,0 +1,189 @@
+{
+  "qc-pri-ma-005": {
+    "reponse": 0,
+    "fr-CA": {
+      "question": "Le jardin a reçu 347 graines. Si tu arrondis ce nombre à la centaine la plus proche, combien de graines annonces-tu environ?",
+      "choix": ["300", "350", "400"],
+      "explication": "347 est à 47 de 300 et à 53 de 400. La centaine la plus proche est 300. À la dizaine, on obtiendrait 350.",
+      "transfert": "Place 264 entre deux centaines voisines. Arrondis-le à la centaine, puis à la dizaine. Trace une droite ou compare les distances.",
+      "critere": "La réponse distingue les deux unités d’arrondissement et justifie 300 à la centaine et 260 à la dizaine."
+    },
+    "en": {
+      "question": "The garden received 347 seeds. About how many seeds is that, rounded to the nearest hundred?",
+      "choix": ["300", "350", "400"],
+      "explication": "347 is 47 away from 300 and 53 away from 400. Its nearest hundred is 300. Its nearest ten is 350.",
+      "transfert": "Place 264 between two neighbouring hundreds. Round it to the nearest hundred and then to the nearest ten. Use a number line or compare the distances.",
+      "critere": "The answer distinguishes the rounding places and justifies 300 to the nearest hundred and 260 to the nearest ten."
+    }
+  },
+  "qc-pri-ma-008": {
+    "reponse": 2,
+    "fr-CA": {
+      "question": "Un bac du jardin contient 4 rangées de 6 semis. Quelle expression donne le nombre total de semis?",
+      "choix": ["4 + 6", "6 + 6", "4 × 6"],
+      "explication": "Il y a quatre groupes de six. On peut additionner 6 quatre fois ou calculer 4 × 6, ce qui donne 24.",
+      "transfert": "Dessine 3 rangées de 7 graines. Écris l’addition répétée et la multiplication qui décrivent ton dessin. Explique le rôle de 3 et de 7.",
+      "critere": "Le dessin et les expressions représentent trois groupes de sept, pour un total de 21, avec une explication des facteurs."
+    },
+    "en": {
+      "question": "A garden tray holds 4 rows of 6 seedlings. Which expression gives the total number of seedlings?",
+      "choix": ["4 + 6", "6 + 6", "4 × 6"],
+      "explication": "There are four equal groups of six. Adding 6 four times or multiplying 4 by 6 gives 24.",
+      "transfert": "Draw 3 rows of 7 seeds. Write the repeated addition and multiplication that match your drawing. Explain what 3 and 7 represent.",
+      "critere": "The drawing and expressions show three groups of seven, for 21, and the factors are explained."
+    }
+  },
+  "qc-pri-ma-009": {
+    "reponse": 1,
+    "fr-CA": {
+      "question": "Tu partages 26 graines également entre 4 équipes. Chaque équipe reçoit le plus de graines entières possible. Que reste-t-il?",
+      "choix": ["4 graines par équipe et 10 restantes.", "6 graines par équipe et 2 restantes.", "7 graines par équipe et aucune restante."],
+      "explication": "4 × 6 = 24. Il reste 2 graines, trop peu pour en donner une de plus à chacune des quatre équipes.",
+      "transfert": "On range 28 godets dans des boîtes de 5. Combien de boîtes sont pleines? Combien de boîtes faut-il pour ranger tous les godets?",
+      "critere": "La réponse distingue 5 boîtes pleines, 3 godets restants et une sixième boîte nécessaire pour ces godets."
+    },
+    "en": {
+      "question": "Share 26 whole seeds equally among 4 teams. Give each team as many as possible. What is left?",
+      "choix": ["4 seeds per team with 10 left.", "6 seeds per team with 2 left.", "7 seeds per team with none left."],
+      "explication": "4 × 6 = 24. The 2 remaining seeds are not enough to give one more to each of the four teams.",
+      "transfert": "Pack 28 small pots into boxes of 5. How many boxes will be full? How many boxes do you need to hold all the pots?",
+      "critere": "The answer distinguishes 5 full boxes, 3 pots left, and a sixth box needed for those pots."
+    }
+  },
+  "qc-pri-ma-010": {
+    "reponse": 2,
+    "fr-CA": {
+      "question": "Tu veux calculer 39 + 27 de tête. Quelle transformation garde le même total?",
+      "choix": ["40 + 27", "40 + 28", "40 + 26"],
+      "explication": "Ajoute 1 à 39 et enlève 1 à 27. La somme vaut toujours 66, et 40 + 26 se calcule facilement.",
+      "transfert": "Calcule 48 + 25 en rapprochant 48 de 50. Écris la nouvelle addition et dis pourquoi elle a la même somme.",
+      "critere": "La réponse donne 50 + 23 = 73 et explique le déplacement de deux unités d’un terme à l’autre."
+    },
+    "en": {
+      "question": "You want to work out 39 + 27 mentally. Which change keeps the same total?",
+      "choix": ["40 + 27", "40 + 28", "40 + 26"],
+      "explication": "Add 1 to 39 and take 1 from 27. The sum is still 66, and 40 + 26 is easy to work out.",
+      "transfert": "Work out 48 + 25 by bringing 48 up to 50. Write the new addition and explain why the total is the same.",
+      "critere": "The response gives 50 + 23 = 73 and explains moving two units from one addend to the other."
+    }
+  },
+  "qc-pri-ma-012": {
+    "reponse": 0,
+    "fr-CA": {
+      "question": "Une bande représente tout un rang de jardin. Elle est partagée en 8 parts égales. Trois parts sont coloriées. Quelle fraction du rang est coloriée?",
+      "choix": ["3/8", "8/3", "5/8"],
+      "explication": "Le 8 indique le nombre de parts égales dans le rang entier. Le 3 compte les parts coloriées.",
+      "transfert": "Dessine deux bandes de même longueur, chacune en six parts égales. Colorie 2/6 de la première et 4/6 de la seconde. Compare-les et explique pourquoi les bandes doivent représenter le même tout.",
+      "critere": "Les deux bandes représentent le même tout, chaque bande comprend six parts égales et la comparaison 2/6 < 4/6 est expliquée."
+    },
+    "en": {
+      "question": "A strip represents a whole garden row. It is divided into 8 equal sections. Three sections are coloured. What fraction is coloured?",
+      "choix": ["3/8", "8/3", "5/8"],
+      "explication": "The 8 counts the equal parts in the whole row. The 3 counts the parts that are coloured.",
+      "transfert": "Draw two strips of the same length, each split into six equal parts. Colour 2/6 of the first and 4/6 of the second. Compare them and explain why the strips must represent the same whole.",
+      "critere": "The strips represent the same whole, each has six equal parts, and the response explains 2/6 < 4/6."
+    }
+  },
+  "qc-pri-ma-018": {
+    "reponse": 1,
+    "fr-CA": {
+      "question": "Une équipe a posé 20 étiquettes. Une autre en a posé 14 le matin et 9 l’après-midi. Combien d’étiquettes manque-t-il à la première pour avoir le même total?",
+      "choix": ["2", "3", "9"],
+      "explication": "Le deuxième total est 14 + 9 = 23. Il manque 3 à la première équipe. L’égalité s’écrit 20 + 3 = 14 + 9.",
+      "transfert": "Un bac rectangulaire mesure 4 m sur 3 m, un autre 5 m sur 2 m. Écris une addition pour le tour de chaque bac et vérifie si les deux tours ont la même longueur.",
+      "critere": "La réponse compte les quatre côtés de chaque rectangle en mètres et justifie l’égalité 4 + 3 + 4 + 3 = 5 + 2 + 5 + 2."
+    },
+    "en": {
+      "question": "One team put up 20 plant labels. A second team put up 14 in the morning and 9 in the afternoon. How many more does the first team need to match the second?",
+      "choix": ["2", "3", "9"],
+      "explication": "The second team's total is 14 + 9 = 23. The first team needs 3 more: 20 + 3 = 14 + 9.",
+      "transfert": "One rectangular bed is 4 m by 3 m, and another is 5 m by 2 m. Write an addition for the distance around each bed. Check whether the distances are equal.",
+      "critere": "The response includes all four sides of each rectangle in metres and explains why 4 + 3 + 4 + 3 = 5 + 2 + 5 + 2."
+    }
+  },
+  "qc-pri-ma-019": {
+    "reponse": 2,
+    "fr-CA": {
+      "question": "Il y a 27 pots sur la table. Le groupe en transporte 9 au jardin et rapporte ensuite 6 pots vides. Combien de pots se trouvent maintenant sur cette table?",
+      "choix": ["12", "30", "24"],
+      "explication": "La table perd 9 pots et en reçoit 6. Il reste 27 − 9 = 18 pots, puis 18 + 6 = 24.",
+      "transfert": "Il y a maintenant 31 pots sur une tablette. On vient d’en ajouter 8. Dessine la situation et trouve combien de pots il y avait avant.",
+      "critere": "Le dessin ou l’équation représente le nombre de départ inconnu. La réponse explique 31 − 8 = 23."
+    },
+    "en": {
+      "question": "There are 27 pots on the table. The group takes 9 to the garden and then brings back 6 empty pots. How many pots are now on the table?",
+      "choix": ["12", "30", "24"],
+      "explication": "The table loses 9 pots and gains 6. First 27 − 9 = 18, then 18 + 6 = 24.",
+      "transfert": "There are 31 pots on a shelf after 8 were added. Draw the situation and find how many pots were on the shelf at first.",
+      "critere": "The drawing or equation represents an unknown starting count and the response explains 31 − 8 = 23."
+    }
+  },
+  "qc-pri-ma-031": {
+    "reponse": 0,
+    "fr-CA": {
+      "question": "Le tableau indique 4 pommes, 7 poires et 3 prunes. Dans un diagramme à bandes qui utilise la même échelle, quelle bande est la plus longue?",
+      "choix": ["Poires.", "Pommes.", "Prunes."],
+      "explication": "La longueur de la bande représente une quantité. Sept est la plus grande des trois quantités.",
+      "transfert": "Dans un sac opaque, il y a 5 jetons verts et 2 bruns. On tire un jeton au hasard. Compare les chances d’obtenir chaque couleur. Explique pourquoi un seul tirage ne permet pas de vérifier ta prédiction.",
+      "critere": "La réponse repère que le vert a plus de chances et explique qu’un seul résultat peut quand même être brun."
+    },
+    "en": {
+      "question": "A table shows 4 apples, 7 pears and 3 plums. In a bar graph with one common scale, which bar is longest?",
+      "choix": ["Pears.", "Apples.", "Plums."],
+      "explication": "Bar length represents quantity. Seven is the largest of the three quantities.",
+      "transfert": "An opaque bag holds 5 green counters and 2 brown counters. One counter is drawn at random. Compare the chances of drawing each colour. Explain why one draw cannot check your prediction.",
+      "critere": "The answer identifies green as more likely and explains that a single draw can still produce a brown counter."
+    }
+  },
+  "qc-pri-st-008": {
+    "reponse": 1,
+    "fr-CA": {
+      "question": "Une petite lampe de jardin reçoit de l’énergie d’une pile. Une fois allumée, que peux-tu observer?",
+      "choix": ["La lampe fait pousser une plante immédiatement.", "La lampe émet de la lumière.", "La pile produit un courant d’air visible."],
+      "explication": "La pile fournit de l’énergie au circuit. Une partie de cette énergie se manifeste sous forme de lumière, et la lampe peut aussi chauffer.",
+      "transfert": "Deux plants de même type reçoivent la même eau. Un plant reçoit la lumière près d’une fenêtre et l’autre en reçoit moins. Propose une observation qu’on ferait chaque jour pour comparer leur développement.",
+      "critere": "La réponse propose un relevé comparable pour les deux plants, par exemple la mesure de hauteur ou le nombre de feuilles à la même heure."
+    },
+    "en": {
+      "question": "A small garden lamp gets energy from a battery. What can you observe when it is switched on?",
+      "choix": ["The lamp makes a plant grow right away.", "The lamp gives off light.", "The battery produces a visible stream of air."],
+      "explication": "The battery supplies energy to the circuit. Some of it appears as light, and the lamp can also warm up.",
+      "transfert": "Two plants of the same kind receive the same water. One gets light by a window and the other gets less light. Suggest one daily observation to compare their growth.",
+      "critere": "The response suggests a comparable observation for both plants, such as measuring height or counting leaves at the same time of day."
+    }
+  },
+  "qc-pri-st-009": {
+    "reponse": 0,
+    "fr-CA": {
+      "question": "Au jardin, un piquet est immobile. Son ombre est observée le matin et plus tard dans la journée. Qu’est-ce qui peut changer?",
+      "choix": ["La longueur et la direction de l’ombre.", "La longueur du piquet à chaque observation.", "Le bois du piquet se transforme en lumière."],
+      "explication": "La position apparente du Soleil change au cours de la journée. Cela peut modifier la longueur et la direction de l’ombre.",
+      "transfert": "Propose un relevé d’ombres en deux moments de la journée. Indique ce qui doit rester identique et ce que tu notes à chaque fois.",
+      "critere": "Le même objet reste au même endroit et la réponse prévoit deux heures et une mesure ou un dessin de l’ombre."
+    },
+    "en": {
+      "question": "A garden stake stays still. You observe its shadow in the morning and again later in the day. What can change?",
+      "choix": ["The shadow's length and direction.", "The stake's length at every observation.", "The wood turns into light."],
+      "explication": "The Sun's apparent position changes during the day, which can change the shadow's length and direction.",
+      "transfert": "Plan how to record a shadow at two times of day. Say what must stay the same and what you will record each time.",
+      "critere": "The same object stays in the same place, and the response calls for two times and a measurement or drawing of the shadow."
+    }
+  },
+  "qc-pri-st-010": {
+    "reponse": 2,
+    "fr-CA": {
+      "question": "Sur un schéma, une pile, un interrupteur et une ampoule forment une boucle. L’interrupteur est ouvert. Que devrait indiquer ton observation?",
+      "choix": ["L’ampoule éclaire plus fort.", "La pile devient un aimant en permanence.", "L’ampoule reste éteinte, car le circuit est interrompu."],
+      "explication": "L’interrupteur ouvert laisse une coupure dans la boucle. Le courant ne circule pas dans ce circuit simple.",
+      "transfert": "Dessine le même circuit avec l’interrupteur fermé puis ouvert. Indique ce que tu prédis pour l’ampoule dans les deux dessins.",
+      "critere": "Les dessins distinguent la boucle fermée de la coupure et les prédictions relient chacune à l’état de l’ampoule."
+    },
+    "en": {
+      "question": "In a diagram, a battery, switch and bulb form a loop. The switch is open. What should you observe?",
+      "choix": ["The bulb shines more brightly.", "The battery becomes a permanent magnet.", "The bulb stays off because the circuit is broken."],
+      "explication": "An open switch makes a gap in the loop. Current does not flow through this simple circuit.",
+      "transfert": "Draw the circuit with the switch closed and then open. Predict what the bulb does in both drawings.",
+      "critere": "The drawings distinguish a closed loop from a gap, and each prediction connects the circuit to the bulb's state."
+    }
+  }
+}

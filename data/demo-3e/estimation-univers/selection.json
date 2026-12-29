@@ -1,0 +1,47 @@
+{
+  "jazz": {
+    "alt": "Deux élèves comparent trois plateaux de petits objets ronds devant un piano.",
+    "sha256": "sha256:a5428f6aaaa6c7d1020e2e741eca9f6828f4aed88ce5dd7ce9e281cce177e4da",
+    "profil_iconik": "ekole-3e-estimation-reprises"
+  },
+  "camping": {
+    "alt": "Deux élèves comparent trois bols de pommes de pin sur une table près du lac.",
+    "sha256": "sha256:13b24df8d3a42a578c8ee5858a745f9b7ffb2fb96ce8d5dcc97cc75e7853c389",
+    "profil_iconik": "ekole-3e-estimation-reprises"
+  },
+  "velo": {
+    "alt": "Deux élèves observent des plateaux de réflecteurs dans un atelier vélo.",
+    "sha256": "sha256:8d7d8d25dbdb48ebafd086eb2b1c64813635b37604ac2c36c11f97f0ce800fef",
+    "profil_iconik": "ekole-3e-images-manquantes"
+  },
+  "cuisine": {
+    "alt": "Deux élèves comparent des bols remplis de fruits.",
+    "sha256": "sha256:c86400c6b3096e607376f35ab4ff12f59675dcf6ae76182d9dd9785d947353cc",
+    "profil_iconik": "ekole-3e-images-manquantes"
+  },
+  "grenier": {
+    "alt": "Des élèves comparent des compartiments de petites pièces dans un grenier.",
+    "sha256": "sha256:640c8eff91d93723008ea529092e91a19699834e412754ceaf6f453addefc909",
+    "profil_iconik": "ekole-3e-images-manquantes"
+  },
+  "riviere": {
+    "alt": "Trois élèves comparent deux assiettes de galets près d’une rivière.",
+    "sha256": "sha256:e3a7d819930528070fc8fe7a61268e50b52ce3a8933923855fd5424d74b3a0da",
+    "profil_iconik": "ekole-3e-images-manquantes"
+  },
+  "espace": {
+    "alt": "Deux élèves observent des plateaux de récipients dans une station spatiale.",
+    "sha256": "sha256:8e12374fb771749cdaa262cd43f19bb72c11a91d1ccefcd50d841c4c72563d02",
+    "profil_iconik": "ekole-3e-images-manquantes"
+  },
+  "marche": {
+    "alt": "Deux élèves examinent des groupes de formes en feutre et un panier.",
+    "sha256": "sha256:ea314baeb40658e0705a154642aee18393228fb3538b5f23cddb49c90e7067ec",
+    "profil_iconik": "ekole-3e-images-manquantes"
+  },
+  "neige": {
+    "alt": "Deux élèves comparent des paniers de fruits dans un village enneigé.",
+    "sha256": "sha256:0354c27fa70b785858e06c44057c413b420e7e1368e96e3630b065efc244dcd4",
+    "profil_iconik": "ekole-3e-images-manquantes"
+  }
+}

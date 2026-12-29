@@ -1,0 +1,244 @@
+{
+  "qc-pri-ad-004": {
+    "2": [
+      {
+        "type": "instruction",
+        "text": "En duo, laisse ton partenaire proposer un obstacle, par exemple une porte fermée. Reprends son idée et ajoute une action possible. Cette façon d’improviser aide à construire une scène à deux."
+      }
+    ]
+  },
+  "qc-pri-da-004": {
+    "1": [
+      {
+        "type": "instruction",
+        "text": "Tu peux commencer avec ces deux idées. A : lève les bras lentement puis ramène les mains près de toi. B : touche deux fois tes genoux et marque un arrêt. Essaie-les debout ou assis."
+      }
+    ]
+  },
+  "qc-pri-fr-006": {
+    "1": [
+      {
+        "type": "explanation",
+        "text": "« Léa pousse la porte du cabanon. Le vent y a semé des feuilles. Près du mur, un petit pot est couché. Léa le redresse et ramène la terre autour de la tige. » Cherche un détail qui aide à deviner ce qui s’est passé avant son arrivée."
+      }
+    ],
+    "5": [
+      {
+        "type": "challenge",
+        "text": "Dans le récit du cabanon, l’expression « le vent y a semé des feuilles » rapproche le vent d’un jardinier. Lis-la à voix haute. Quel effet produit-elle sur ton image de la scène? Cite l’expression et donne une raison."
+      }
+    ]
+  },
+  "qc-pri-fr-009": {
+    "4": [
+      {
+        "type": "instruction",
+        "text": "Lis ta consigne à voix haute à un partenaire. Il reformule l’action dans ses mots. Si vous avez compris deux actions différentes, revenez au texte et soulignez le verbe qui indique quoi faire."
+      }
+    ]
+  },
+  "qc-pri-fr-021": {
+    "3": [
+      {
+        "type": "explanation",
+        "text": "À l’oral aussi, tu aides ton destinataire en annonçant ton idée. Par exemple : « Viens voir notre jardin jeudi. On entrera par la cour. Nous te montrerons les semis. » Les deux dernières phrases précisent l’invitation."
+      }
+    ],
+    "5": [
+      {
+        "type": "instruction",
+        "text": "Présente ton invitation à un partenaire pendant une demi-minute. Le partenaire reformule le lieu et le moment, puis pose une question qui l’aiderait à venir. Ajoute la précision qui manquait à ton paragraphe."
+      }
+    ]
+  },
+  "qc-pri-ma-005": {
+    "3": [
+      {
+        "type": "explanation",
+        "text": "Dans 1 347, il y a 1 millier, 3 centaines, 4 dizaines et 7 unités. Sur la droite numérique, 1 347 se situe entre 1 300 et 1 400. Il est un peu avant 1 350, le milieu. À la centaine la plus proche, on peut annoncer environ 1 300."
+      },
+      {
+        "type": "explanation",
+        "text": "Pour mesurer une planche, on peut utiliser les centimètres et les mètres. Un mètre contient 100 cm. Une planche de 147 cm mesure donc environ 150 cm à la dizaine de centimètres. L’unité reste le centimètre tout au long du calcul."
+      }
+    ],
+    "4": [
+      {
+        "type": "challenge",
+        "text": "Estime la longueur de ton cahier en centimètres, puis mesure-la avec une règle placée au zéro. Refais l’essai pour la largeur d’une table. Pour chaque objet, écris ton estimation, ta mesure et l’écart entre les deux."
+      },
+      {
+        "type": "challenge",
+        "text": "Pour préparer un atelier, choisis une unité utile pour chaque mesure : la longueur d’un crayon, la masse d’un petit sac de terre, la capacité d’un arrosoir et la durée de l’activité. Compare tes choix avec un camarade."
+      }
+    ]
+  },
+  "qc-pri-ma-018": {
+    "3": [
+      {
+        "type": "explanation",
+        "text": "À un coin de rectangle, deux côtés se rencontrent en angle droit, comme les bords d’une feuille. Les côtés opposés sont parallèles. Ils gardent leur direction et ne se croisent pas. Un petit carré tracé dans un coin aide à repérer l’angle droit."
+      },
+      {
+        "type": "explanation",
+        "text": "Le contour d’une figure plane est son périmètre. Si un bac rectangulaire a des côtés de 4 m, 3 m, 4 m et 3 m, son tour mesure 14 m. Les quatre côtés comptent, même si les longueurs 4 et 3 se répètent."
+      },
+      {
+        "type": "explanation",
+        "text": "Sur le plan, le dessus d’une boîte est représenté par un rectangle. La boîte réelle est un solide avec des faces. Une boîte rectangulaire a six faces. Comparer un dessin à l’objet aide à distinguer le contour d’une figure et les faces d’un solide."
+      }
+    ],
+    "4": [
+      {
+        "type": "instruction",
+        "text": "Sur papier quadrillé, marque un départ. À partir de là, avance de trois cases vers la droite puis de deux cases vers le haut pour placer l’arrosoir. Décris le trajet inverse. Vérifie que tu reviens au départ."
+      }
+    ],
+    "5": [
+      {
+        "type": "challenge",
+        "text": "Dessine deux bacs rectangulaires de tailles différentes sur du papier quadrillé. Cherche deux bacs dont le contour a la même longueur. Marque un angle droit dans chaque bac. Vérifie ton résultat en additionnant les quatre côtés et en indiquant l’unité."
+      },
+      {
+        "type": "challenge",
+        "text": "Trace une ligne verticale au milieu d’une feuille quadrillée. Place un dessin de feuille à deux carreaux à gauche et à trois carreaux au-dessus d’un repère. Dessine son reflet à droite en conservant la hauteur et la distance à la ligne. La ligne est l’axe de symétrie."
+      }
+    ]
+  },
+  "qc-pri-ma-031": {
+    "3": [
+      {
+        "type": "explanation",
+        "text": "Avec 5 jetons verts et 2 jetons bruns mélangés dans un sac, un tirage au hasard peut donner l’une ou l’autre couleur. Le vert est plus probable, car il y a plus de jetons verts. Même quand un résultat est plus probable, il ne se produit pas à chaque essai."
+      }
+    ],
+    "5": [
+      {
+        "type": "challenge",
+        "text": "Prédis la couleur qui devrait sortir le plus souvent. Fais dix tirages en remettant le jeton et en mélangeant entre les essais. Note les résultats dans un tableau, puis trace deux bandes. Compare ce qui s’est passé avec ta prédiction."
+      }
+    ]
+  },
+  "qc-pri-st-008": {
+    "3": [
+      {
+        "type": "explanation",
+        "text": "Un plant a besoin de lumière pour fabriquer la matière qui le fait grandir. La lumière est une source d’énergie. L’eau et la lumière ne jouent pas le même rôle. Pour étudier l’effet de la lumière, on compare des plants du même type qui reçoivent la même quantité d’eau."
+      }
+    ],
+    "5": [
+      {
+        "type": "challenge",
+        "text": "Avec l’enseignant, compare deux plants déjà en pot. Place-les à des endroits où la lumière est différente et garde le même arrosage. Choisis ce que tu observeras chaque jour à la même heure. Prépare un tableau avant de commencer."
+      }
+    ]
+  },
+  "qc-pri-st-009": {
+    "3": [
+      {
+        "type": "explanation",
+        "text": "Un piquet placé au soleil projette une ombre. Au cours de la journée, la position apparente du Soleil change et l’ombre peut changer de longueur et de direction. On peut observer ce mouvement à partir de l’ombre sans regarder directement le Soleil."
+      },
+      {
+        "type": "explanation",
+        "text": "La Terre tourne sur elle-même. Cette rotation fait changer la position que le Soleil semble occuper dans le ciel. Deux relevés d’une même ombre permettent de comparer ce qu’on voit à deux heures différentes."
+      }
+    ],
+    "5": [
+      {
+        "type": "challenge",
+        "text": "Sur une feuille que tu laisses au même endroit, marque l’ombre d’un objet le matin et plus tard dans la journée. Note l’heure de chaque tracé. Compare la longueur et la direction des deux ombres."
+      }
+    ]
+  },
+  "qc-pri-st-010": {
+    "3": [
+      {
+        "type": "explanation",
+        "text": "Sur le schéma d’un circuit simple, une pile, une ampoule et un interrupteur sont reliés en boucle. Quand l’interrupteur est ouvert, la boucle est coupée et l’ampoule reste éteinte. Prédis ce qui se passe à partir du schéma. Si la classe vérifie, l’enseignant choisit un montage pédagogique à pile."
+      }
+    ],
+    "5": [
+      {
+        "type": "challenge",
+        "text": "Avec le matériel de classe, prédis lesquels de ces objets seront attirés par un aimant : trombone en acier, bâtonnet en bois, papier d’aluminium. Approche le même aimant de chaque objet. Note tes observations et explique pourquoi « tous les métaux sont attirés » serait une conclusion trop large."
+      }
+    ]
+  },
+  "qc-pri-us-007": {
+    "1": [
+      {
+        "type": "explanation",
+        "text": "Fiche A · Le territoire. Puvirnituq se trouve sur la côte ouest du Nunavik. À l’ouest de cette côte se trouve la baie d’Hudson. Au fil des saisons, l’état de l’eau et de la glace influence les déplacements près du littoral. La carte d’Inuit Tapiriit Kanatami situe le Nunavik dans l’Inuit Nunangat."
+      },
+      {
+        "type": "explanation",
+        "text": "Fiche B · La transmission aujourd’hui. L’Institut culturel Avataq travaille à transmettre la langue et la culture inuit au Nunavik. Son mandat vient de la Conférence des Aînés. Son travail inclut des ressources pédagogiques que des jeunes peuvent utiliser pour découvrir la langue et la culture."
+      }
+    ],
+    "4": [
+      {
+        "type": "instruction",
+        "text": "Prépare deux colonnes dans ton carnet : territoire et transmission. Place un détail de la fiche A dans la première et un détail de la fiche B dans la seconde. Ajoute une question que ces deux fiches laissent ouverte."
+      }
+    ]
+  },
+  "qc-pri-us-008": {
+    "1": [
+      {
+        "type": "explanation",
+        "text": "Fiche · Un établissement. Québec est fondée en 1608. Le site est situé sur le Saint-Laurent, une voie de circulation et d’échanges. Situe cet établissement sur la frise après le repère « vers 1500 »."
+      },
+      {
+        "type": "explanation",
+        "text": "Fiche · Une compagnie. En 1627, la Compagnie des Cent-Associés reçoit du roi un rôle dans le commerce et le peuplement de la Nouvelle-France. Vers 1645, plusieurs établissements se trouvent le long du Saint-Laurent."
+      },
+      {
+        "type": "explanation",
+        "text": "Fiche · Un changement. En 1663, le roi reprend directement l’administration de la colonie. Ce repère vient après les deux autres fiches et correspond à un changement dans la façon de gouverner."
+      }
+    ],
+    "3": [
+      {
+        "type": "explanation",
+        "text": "Fiche · Des villages vers 1500. Les sources sur certains villages iroquoiens du Saint-Laurent présentent des maisons longues et de l’horticulture. Des habitants pêchent aussi. Ce sont des indices pour étudier un milieu et l’organisation d’une société."
+      },
+      {
+        "type": "explanation",
+        "text": "Fiche · Des déplacements saisonniers. Des sources sur les Innus dans le Nitassinan décrivent des parcours familiaux qui varient selon les saisons et des activités comme la chasse et la pêche. Elles aident à relier des déplacements à un territoire utilisé."
+      },
+      {
+        "type": "instruction",
+        "text": "Compare les deux fiches vers 1500 avec une question précise, par exemple « Comment utilise-t-on le territoire? ». Nomme la société et la source de ton indice. Puis explique ce que l’exemple permet de dire. Un détail sur un groupe ne décrit pas toutes les sociétés autochtones."
+      }
+    ],
+    "5": [
+      {
+        "type": "explanation",
+        "text": "Fiche · Une alliance. En 1603, près de l’embouchure du Saguenay, les Innus, les Algonquins et les Etchemins concluent une alliance avec la France. Les relations entre les groupes concernent entre autres les échanges et l’entraide. Ce repère précède 1608 dans les fiches. Source de la fiche : Parcs Canada."
+      }
+    ]
+  },
+  "qc-pri-eps-005": {
+    "4": [
+      {
+        "type": "instruction",
+        "text": "En duo, préparez une courte suite en restant chacun dans votre espace. Convenez d’un signal de départ et d’un signal de relais. Après le premier essai, échangez les rôles et proposez une façon d’aider votre partenaire à suivre la suite."
+      }
+    ],
+    "5": [
+      {
+        "type": "challenge",
+        "text": "Prépare une habitude active que tu peux essayer cette semaine avec l’accord d’un adulte, par exemple une marche ou un jeu de mouvement. Note le moment choisi et pense à une version plus calme si tu as besoin de ralentir."
+      }
+    ]
+  },
+  "qc-pri-ccq-006": {
+    "5": [
+      {
+        "type": "instruction",
+        "text": "En équipe, imaginez deux façons d’accueillir un nouveau participant dans une activité de quartier. Dites ce que chaque façon peut faciliter pour la personne et pour le groupe. Appuyez votre choix sur la situation fictive."
+      }
+    ]
+  }
+}

@@ -1,0 +1,206 @@
+{
+  "qc-pri-ale-006": {
+    "reponse": 1,
+    "fr-CA": {
+      "question": "Read: “Before the class garden visit, Noah put his paper model in a box with a lid. He looked at the dark clouds as he picked up the box.” What is Noah probably trying to protect the model from?",
+      "choix": ["The lights in the classroom.", "Wind or rain.", "A loud sound."],
+      "explication": "The lid can protect the paper outdoors, and the dark clouds are a clue that Noah is thinking about the weather.",
+      "transfert": "Read: “At the bus stop, June kept looking at her watch. When the bus turned the corner, she smiled.” What might June have been worried about? Cite one clue.",
+      "critere": "The answer gives a plausible inference about waiting or being late and connects it to a detail in the text."
+    },
+    "en": {
+      "question": "Read: “Before the class garden visit, Noah put his paper model in a box with a lid. He looked at the dark clouds as he picked up the box.” What is Noah probably trying to protect the model from?",
+      "choix": ["The lights in the classroom.", "Wind or rain.", "A loud sound."],
+      "explication": "The lid can protect the paper outdoors, and the dark clouds are a clue that Noah is thinking about the weather.",
+      "transfert": "Read: “At the bus stop, June kept looking at her watch. When the bus turned the corner, she smiled.” What might June have been worried about? Cite one clue.",
+      "critere": "The answer gives a plausible inference about waiting or being late and connects it to a detail in the text."
+    }
+  },
+  "qc-pri-ale-007": {
+    "reponse": 2,
+    "fr-CA": {
+      "question": "In a story, a lost kite “danced above the rooftops.” Which comment explains the effect of the author's words?",
+      "choix": ["A kite is usually made of light material.", "The story has a kite in it.", "The word “danced” makes me picture the kite moving lightly."],
+      "explication": "The third comment names the writer's choice and explains the image it creates for the reader.",
+      "transfert": "Read: “The empty hallway swallowed the last footstep.” Pick one word and explain what it helps you imagine or feel.",
+      "critere": "The reader identifies a word from the line and describes a specific effect it has on the image, sound or mood."
+    },
+    "en": {
+      "question": "In a story, a lost kite “danced above the rooftops.” Which comment explains the effect of the author's words?",
+      "choix": ["A kite is usually made of light material.", "The story has a kite in it.", "The word “danced” makes me picture the kite moving lightly."],
+      "explication": "The third comment names the writer's choice and explains the image it creates for the reader.",
+      "transfert": "Read: “The empty hallway swallowed the last footstep.” Pick one word and explain what it helps you imagine or feel.",
+      "critere": "The reader identifies a word from the line and describes a specific effect it has on the image, sound or mood."
+    }
+  },
+  "qc-pri-als-005": {
+    "reponse": 0,
+    "fr-CA": {
+      "question": "Tu veux emprunter une règle à ton partenaire. Quelle question lui poses-tu en anglais?",
+      "choix": ["Can I borrow your ruler?", "Where is the garden?", "What is your favourite colour?"],
+      "explication": "« Can I borrow your ruler? » demande la permission d’emprunter la règle. Les autres questions demandent un lieu ou une préférence.",
+      "transfert": "Avec un partenaire, demande un crayon en anglais, puis change de rôle. Écris ensuite tes deux répliques.",
+      "critere": "La première réplique demande le bon objet. La deuxième répond de façon appropriée à la demande."
+    },
+    "en": {
+      "question": "You want to borrow a ruler from your partner. Which question do you ask?",
+      "choix": ["Can I borrow your ruler?", "Where is the garden?", "What is your favourite colour?"],
+      "explication": "The first question asks for permission to borrow the ruler. The other questions ask for a place or a preference.",
+      "transfert": "Ask a partner for a pencil. Then switch roles and write both lines of the exchange.",
+      "critere": "The first line asks for the right object. The second line gives an appropriate answer."
+    }
+  },
+  "qc-pri-als-006": {
+    "reponse": 1,
+    "fr-CA": {
+      "question": "Lis « I planted peas with my cousin. We worked on Saturday. » Quelle phrase répond à la question « When? »",
+      "choix": ["I planted peas.", "We worked on Saturday.", "With my cousin."],
+      "explication": "« On Saturday » indique le moment de l’activité. Les autres expressions indiquent quoi ou avec qui.",
+      "transfert": "Raconte en deux phrases simples ce que tu as fait dans un atelier fictif. Nomme l’activité et ajoute un moment ou un lieu.",
+      "critere": "Le récit en anglais indique une activité reconnaissable et un détail de temps ou de lieu."
+    },
+    "en": {
+      "question": "Read: “I planted peas with my cousin. We worked on Saturday.” Which sentence answers “When?”",
+      "choix": ["I planted peas.", "We worked on Saturday.", "With my cousin."],
+      "explication": "“On Saturday” tells when it happened. The other details tell what happened or who helped.",
+      "transfert": "In two short sentences, describe an imaginary workshop you attended. Name the action and add a time or place.",
+      "critere": "The English response names a clear action and gives a detail about time or place."
+    }
+  },
+  "qc-pri-fls-005": {
+    "reponse": 2,
+    "fr-CA": {
+      "question": "Sara dit « J’aime dessiner des animaux. » Quelle réponse reprend son idée et prolonge la conversation?",
+      "choix": ["Il est huit heures.", "Moi, je prends l’autobus.", "Quel animal aimes-tu dessiner?"],
+      "explication": "La question porte sur les animaux que Sara vient de nommer. Elle l’invite à donner un détail.",
+      "transfert": "Imagine qu’un partenaire dit « J’aime planter des graines. » Réponds en français et pose une question qui porte sur son idée.",
+      "critere": "La réponse reprend l’idée du partenaire et la question est compréhensible et liée aux graines ou à la plantation."
+    },
+    "en": {
+      "question": "Sara says, “J’aime dessiner des animaux.” Which French reply picks up her idea and keeps the conversation going?",
+      "choix": ["Il est huit heures.", "Moi, je prends l’autobus.", "Quel animal aimes-tu dessiner?"],
+      "explication": "The question is about the animals Sara just mentioned. It invites her to share a detail.",
+      "transfert": "Pretend a partner says, “J’aime planter des graines.” Reply in French and ask a question about their idea.",
+      "critere": "The reply connects to the partner's idea and asks a clear question about seeds or planting."
+    }
+  },
+  "qc-pri-fls-006": {
+    "reponse": 0,
+    "fr-CA": {
+      "question": "Lis « Mercredi, le groupe apporte des bottes parce que le sentier est boueux. » Pourquoi faut-il des bottes?",
+      "choix": ["Il y a de la boue sur le sentier.", "L’activité a lieu mercredi.", "Le groupe va lire à la bibliothèque."],
+      "explication": "« Parce que » introduit la raison. Les bottes sont utiles parce que le sentier est boueux.",
+      "transfert": "Lis « Le groupe reste sous l’abri parce qu’il pleut. » Réponds à « Où? » puis à « Pourquoi? » avec des mots du texte.",
+      "critere": "La réponse distingue le lieu, sous l’abri, et la raison, la pluie."
+    },
+    "en": {
+      "question": "Read: “Mercredi, le groupe apporte des bottes parce que le sentier est boueux.” Why do they need boots?",
+      "choix": ["There is mud on the trail.", "The activity is on Wednesday.", "The group will read at the library."],
+      "explication": "“Parce que” introduces the reason. They need boots because the trail is muddy.",
+      "transfert": "Read: “Le groupe reste sous l’abri parce qu’il pleut.” Answer “Où?” and “Pourquoi?” using words from the text.",
+      "critere": "The answer identifies the place, under the shelter, and the reason, rain."
+    }
+  },
+  "qc-pri-fr-006": {
+    "reponse": 1,
+    "fr-CA": {
+      "question": "« Noé pose ses mitaines près du radiateur. Des gouttes tombent sur le tapis. » Que peut-on déduire?",
+      "choix": ["Noé a perdu ses mitaines.", "Les mitaines sont mouillées.", "Noé a changé le tapis."],
+      "explication": "Les gouttes constituent un indice. Les mitaines sont probablement mouillées et Noé les place près de la chaleur.",
+      "transfert": "« Amir regarde le sol dans l’entrée. Puis il soulève le tapis et sourit en tenant sa clé. » Dis ce qu’Amir faisait au début et cite un indice.",
+      "critere": "La réponse explique qu’Amir cherchait sa clé et relie cette idée à sa recherche ou à la clé retrouvée."
+    },
+    "en": {
+      "question": "“Noé puts his mittens beside the radiator. Drops fall onto the mat.” What can you infer?",
+      "choix": ["Noé has lost his mittens.", "The mittens are wet.", "Noé has replaced the mat."],
+      "explication": "The drops are a clue. The mittens are probably wet and Noé puts them near the heat.",
+      "transfert": "“Amir looks at the floor by the door. Then he lifts the mat and smiles as he holds up his key.” What was Amir doing at first? Cite a clue.",
+      "critere": "The answer infers that Amir was looking for his key and connects this to his search or the key he finds."
+    }
+  },
+  "qc-pri-fr-009": {
+    "reponse": 2,
+    "fr-CA": {
+      "question": "Une fiche sur le jardin contient trois intertitres : « Choisir les graines », « Arroser les plants » et « Récolter les légumes ». Où cherches-tu la fréquence d’arrosage?",
+      "choix": ["Choisir les graines.", "Récolter les légumes.", "Arroser les plants."],
+      "explication": "L’intertitre « Arroser les plants » annonce la partie du texte qui répond à cette question.",
+      "transfert": "Écris deux intertitres pour une courte fiche sur le compost. Indique sous lequel tu expliquerais quels restes de cuisine y déposer.",
+      "critere": "Les deux intertitres annoncent des sujets distincts, et l’information est rangée sous le titre pertinent."
+    },
+    "en": {
+      "question": "A garden guide has three headings: “Choose your seeds,” “Water your plants,” and “Harvest your vegetables.” Where do you look to find out how often to water?",
+      "choix": ["Choose your seeds.", "Harvest your vegetables.", "Water your plants."],
+      "explication": "The heading “Water your plants” points to the section that answers the question.",
+      "transfert": "Write two headings for a short compost guide. Indicate which heading would explain what kitchen scraps go in the compost.",
+      "critere": "The headings name distinct topics and the kitchen-scrap information goes under the relevant heading."
+    }
+  },
+  "qc-pri-fr-014": {
+    "reponse": 1,
+    "fr-CA": {
+      "question": "Dans « Les petites pousses grandissent près de la fenêtre », quel groupe désigne ce qui grandit?",
+      "choix": ["Près de la fenêtre.", "Les petites pousses.", "Grandissent près de la fenêtre."],
+      "explication": "« Les petites pousses » répond à la question « Qu’est-ce qui grandit? » Ce groupe est le sujet.",
+      "transfert": "Dans « Le chat roux observe le jardin », relève le groupe sujet et le groupe qui dit ce que fait le chat. Explique ton choix.",
+      "critere": "La réponse sépare « Le chat roux » et « observe le jardin », puis explique le rôle de l’un des groupes."
+    },
+    "en": {
+      "question": "In “Les petites pousses grandissent près de la fenêtre,” which group names what is growing?",
+      "choix": ["Près de la fenêtre.", "Les petites pousses.", "Grandissent près de la fenêtre."],
+      "explication": "“Les petites pousses” answers the question “What is growing?” It is the subject group.",
+      "transfert": "In “Le chat roux observe le jardin,” identify the subject group and the group that tells what the cat does. Explain your choice.",
+      "critere": "The answer separates “Le chat roux” from “observe le jardin” and explains the role of one group."
+    }
+  },
+  "qc-pri-fr-016": {
+    "reponse": 2,
+    "fr-CA": {
+      "question": "Tu vois trois carottes. Quel groupe de mots est bien accordé?",
+      "choix": ["Les petite carottes.", "La petites carottes.", "Les petites carottes."],
+      "explication": "Le nom « carottes » est féminin pluriel. L’adjectif « petites » prend le féminin et le pluriel, avec le déterminant « les ».",
+      "transfert": "Réécris « une fleur jaune » pour parler de plusieurs fleurs, puis explique ce qui change.",
+      "critere": "Le déterminant, le nom et l’adjectif sont accordés au pluriel, et la réponse explique au moins un changement."
+    },
+    "en": {
+      "question": "You see three carrots. Which French phrase has the correct agreement?",
+      "choix": ["Les petite carottes.", "La petites carottes.", "Les petites carottes."],
+      "explication": "“Carottes” is feminine and plural. “Petites” agrees with it, and “les” is the plural determiner.",
+      "transfert": "Rewrite “une fleur jaune” to refer to several flowers, then explain what changes.",
+      "critere": "The determiner, noun and adjective agree in the plural. The answer explains at least one change."
+    }
+  },
+  "qc-pri-fr-021": {
+    "reponse": 0,
+    "fr-CA": {
+      "question": "Ton paragraphe explique comment accueillir un ami au jardin de l’école. Quelle phrase ajoute un détail lié à cette idée?",
+      "choix": ["Je lui montre où ranger ses outils.", "La lune est visible certaines nuits.", "Mon chandail d’hiver est bleu."],
+      "explication": "Montrer où ranger les outils aide le nouvel ami à prendre sa place au jardin. La phrase reste liée au sujet du paragraphe.",
+      "transfert": "Prépare une invitation à visiter le jardin. Dis-la d’abord à un partenaire, puis écris trois phrases qui précisent le lieu, le moment et l’activité.",
+      "critere": "Les phrases restent liées à l’invitation et donnent un lieu, un moment et une activité compréhensibles."
+    },
+    "en": {
+      "question": "Your paragraph explains how to welcome a friend to the school garden. Which sentence adds a detail that belongs in the paragraph?",
+      "choix": ["I show my friend where to put the tools.", "The Moon is visible on some nights.", "My winter sweater is blue."],
+      "explication": "Showing where the tools go helps the visitor join the garden activity. The detail fits the topic.",
+      "transfert": "Prepare a French invitation to visit the garden. Say it to a partner first, then write three sentences that give a place, a time and an activity.",
+      "critere": "The French sentences stay on the topic of the invitation and give a clear place, time and activity."
+    }
+  },
+  "qc-pri-ilss-005": {
+    "reponse": 1,
+    "fr-CA": {
+      "question": "Tu lis « Le sac est sous la table. » Quel dessin choisirais-tu?",
+      "choix": ["Un sac posé sur la table.", "Un sac placé en dessous de la table.", "Un sac devant une porte, sans table."],
+      "explication": "« Sous » indique que le sac est plus bas que la table, en dessous d’elle.",
+      "transfert": "Dessine un livre sur une chaise. Écris une phrase courte avec « sur » ou nomme l’emplacement à voix haute avant de le noter.",
+      "critere": "La réponse utilise le mot de position « sur » pour décrire un emplacement qui correspond au dessin."
+    },
+    "en": {
+      "question": "You read “Le sac est sous la table.” Which picture matches the sentence?",
+      "choix": ["A bag on top of the table.", "A bag below the table.", "A bag by a door, with no table."],
+      "explication": "“Sous” means “under.” The bag is lower than the table, underneath it.",
+      "transfert": "Draw a book on a chair. Write a short French sentence with “sur,” or say where the book is before writing.",
+      "critere": "The answer uses the French position word “sur” to describe the location shown in the drawing."
+    }
+  }
+}

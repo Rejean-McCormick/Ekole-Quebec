@@ -1,0 +1,1463 @@
+{
+  "qc-pri-fr-006": [
+    {
+      "id": "raconter-la-panne",
+      "titre": "Raconter un récit dans l’ordre",
+      "objectif": "Reconstituer le problème d’un personnage, ses actions et leur effet.",
+      "duree": 50,
+      "materiel": [
+        "Texte à l’écran ou sur papier",
+        "Cinq cartes vierges"
+      ],
+      "modelage": "Le moulin immobile. Samedi, Zoé installe un moulin de papier devant le kiosque du jardin. Il tourne mal et les visiteurs passent sans s’arrêter. Zoé essaie de souffler, mais le papier se plie. Malik soulève un coin de la toile qui entoure le kiosque. Un courant d’air entre et le moulin se met à tourner. Zoé fixe le moulin plus près de l’ouverture et, cette fois, une famille s’arrête pour le regarder.\nJe note le lieu et le personnage, puis le problème. Je relie « Malik soulève la toile » à « un courant d’air entre » avec une flèche qui veut dire « parce que ». Cela m’aide à raconter comment le problème se règle.",
+      "pratique": "Relis le récit. Sur cinq cartes, note la situation, le problème, deux actions et la fin. Place-les en ordre. En duo, essayez de retirer la carte de Malik et expliquez ce qu’on comprend moins bien.",
+      "transfert": "Lis ce nouveau récit. « Mardi, dans la cour, Naël pose une affiche sur une table. Le vent l’emporte dans un bac vide. Naël ne peut pas atteindre le fond. Aya retourne le bac avec l’aide de Naël. L’affiche glisse et ils la pincent ensuite sous deux pierres. Le groupe peut lire le message. » Raconte l’histoire en quatre ou cinq phrases. Explique pourquoi Aya et Naël retournent le bac.",
+      "critere": "La reformulation situe les personnages et le problème, remet les actions dans l’ordre et explique le lien entre un geste et la résolution.",
+      "correction": "Texte modèle : Zoé et Malik, kiosque samedi, moulin immobile, souffle inefficace, ouverture de la toile et courant d’air, moulin déplacé et visiteurs intéressés. Nouveau récit : l’affiche est au fond du bac et hors d’atteinte. Ils le retournent pour que l’affiche glisse. Les pierres la protègent contre le vent et le groupe peut lire.",
+      "question": {
+        "enonce": "Quelle action permet au moulin de tourner enfin?",
+        "choix": [
+          "Les visiteurs passent devant le kiosque.",
+          "Zoé souffle plus fort sur le papier.",
+          "Malik ouvre la toile et le courant d’air entre."
+        ],
+        "reponse": 2,
+        "explication": "Le moulin tourne après l’entrée du courant d’air. Le récit relie les deux événements."
+      },
+      "sources": [
+        "qc-pri-fr-006",
+        "qc-pri-fr-008"
+      ],
+      "repere": "F02 · Structure du récit, progression p. 68–71"
+    },
+    {
+      "id": "indices-et-intentions",
+      "titre": "Déduire une intention et citer un indice",
+      "objectif": "Justifier une inférence par un fait du texte et une connaissance pertinente.",
+      "duree": 45,
+      "materiel": [
+        "Texte de travail",
+        "Feuille à trois colonnes"
+      ],
+      "modelage": "« Lila place les enveloppes bien au centre de la table. En entendant la porte s’ouvrir, elle les glisse vite sous son cahier. Elle sourit et dit à Malik de revenir après la récréation. » Je relève « glisse vite sous son cahier ». Je sais qu’on cache une chose pour qu’elle ne soit pas vue. J’en déduis qu’elle veut garder les enveloppes secrètes pour le moment. Je ne sais pas encore ce qu’elles contiennent.",
+      "pratique": "Pour chaque scène, sépare ce qui est écrit et ce que tu déduis. A. « Jo arrive au terrain. Il aperçoit une flaque derrière le banc et relève ses pantalons. » B. « En ouvrant son sac vide, Maë se frappe doucement le front, puis repart vers son casier. » En duo, proposez un autre indice qui rendrait chaque scène plus claire.",
+      "transfert": "Lis : « Le groupe est déjà dans le local quand Lou ferme le tiroir. Elle place un doigt devant sa bouche et montre un petit carton où elle a écrit Bonne fête. Quand Sam arrive, Lou l’invite à fermer les yeux. » Quelle intention Lou a-t-elle probablement? Cite deux indices et explique ce qu’ils t’apprennent.",
+      "critere": "La réponse donne une intention plausible, cite deux éléments réels du texte et explique en quoi ils soutiennent l’inférence.",
+      "correction": "A : Jo s’apprête peut-être à traverser ou s’approcher sans mouiller ses vêtements. B : Maë semble avoir oublié quelque chose au casier. Lou prépare probablement une surprise d’anniversaire pour Sam. Le doigt devant la bouche, le carton Bonne fête et les yeux fermés soutiennent cette idée. Accepter toute autre déduction compatible et justifiée.",
+      "question": {
+        "enonce": "Quel élément justifie le mieux que Lila veut cacher les enveloppes?",
+        "choix": [
+          "Elle les glisse vite sous son cahier.",
+          "Elles étaient au centre de la table.",
+          "Lila connaît le prénom de Malik."
+        ],
+        "reponse": 0,
+        "explication": "Le geste rapide place les enveloppes hors de vue après l’ouverture de la porte."
+      },
+      "sources": [
+        "qc-pri-fr-006",
+        "qc-pri-fr-005"
+      ],
+      "repere": "F01 · Comprendre et inférer, progression p. 72–76"
+    },
+    {
+      "id": "relire-et-lire-avec-le-sens",
+      "titre": "Relire quand le sens se brouille",
+      "objectif": "Choisir un geste de dépannage et lire à voix haute par groupes de sens.",
+      "duree": 40,
+      "materiel": [
+        "Textes à l’écran ou imprimés",
+        "Crayon facultatif"
+      ],
+      "modelage": "« Avant la récréation, les élèves laissent la boîte dans le hall. Quand la cloche sonne, Ina la reprend. » La première fois, j’hésite sur « la ». Je relis la phrase précédente : « la boîte » pourrait remplacer « la », je comprends ce qu’Ina reprend. À voix haute, je marque une courte pause après « Avant la récréation » puis je lis le reste en laissant les groupes de mots ensemble.",
+      "pratique": "A. « Sous le pommier, le banc est encore mouillé. Lou y pose un chiffon. » Lis les deux phrases et vérifie le sens de « y ». B. « Le portail est entrouvert. On aperçoit un étroit jour entre les panneaux. » Relis pour expliquer ce que « jour » veut dire ici. Lis chaque texte deux fois en variant tes pauses avec un partenaire.",
+      "transfert": "Lis ce passage à voix haute à un partenaire ou à l’enseignant : « Après la pluie, Éloi sort une corde du coffre. Il la tend entre deux piquets, puis il y accroche des dessins. Le soleil revient. » Entoure ou nomme un endroit où tu as dû relire. Dis à quoi renvoient « la » et « y », puis indique deux pauses utiles.",
+      "critere": "L’élève lit par groupes qui respectent le sens, indique une vraie difficulté, nomme sa stratégie et répond aux deux reprises.",
+      "correction": "A : y = sur le banc ou à cet endroit, selon l’interprétation soutenue par le contexte ; B : jour = ouverture étroite. Transfert : la reprend corde ; y = à la corde tendue. Écouter une pause après « la pluie », après « piquets » et la pause plus nette au point. La vitesse et l’accent ne servent pas de critères.",
+      "question": {
+        "enonce": "Quel geste aide le plus à comprendre ce que remplace « la » dans le premier texte?",
+        "choix": [
+          "Passer directement au dernier mot.",
+          "Relire la phrase précédente et essayer « la boîte ».",
+          "Lire le texte plus fort."
+        ],
+        "reponse": 1,
+        "explication": "Relire fournit un nom compatible. Le remplacement permet de vérifier le sens."
+      },
+      "sources": [
+        "qc-pri-fr-006",
+        "qc-pri-fr-004",
+        "qc-pri-fr-007"
+      ],
+      "repere": "F04 · Stratégies et fluidité, progression p. 71–76"
+    },
+    {
+      "id": "apprecier-deux-oeuvres",
+      "titre": "Comparer deux petits textes littéraires",
+      "objectif": "Expliquer un effet produit par un choix d’écriture et justifier une préférence.",
+      "duree": 50,
+      "materiel": [
+        "Deux œuvres originales de la séance",
+        "Carnet de lecture"
+      ],
+      "modelage": "Deux textes originaux. A · Le manteau de la nuit. « Le soir glisse sur le jardin. Sous son manteau bleu, les feuilles cessent de luire. Une fenêtre s’allume au loin. Nino serre son écharpe et rentre sans bruit. » B · La fenêtre. « Nino rentre à sept heures. Le jardin devient sombre. Une fenêtre s’allume. Il remet son écharpe dans le tiroir. » Dans A, « manteau bleu » me fait imaginer l’obscurité qui recouvre le jardin. B donne davantage l’impression d’une suite de faits.",
+      "pratique": "Relis les deux textes. Choisis un mot ou un passage de chacun. Explique ce que le passage te fait voir, ressentir ou attendre. En duo, comparez vos réactions et notez un point commun et une différence. Essayez un dessin ou un choix de cadrage pour illustrer l’un des textes.",
+      "transfert": "Lis le poème original « Le portail » : « Le portail tousse / quand le vent le pousse. / Puis, sous la pluie, / il se tait pour la nuit. » Dans ton carnet, compare ce poème à un des deux textes. Nomme un choix d’écriture et son effet, puis justifie ta préférence à l’aide d’un passage précis.",
+      "critere": "Le carnet identifie les deux textes comparés, relie un effet à des mots précis et motive la préférence par au moins un exemple.",
+      "correction": "Exemples recevables : « tousse » personnifie le portail et évoque un bruit sec ; la nuit calme fait écho à « sans bruit » dans A. Une préférence pour B peut invoquer sa simplicité ou les repères réalistes. Exiger une raison ancrée dans les mots, sans imposer un goût.",
+      "question": {
+        "enonce": "Quel commentaire sur « Le manteau de la nuit » relie un effet à un passage?",
+        "choix": [
+          "Le manteau bleu me fait imaginer l’ombre qui couvre tout le jardin.",
+          "Le texte est sur cette page.",
+          "Nino est un prénom que je connais."
+        ],
+        "reponse": 0,
+        "explication": "Le commentaire cite l’image du manteau bleu et précise ce qu’elle fait imaginer."
+      },
+      "sources": [
+        "qc-pri-fr-006",
+        "qc-pri-fr-010"
+      ],
+      "repere": "F05 · Apprécier des œuvres littéraires, progression p. 78–82"
+    },
+    {
+      "id": "lire-reagir-recommander",
+      "titre": "Lire, réagir et recommander",
+      "objectif": "Résumer un récit, expliquer sa réaction et recommander le texte à un lecteur.",
+      "duree": 45,
+      "materiel": [
+        "Carnet de lecture",
+        "Deux textes et carnet de la séance d’appréciation"
+      ],
+      "modelage": "Le retour du galet. « Au petit matin, Lina ramasse un galet en forme de cœur sur le sentier. Elle le tend à son ami qui s’est égratigné le genou et dit : On le gardera comme porte-bonheur. Au retour, elle voit un petit tas de galets portant le dessin d’une maison. Elle comprend que quelqu’un les ramasse là. Lina replace son galet sur le tas et invente un nouveau jeu : dessiner un cœur dans la terre, puis l’effacer avec un pied. Son ami sourit et dessine une étoile. » Je retiens le choix de rendre le galet, puis je distingue ce choix de ma réaction : je suis surpris parce que Lina propose ensuite un jeu.",
+      "pratique": "Sur une fiche de lecture indique le titre donné, les personnages et le choix de Lina. Ajoute en quelques mots une réaction et le passage qui la provoque. Compare ce choix de personnage à une action dans « Le moulin immobile » ou dans ton carnet.",
+      "transfert": "Après relecture du « Retour du galet », donne à un autre élève un résumé de deux phrases et recommande-lui le récit ou explique à qui il pourrait plaire. Appuie-toi sur un détail que tu as réellement lu. Propose un autre titre cohérent.",
+      "critere": "Le résumé conserve l’action essentielle et sa conséquence, et la recommandation motive un choix à l’aide d’un détail exact. Le titre proposé correspond au récit.",
+      "correction": "Résumé possible : Lina trouve un galet et le remet lorsqu’elle comprend que quelqu’un les rassemble. Elle remplace le porte-bonheur par un jeu de dessins éphémères. Un lecteur qui aime les histoires d’entraide peut apprécier la scène du genou ou les dessins partagés. Titre possible : « Un cœur dans la terre ».",
+      "question": {
+        "enonce": "Quel résumé représente le mieux l’essentiel du récit?",
+        "choix": [
+          "Lina offre une étoile à un ami avant de rentrer.",
+          "Lina remet le galet et trouve une autre manière de réconforter son ami.",
+          "Lina laisse le galet parce qu’il est trop lourd."
+        ],
+        "reponse": 1,
+        "explication": "La scène décisive est le retour du galet, suivi d’un jeu partagé qui fait sourire l’ami."
+      },
+      "sources": [
+        "qc-pri-fr-006",
+        "qc-pri-fr-008",
+        "qc-pri-fr-010"
+      ],
+      "repere": "F01/F05 · Réagir et justifier, progression p. 72–82"
+    }
+  ],
+  "qc-pri-fr-009": [
+    {
+      "id": "idees-par-section",
+      "titre": "Trouver l’idée principale d’une section",
+      "objectif": "Regrouper faits et détails autour d’une idée, puis la reformuler.",
+      "duree": 45,
+      "materiel": [
+        "Fiche de lecture en trois colonnes",
+        "Texte de la séance"
+      ],
+      "modelage": "Des abris dans le jardin. « Sous les feuilles mortes : les cloportes cherchent des endroits sombres et humides. Ils se cachent souvent sous des feuilles ou des morceaux de bois. Sous les pierres : certaines fourmis installent leur nid dans le sol, parfois sous une pierre. On peut observer les allées et venues sans déplacer la pierre. » Je résume la première section par « Les cloportes se cachent dans des lieux sombres et humides ». Morceaux de bois est un exemple.",
+      "pratique": "Trouve l’idée de la section sur les fourmis. Encadre un exemple et distingue-le de la consigne d’observation. Choisis un titre pour chaque section si les intertitres sont masqués. Compare tes titres avec ceux du texte.",
+      "transfert": "Lis : « Jardiner dans des pots. Le fond : l’eau doit pouvoir s’écouler. Certains pots ont de petits trous au fond et reposent sur une soucoupe. La place du pot : les plantes n’ont pas toutes les mêmes besoins de lumière. Un plant de tomate demande beaucoup de soleil, alors que d’autres plantes tolèrent la mi-ombre. » Reformule l’idée de chacune des deux sections et note un détail pour chacune.",
+      "critere": "Les deux idées principales sont distinctes et reformulées. Un détail exact du texte précise chacune.",
+      "correction": "Fourmis : certains nids se trouvent dans le sol, parfois sous une pierre. Ne pas déplacer la pierre est la consigne. Nouveau texte : l’eau doit sortir du pot (trous, soucoupe), et la quantité de lumière varie selon la plante (besoin de soleil de la tomate ou mi-ombre tolérée par d’autres).",
+      "question": {
+        "enonce": "Quel élément est un détail qui précise où se cachent les cloportes?",
+        "choix": [
+          "Ils cherchent un lieu sombre et humide.",
+          "Ils se cachent sous des morceaux de bois.",
+          "Le texte s’appelle Des abris dans le jardin."
+        ],
+        "reponse": 1,
+        "explication": "Les morceaux de bois sont un exemple, utile pour illustrer l’idée générale."
+      },
+      "sources": [
+        "qc-pri-fr-009"
+      ],
+      "repere": "F03 · Textes informatifs, progression p. 68–75"
+    },
+    {
+      "id": "document-illustration-legende",
+      "titre": "Lire une fiche avec une légende",
+      "objectif": "Utiliser l’organisation de la page pour trouver et recouper une information.",
+      "duree": 45,
+      "materiel": [
+        "Fiche et croquis à dessiner",
+        "Papier et crayon"
+      ],
+      "modelage": "Lis la fiche « Les parties d’une jeune plante ». Partie aérienne : les feuilles poussent sur la tige. Partie souterraine : les racines se trouvent généralement sous terre et absorbent de l’eau. Pour le croquis, trace un trait horizontal pour le sol, un trait vertical vers le haut pour la tige, deux ovales pour les feuilles, trois traits ramifiés vers le bas pour les racines. Légende : A tige, B feuille, C racine. Pour trouver C, je lis la légende. Pour savoir ce qu’il fait, je consulte la partie souterraine.",
+      "pratique": "En duo, recopiez le croquis sans les lettres. L’un indique à l’autre où écrire A, B et C et explique quel intertitre donne la fonction correspondante. Préparez une question à laquelle on ne peut répondre qu’en combinant la légende et le texte.",
+      "transfert": "Nouvelle fiche : « Un petit pluviomètre. Collecte : le haut ouvert reçoit l’eau de pluie. Lecture : les traits sur le côté du récipient aident à relever la hauteur de l’eau. » Croquis : X est l’ouverture du haut; Y est la série de traits sur le côté. Indique quelle lettre consulter pour mesurer l’eau et explique en quoi la légende et le texte t’aident ensemble. Dessine le croquis avec les deux repères.",
+      "critere": "Les lettres sont placées de façon cohérente. La réponse relie Y à la graduation et situe l’information sous « Lecture ».",
+      "correction": "Modèle : A est le trait montant, B un ovale, C une ramification sous la ligne du sol. Exemple de question combinée : à quoi sert C et où est-il dessiné? Transfert : X en haut, Y au côté du récipient ; la mesure se lit avec Y selon la section Lecture.",
+      "question": {
+        "enonce": "Dans la fiche sur la plante, quelle combinaison permet de savoir à quoi sert C?",
+        "choix": [
+          "Le titre général et les ovales uniquement.",
+          "L’intertitre Partie aérienne et la lettre B.",
+          "La légende de C et le paragraphe Partie souterraine."
+        ],
+        "reponse": 2,
+        "explication": "La légende dit que C est une racine et le texte explique son rôle."
+      },
+      "sources": [
+        "qc-pri-fr-009",
+        "qc-pri-fr-005"
+      ],
+      "repere": "F03 · Mise en page et légendes, progression p. 68–75"
+    },
+    {
+      "id": "consigne-ou-information",
+      "titre": "Lire pour choisir le bon geste",
+      "objectif": "Distinguer un renseignement et une consigne et suivre des étapes dans l’ordre.",
+      "duree": 40,
+      "materiel": [
+        "Trois cartes ou trois bandelettes de papier"
+      ],
+      "modelage": "« Les étiquettes de papier se plient facilement. Pour préparer ton étiquette, découpe un rectangle, écris ton prénom et glisse le rectangle dans le porte-étiquette. » La première phrase m’apprend un fait. Je souligne « découpe », « écris » et « glisse » : ces mots indiquent les actions à faire en ordre.",
+      "pratique": "Trie les lignes suivantes et remets les gestes en ordre : « Dépose le dessin dans le casier sec », « Le casier bleu est près de la porte », « Inscris ton nom au verso », « Plie la fiche en deux ». Pour deux gestes, explique si l’ordre est nécessaire ou si on peut les intervertir.",
+      "transfert": "Lis ce mode d’emploi : « Fabrique un repère de lecture. Trace une bande de quatre centimètres de large. Découpe-la. Marque un côté par un triangle. Glisse-la sous la ligne à lire. Le triangle te montre le côté du début. » Dessine ou fabrique le repère. Cite deux gestes qu’il faut faire dans l’ordre et explique à quoi sert le triangle.",
+      "critere": "Le repère ou dessin reflète la consigne. Deux gestes sont cités dans un ordre possible et le rôle du triangle est compris.",
+      "correction": "Le casier près de la porte est un renseignement. Déposer vient après la préparation ; écrire au verso peut être fait avant ou après plier si le nom reste lisible. Transfert : tracer avant de découper ; triangle du côté où commence la ligne de lecture.",
+      "question": {
+        "enonce": "Quelle phrase du modèle donne une consigne?",
+        "choix": [
+          "Les étiquettes se plient facilement.",
+          "Glisse le rectangle dans le porte-étiquette.",
+          "Le casier bleu est près de la porte."
+        ],
+        "reponse": 1,
+        "explication": "Le verbe « glisse » donne une action que le lecteur doit effectuer."
+      },
+      "sources": [
+        "qc-pri-fr-009"
+      ],
+      "repere": "F03 · Lire et utiliser une consigne, progression p. 68–75"
+    },
+    {
+      "id": "choisir-un-sens-de-mot",
+      "titre": "Chercher le bon sens d’un mot",
+      "objectif": "Utiliser les indices autour d’un mot, sa famille ou une définition pour préciser son sens.",
+      "duree": 45,
+      "materiel": [
+        "Carnet de mots",
+        "Petit dictionnaire si disponible"
+      ],
+      "modelage": "« Dans le potager, Nina soulève une feuille encore attachée à la laitue pour voir la coccinelle. À l’école, elle dessine l’insecte sur une feuille. » Je lis « attachée à la laitue » puis « dessine » et « à l’école ». Une feuille désigne tantôt une partie de la plante, tantôt un morceau de papier. Ce sont deux sens qui partagent l’idée de minceur. Autre exemple : planter, plantation et replanter font penser à l’action de planter ou à son résultat.",
+      "pratique": "Propose le sens du mot « pointe » dans « la pointe du crayon » puis « à la pointe de l’île ». Entoure les indices. Cherche ou construis la famille de jardin en vérifiant un lien de sens. Essaie « jardinier », « jardinage » et « jour ». Sépare un mot de même famille d’un mot qui commence presque pareil.",
+      "transfert": "Lis « Le gardien ferme la grille et accroche un cadenas. Dans le cahier, Lina complète une grille de mots. » Explique les deux sens de « grille » en citant deux indices. Écris une nouvelle phrase dans laquelle le sens de « jardinage » est évident.",
+      "critere": "L’élève explique deux sens plausibles, relève un indice dans chaque phrase et emploie le mot demandé de façon compréhensible.",
+      "correction": "Pointe peut désigner le bout fin du crayon et le bout avancé de l’île. Jardinier et jardinage sont liés au jardin ; jour ne l’est pas. Grille = obstacle ou clôture ici verrouillée ; arrangement de cases dans le cahier. Phrase possible : Nous faisons du jardinage en retirant les mauvaises herbes du potager.",
+      "question": {
+        "enonce": "Quel indice fait comprendre que la première feuille désigne une partie d’une plante?",
+        "choix": [
+          "La feuille est encore attachée à la laitue.",
+          "Le récit commence par le prénom Nina.",
+          "La phrase suivante est plus longue."
+        ],
+        "reponse": 0,
+        "explication": "Puisqu’elle est attachée à une laitue, la feuille est une partie d’une plante dans cette phrase."
+      },
+      "sources": [
+        "qc-pri-fr-009",
+        "qc-pri-fr-011"
+      ],
+      "repere": "F07 · Lexique et indices de contexte, progression p. 7–13"
+    },
+    {
+      "id": "ecouter-reformuler-verifier",
+      "titre": "Écouter une annonce jusqu’au bout",
+      "objectif": "Reformuler le sujet et deux renseignements entendus, puis demander une précision.",
+      "duree": 40,
+      "materiel": [
+        "Lecteur adulte ou partenaire pour la mise en voix",
+        "Carnet de notes"
+      ],
+      "modelage": "Écoute ce modèle : « Le cercle de lecture se retrouve jeudi à dix heures près de la grande carte. Apporte un crayon, même si tu as déjà ton cahier. » Je dis dans mes mots : « On se rejoint près de la carte jeudi à dix heures pour lire ensemble, avec un crayon. » Je demande : « Quel livre apporte-t-on? » Cette information n’était pas donnée.",
+      "pratique": "Écoutez la première annonce lue par l’enseignant. Première écoute : retenez le sujet. Deuxième écoute : notez trois mots clés, puis reformulez en duo. L’autre écoute et pose une question qui apporte une précision utile. Comparez avec le message relu.",
+      "transfert": "Écoute la deuxième annonce sans voir le texte. Dis ou note le sujet et deux renseignements utiles dans tes mots. Pose une question sur une information importante que le message ne donne pas. Remets tes mots clés et, si tu as parlé, indique la question posée.",
+      "critere": "La reformulation garde le sens de l’annonce et deux renseignements exacts. La question porte sur un renseignement absent et utile.",
+      "correction": "Texte de pratique à lire deux fois : « Vendredi, l’atelier de cartes se tient dans le local 4 après le dîner. Apportez la feuille reçue hier. En sortant, déposez la carte terminée dans le panier rouge. » Question possible : à quelle heure précise après le dîner? Texte de transfert : « Mercredi matin, les élèves prépareront une exposition près de la bibliothèque. Apportez le dessin de votre équipe et écrivez le titre sur une étiquette. Après la présentation, remettez le dessin à la personne qui animait votre équipe. » Attendre le sujet et deux détails exacts ; accepter par exemple une question sur l’heure ou sur les personnes invitées. Proposer le texte après l’activité comme mesure d’accès ou pour le retour.",
+      "question": {
+        "enonce": "Quelle question demande une information absente de l’annonce du cercle de lecture?",
+        "choix": [
+          "Quel jour a lieu le cercle?",
+          "Où se trouve le rendez-vous?",
+          "Quel livre doit-on apporter?"
+        ],
+        "reponse": 2,
+        "explication": "Le jour et le lieu sont annoncés. Le choix du livre n’est pas donné."
+      },
+      "sources": [
+        "qc-pri-fr-009",
+        "qc-pri-fr-024",
+        "qc-pri-fr-025"
+      ],
+      "repere": "F12 · Écoute et interaction, progression p. 84–93"
+    }
+  ],
+  "qc-pri-fr-014": [
+    {
+      "id": "sujet-predicat-et-temps",
+      "titre": "Découper la phrase de base",
+      "objectif": "Identifier le sujet et le prédicat et faire un essai de déplacement du complément de phrase.",
+      "duree": 45,
+      "materiel": [
+        "Étiquettes S, P et C",
+        "Phrases de la séance"
+      ],
+      "modelage": "« Les élèves du comité installent les pancartes après le dîner. » Je dis « Ils installent les pancartes après le dîner ». « Les élèves du comité » entier est le sujet. « installent les pancartes » dit ce que font les élèves : c’est le prédicat. « après le dîner » peut passer au début : « Après le dîner, les élèves du comité installent les pancartes. »",
+      "pratique": "Découpe avec les étiquettes : « Avant la cloche, les amis de Cara rangent la classe. » et « Après le jeu, les élèves rangent la corde. » Déplace les deux compléments à la fin. Explique dans chacun des cas comment tu as reconnu le sujet.",
+      "transfert": "Dans « Au printemps, les enfants de Samir installent un nichoir », délimite sujet, prédicat et complément de phrase. Déplace le complément à la fin. Explique quel test te permet de reconnaître le sujet.",
+      "critere": "Les trois groupes sont délimités, le déplacement conserve le sens et un remplacement du sujet par « ils » ou une procédure équivalente est donné.",
+      "correction": "Premier exemple : C « Avant la cloche », S « les amis de Cara », P « rangent la classe ». Le sujet se remplace par « ils ». Deuxième exemple : C « Après le jeu », S « les élèves », P « rangent la corde ». Transfert : C Au printemps, S les enfants de Samir, P installent un nichoir. On peut dire « Ils installent un nichoir au printemps. »",
+      "question": {
+        "enonce": "Quel groupe remplace le pronom « ils » dans l’exemple des pancartes?",
+        "choix": [
+          "les élèves du comité",
+          "les pancartes",
+          "après le dîner"
+        ],
+        "reponse": 0,
+        "explication": "C’est tout le groupe sujet qui peut être remplacé par « ils »."
+      },
+      "sources": [
+        "qc-pri-fr-014",
+        "qc-pri-fr-015"
+      ],
+      "repere": "F11 · Syntaxe et manipulations de la phrase, progression p. 42–54"
+    },
+    {
+      "id": "phrases-a-ponctuer",
+      "titre": "Des phrases qu’on entend et qu’on lit",
+      "objectif": "Délimiter des phrases et choisir le point, le point d’interrogation ou le point d’exclamation selon le sens.",
+      "duree": 40,
+      "materiel": [
+        "Mini-tableau de ponctuation",
+        "Une feuille"
+      ],
+      "modelage": "« À la sortie le sol est mouillé pourquoi portes-tu des bottes quelle chance le soleil revient » : je repère une affirmation, une question, une exclamation et une affirmation. Je réécris : « À la sortie, le sol est mouillé. Pourquoi portes-tu des bottes? Quelle chance! Le soleil revient. » Je relis à voix haute pour vérifier que les idées sont distinctes.",
+      "pratique": "Réécris « où sont les feutres regarde ils sont dans le tiroir bleu » en choisissant les signes. Essaie aussi « après le jeu nous posons les ballons dans le coffre ». Déplace « après le jeu » à la fin et compare les deux mises en page.",
+      "transfert": "Ponctue « sur le sentier les enfants attendent quelle direction devons-nous prendre attention le pont est mouillé » avec des majuscules et des signes utiles. Justifie deux de tes choix et lis les phrases à un partenaire.",
+      "critere": "La production distingue clairement les idées et marque la question. Deux choix sont expliqués d’après le sens ou la place d’un groupe.",
+      "correction": "Pratique : « Où sont les feutres? Regarde! Ils sont dans le tiroir bleu. » Accepter « Regarde, ils sont dans le tiroir bleu. » Transfert possible : « Sur le sentier, les enfants attendent. Quelle direction devons-nous prendre? Attention! Le pont est mouillé. » Accepter une ponctuation cohérente pour l’avertissement.",
+      "question": {
+        "enonce": "Quel signe termine « Quelle direction devons-nous prendre »?",
+        "choix": [
+          "!",
+          "?",
+          ","
+        ],
+        "reponse": 1,
+        "explication": "On pose une question directe. Le point d’interrogation en marque la fin."
+      },
+      "sources": [
+        "qc-pri-fr-014",
+        "qc-pri-fr-019"
+      ],
+      "repere": "F11 · Ponctuation et majuscules, progression p. 42–54"
+    },
+    {
+      "id": "classes-et-groupes",
+      "titre": "Nom, déterminant, adjectif, verbe et pronom",
+      "objectif": "Identifier des classes selon le contexte et distinguer la classe d’un mot de la fonction du groupe.",
+      "duree": 45,
+      "materiel": [
+        "Cartes N, D, A, V et Pr",
+        "Phrases de la séance"
+      ],
+      "modelage": "« La petite porte grince. Elle porte une affiche. » Dans la première phrase, « la » est le déterminant, « porte » est le nom et « petite » précise le nom. Le groupe « La petite porte » sert de sujet à « grince ». Dans la seconde, « Elle » est un pronom et « porte » est un verbe : « Elle ne porte pas une affiche. »",
+      "pratique": "Compare « Le jeune chat marche » et « Il marche sur la marche du perron ». Étiquette les deux « marche », puis remplace « Le jeune chat » par un pronom. Dans « Nos bottes rouges sèchent », repère les trois mots du groupe qui nomme les bottes et indique leur classe.",
+      "transfert": "Étiquette les mots « La », « petite », « ferme », « ouvre », « Elle », « ferme » dans ces phrases : « La petite ferme ouvre tôt. Elle ferme à midi. » Explique comment tu distingues les deux emplois de « ferme ».",
+      "critere": "Les classes sont cohérentes avec les deux phrases. La justification donne un test de contexte pour les deux emplois de « ferme ».",
+      "correction": "Pratique : « marche » verbe dans Il marche, nom dans la marche ; Le jeune chat → il ; Nos D, bottes N, rouges A. Transfert : la D, petite A, ferme N, ouvre V, elle Pr, ferme V. Dans le groupe nominal, on peut dire une ferme ; pour le verbe, elle ne ferme pas.",
+      "question": {
+        "enonce": "Dans « Elle porte une affiche », quelle est la classe de « porte »?",
+        "choix": [
+          "Nom",
+          "Adjectif",
+          "Verbe"
+        ],
+        "reponse": 2,
+        "explication": "On peut placer « ne » devant et « pas » après : « Elle ne porte pas une affiche. »"
+      },
+      "sources": [
+        "qc-pri-fr-014",
+        "qc-pri-fr-013"
+      ],
+      "repere": "F09/F11 · Classes de mots et fonctions, progression p. 29–39 et 42–54"
+    },
+    {
+      "id": "verbe-accorde-avec-sujet",
+      "titre": "Accorder le verbe même loin du sujet",
+      "objectif": "Choisir la bonne forme du verbe au présent à partir de la personne et du nombre du sujet.",
+      "duree": 45,
+      "materiel": [
+        "Cartes de pronoms",
+        "Tableau de conjugaison de classe"
+      ],
+      "modelage": "« Les dessins de Lila ___ (rester) sur la table. » Le nom le plus près est Lila, mais le groupe qui reste est « Les dessins de Lila ». Je le remplace par « ils » et j’écris « restent ». Pour « Le dessin de mes amis ___ », le pronom est « il » et j’écris « reste ».",
+      "pratique": "Remplace le sujet par un pronom et accorde : « La boîte des crayons ___ (tomber) », « Les crayons de la boîte ___ (rouler) », « Mon ami et moi ___ (colorier) ». Compare ce qu’on entend à ce qu’on doit écrire.",
+      "transfert": "Réécris et justifie « Le groupe des filles (chercher) le panier. Les cartes de l’atelier (rester) près de la porte. Nora et moi (observer) les indices. » Entoure le sujet complet, écris son pronom et termine les verbes au présent.",
+      "critere": "Le sujet complet, le pronom et la terminaison sont cohérents dans chacune des trois phrases. Une justification montre que le nom placé près du verbe ne suffit pas.",
+      "correction": "Pratique : la boîte des crayons → elle tombe ; les crayons de la boîte → ils roulent ; mon ami et moi → nous colorions. Transfert : Le groupe des filles → il cherche ; Les cartes de l’atelier → elles restent ; Nora et moi → nous observons.",
+      "question": {
+        "enonce": "Quel verbe complète « La caisse des jouets ___ (tomber) »?",
+        "choix": [
+          "tombent",
+          "tombes",
+          "tombe"
+        ],
+        "reponse": 2,
+        "explication": "Le sujet est « La caisse des jouets ». Il se remplace par « elle », donc « tombe »."
+      },
+      "sources": [
+        "qc-pri-fr-014",
+        "qc-pri-fr-017"
+      ],
+      "repere": "F10 · Accord du verbe avec le sujet, progression p. 29–39"
+    },
+    {
+      "id": "infinitif-et-present",
+      "titre": "Trouver l’infinitif et expliquer une terminaison",
+      "objectif": "Reconnaître les modèles aimer et finir et réutiliser des formes du présent.",
+      "duree": 50,
+      "materiel": [
+        "Tableau des pronoms",
+        "Aide-mémoire du présent"
+      ],
+      "modelage": "« Nous chantons » devient « Nous allons chanter ». Le mot après « allons » est à l’infinitif. Dans « chant-ons », le radical « chant- » porte le sens et « -ons » correspond à nous au présent. Dans « nous finissons », le radical peut varier par rapport à « je finis ». Pour chanter au présent, les terminaisons du modèle sont -e, -es, -e, -ons, -ez, -ent. Pour finir : -is, -is, -it, -issons, -issez, -issent si on part de « fin- » pour cette comparaison.",
+      "pratique": "Transforme « ils parlent », « tu finis » et « nous jouons » au futur proche pour retrouver l’infinitif. Compare « je joue / nous jouons » et « je finis / nous finissons ». Avec aide, lis trois séries de formes fréquentes : je vais, nous allons, ils vont ; j’ai, nous avons, ils ont ; je suis, nous sommes, ils sont.",
+      "transfert": "Rédige trois phrases aujourd’hui à partir de « tu (jouer) », « nous (finir) », « ils (être) ». Donne ensuite l’infinitif de chaque verbe et explique comment tu as retrouvé « jouer » ou « finir ». Développe une phrase pour que l’action et le lieu soient clairs.",
+      "critere": "Les trois formes présentes sont cohérentes, les infinitifs sont reconnus et une transformation ou une comparaison utile est expliquée.",
+      "correction": "Pratique : ils vont parler, tu vas finir, nous allons jouer. « jou- » ne varie pas dans le couple ; « fin- / finiss- » montre des formes différentes. Transfert : tu joues, nous finissons, ils sont ; jouer, finir, être. Exemple : « Tu vas jouer » aide à trouver jouer.",
+      "question": {
+        "enonce": "Dans « Elles vont jouer », quel mot est à l’infinitif?",
+        "choix": [
+          "vont",
+          "jouer",
+          "elles"
+        ],
+        "reponse": 1,
+        "explication": "« Vont » est une forme conjuguée d’aller. « Jouer » indique l’action et reste à l’infinitif."
+      },
+      "sources": [
+        "qc-pri-fr-014",
+        "qc-pri-fr-018"
+      ],
+      "repere": "F10 · Infinitif, modèles et présent, progression p. 22–27 et tableau p. 63"
+    },
+    {
+      "id": "verbe-temps-et-raison",
+      "titre": "Changer le temps pour changer le sens",
+      "objectif": "Comparer avec aide le présent, l’imparfait, le futur et le conditionnel dans des phrases utiles.",
+      "duree": 45,
+      "materiel": [
+        "Frise passé, maintenant et plus tard",
+        "Tableau de conjugaison à consulter"
+      ],
+      "modelage": "« Maintenant, nous jouons dans la cour. Quand nous étions plus petits, nous jouions dans la cour. Demain, nous jouerons dans la cour. S’il faisait beau, nous jouerions dans la cour. » J’entends une habitude passée dans « jouions » et un projet dans « jouerons ». « Jouerions » présente une possibilité ici. La terminaison m’aide : à l’imparfait, je trouve pour nous « -ions » ; au futur, je vois « jouer- » puis « -ons » ; au conditionnel, « jouer- » puis « -ions ».",
+      "pratique": "Place sur la frise « elles chantent », « elles chantaient », « elles chanteront ». Puis associe « Ils finiront » à « Ils vont finir ». Avec un tableau, compare « nous avons », « nous avions » et « nous aurons », puis ajoute une expression de temps cohérente.",
+      "transfert": "Réécris « Nous préparons les panneaux » pour annoncer le lendemain, puis pour parler de ce que vous faisiez chaque semaine. Ajoute une phrase de projet possible avec « S’il faisait beau, nous … (jouer) ». Utilise le tableau et souligne ce qui change dans chaque verbe.",
+      "critere": "L’élève utilise des formes qui correspondent à la situation et identifie au moins deux changements de terminaison. Le conditionnel reste un essai guidé.",
+      "correction": "Présent : elles chantent ; habitude passée : elles chantaient ; futur : elles chanteront. Nous avons aujourd’hui, nous avions auparavant, nous aurons bientôt. Transfert : nous préparerons ; nous préparions ; nous jouerions. Valoriser l’appui sur le tableau autant que l’explication de la valeur en contexte.",
+      "question": {
+        "enonce": "Quelle phrase annonce clairement un événement futur?",
+        "choix": [
+          "Autrefois, nous préparions les panneaux.",
+          "Demain, nous préparerons les panneaux.",
+          "Tous les lundis, nous préparons les panneaux."
+        ],
+        "reponse": 1,
+        "explication": "« Demain » et la forme « préparerons » indiquent ici que l’événement est à venir."
+      },
+      "sources": [
+        "qc-pri-fr-014",
+        "qc-pri-fr-018"
+      ],
+      "repere": "F10 · Temps simples et futur proche, progression p. 22–27 et tableau p. 63"
+    }
+  ],
+  "qc-pri-fr-016": [
+    {
+      "id": "nom-noyau-et-pluriel",
+      "titre": "Faire circuler le nombre dans un groupe",
+      "objectif": "Identifier le nom noyau et donner la marque du pluriel aux mots qui en ont besoin.",
+      "duree": 45,
+      "materiel": [
+        "Cartes D, N et A",
+        "Feuille de classement"
+      ],
+      "modelage": "Je transforme « ce petit crayon rouge » en « ces petits crayons rouges ». Crayon est le nom : c’est lui que je mets d’abord au pluriel. Ce devient ces, petit devient petits et rouge devient rouges. Dans « des crayons de couleur », je regarde quel nom chaque mot précise.",
+      "pratique": "Transforme « une étiquette verte », « mon grand cahier neuf », « la boîte carrée de mon ami ». Trace une flèche du nom aux mots qu’il commande. Observe ce qui arrive à « ami » dans la dernière expression.",
+      "transfert": "Fabrique l’inventaire de deux boîtes à partir de « une petite règle bleue », « ce long ruban clair » et « la feuille large du cahier ». Écris les trois expressions au pluriel. Choisis une expression et montre quels mots reçoivent le nombre du nom.",
+      "critere": "Les changements du déterminant, du nom et des adjectifs sont cohérents. Un nom introduit par de ou du ne reçoit pas automatiquement le pluriel du nom noyau.",
+      "correction": "Pratique : des étiquettes vertes, mes grands cahiers neufs, les boîtes carrées de mon ami. Transfert : de petites règles bleues, ces longs rubans clairs, les feuilles larges du cahier. La relation porte sur règles/petites/bleues, rubans/longs/clairs ou feuilles/larges.",
+      "question": {
+        "enonce": "Quel groupe est correctement transformé au pluriel?",
+        "choix": [
+          "ces longs rubans clairs",
+          "ces long rubans clairs",
+          "ce longs rubans clairs"
+        ],
+        "reponse": 0,
+        "explication": "Rubans est au pluriel. Le déterminant et les deux adjectifs s’accordent avec lui."
+      },
+      "sources": [
+        "qc-pri-fr-016",
+        "qc-pri-fr-013"
+      ],
+      "repere": "F09 · Accord en nombre du groupe nominal, progression p. 29–39"
+    },
+    {
+      "id": "genre-et-nombre",
+      "titre": "Transformer le genre et le nombre",
+      "objectif": "Vérifier les accords quand on change le nom du groupe et distinguer les pluriels étudiés.",
+      "duree": 45,
+      "materiel": [
+        "Inventaire de classe",
+        "Cartes N/D/A",
+        "Référence de classe"
+      ],
+      "modelage": "« un ami patient » devient « une amie patiente » puis « des amies patientes ». J’observe le genre du nom avant de marquer le nombre. « Un cheval roux » donne « des chevaux roux » : je vérifie le pluriel spécial de cheval et j’observe que roux finit déjà par x.",
+      "pratique": "À partir de « un voisin prudent » et « un petit lapin brun », prépare des formes qui désignent des femelles ou des personnes féminines, puis des groupes au pluriel. Compare « un animal calme », « un détail utile », « un jeu léger ». Vérifie le pluriel douteux dans la référence de classe.",
+      "transfert": "Corrige cet inventaire fictif : « des petit chevaux roux ; deux voisine prudent ; trois animaux calme ». Écris les groupes corrigés et explique la forme de chevaux ou la forme de prudentes.",
+      "critere": "L’élève produit des groupes cohérents et la justification relie le genre ou le nombre aux mots qui portent l’accord.",
+      "correction": "Pratique : une voisine prudente/des voisines prudentes, une petite lapine brune/des petites lapines brunes ; des animaux calmes, des détails utiles, des jeux légers. Transfert : des petits chevaux roux (accepter de petits chevaux roux), deux voisines prudentes, trois animaux calmes. Cheval → chevaux ; voisine féminin et deux pluriel → prudentes.",
+      "question": {
+        "enonce": "Quel adjectif garde exactement la même forme dans « un cheval roux » et « ces chevaux roux »?",
+        "choix": [
+          "ces",
+          "chevaux",
+          "roux"
+        ],
+        "reponse": 2,
+        "explication": "L’adjectif roux s’écrit de la même façon au masculin singulier et pluriel, car il se termine déjà par x."
+      },
+      "sources": [
+        "qc-pri-fr-016"
+      ],
+      "repere": "F09 · Accords du groupe nominal et pluriels étudiés, progression p. 29–39"
+    },
+    {
+      "id": "adjectif-apres-etre",
+      "titre": "Accorder un adjectif après « être »",
+      "objectif": "Vérifier le genre et le nombre de l’adjectif après une forme d’être dans un court texte.",
+      "duree": 40,
+      "materiel": [
+        "Cartes de pronoms",
+        "Phrases à transformer"
+      ],
+      "modelage": "« Le banc est vert » devient « Les chaises sont vertes ». « sont » suit le sujet au pluriel. « Vertes » décrit « les chaises », qui est féminin et pluriel. On peut garder le même adjectif avec un pronom : « Elles sont vertes. »",
+      "pratique": "Transforme « Le sac est léger » pour des boîtes. Transforme « Les rubans sont longs » pour une corde. Pour « Les graines sont petites », remplace le groupe par un pronom. Fais des flèches du groupe ou pronom à l’adjectif.",
+      "transfert": "Corrige « Les tables sont propre. Le tablier est neuve. Les portes sont fermé. » Relis ton texte puis justifie les terminaisons de deux adjectifs.",
+      "critere": "Les adjectifs corrigés s’accordent avec l’élément qu’ils décrivent, et la justification indique le genre et le nombre pour deux d’entre eux.",
+      "correction": "Pratique : les boîtes sont légères ; une/la corde est longue ; elles sont petites. Transfert : Les tables sont propres. Le tablier est neuf. Les portes sont fermées. Tables et portes sont féminins pluriels ; tablier est masculin singulier.",
+      "question": {
+        "enonce": "Complète « Les chaises sont ___ ».",
+        "choix": [
+          "vert",
+          "verte",
+          "vertes"
+        ],
+        "reponse": 2,
+        "explication": "« Chaises » est féminin pluriel. « Vertes » porte les deux marques de l’accord."
+      },
+      "sources": [
+        "qc-pri-fr-016",
+        "qc-pri-fr-017"
+      ],
+      "repere": "F09 · Adjectif après être, progression p. 29–39"
+    },
+    {
+      "id": "mots-frequents-a-retrouver",
+      "titre": "Écrire et vérifier les mots étudiés",
+      "objectif": "Construire une stratégie de rappel de l’orthographe d’usage et vérifier avec une source.",
+      "duree": 45,
+      "materiel": [
+        "Ardoise ou papier",
+        "Répertoire personnel ou dictionnaire",
+        "Lecteur adulte ou partenaire"
+      ],
+      "modelage": "Corpus à étudier : maison, saison, raison ; cadeau, bateau, château ; besoin, jardin, demain. Je regarde « saison » et je repère « ai » puis le s entre deux voyelles. Je le cache, je l’écris et je compare avec le modèle. À deux jours d’intervalle, je recommence avec un autre exemple et je note le morceau qui me résiste.",
+      "pratique": "Étudie trois familles de formes dans le corpus : les rimes en « -aison », les mots écrits avec « eau » et les trois autres. Alterne regarde-cache-écris-vérifie. En duo, dictée de quatre mots pris dans le corpus puis retour avec le modèle. Choisis deux mots que tu veux revoir au prochain début de séance.",
+      "transfert": "Écoute ou lis les consignes à trous et écris les mots que le partenaire prononce : « La ___ change. Le ___ quitte le quai. ___, j’apporte un ___ au comité. » Vérifie avec ton répertoire. Garde une première trace puis note une correction ou confirme une forme en nommant ton indice.",
+      "critere": "Les quatre mots proposés sont vérifiés. L’élève montre un premier essai et explique au moins une stratégie de rappel ou de vérification.",
+      "correction": "Dictée : « La saison change. Le bateau quitte le quai. Demain, j’apporte un cadeau au comité. » Pour la pratique, choisir quatre mots dans le corpus et donner une courte phrase si le sens est ambigu. Dans la rétroaction, faire relever ai de saison, eau dans bateau/cadeau, ain dans demain. Prévoir une courte reprise espacée à la prochaine séance.",
+      "question": {
+        "enonce": "Quel groupe est commun dans la graphie de « bateau », « cadeau » et « château »?",
+        "choix": [
+          "eau",
+          "au seulement",
+          "ain"
+        ],
+        "reponse": 0,
+        "explication": "Les trois formes se terminent par « eau ». Ce regroupement aide à les mémoriser."
+      },
+      "sources": [
+        "qc-pri-fr-016",
+        "qc-pri-fr-012"
+      ],
+      "repere": "F08 · Orthographe d’usage, progression p. 15–20"
+    },
+    {
+      "id": "familles-de-mots-et-relecture",
+      "titre": "Retrouver une lettre et vérifier son texte",
+      "objectif": "Utiliser un mot de la même famille ou un outil pour vérifier la graphie de mots fréquents.",
+      "duree": 45,
+      "materiel": [
+        "Liste du jour",
+        "Dictionnaire ou répertoire"
+      ],
+      "modelage": "Pour écrire « grand », je pense à « grande » : j’entends le d dans la forme liée. Pour « chant », je pense à « chanter ». Si je doute de « longtemps », je le cherche dans le répertoire ; tout ne s’explique pas par la même stratégie. Je classe les essais par « famille » ou « outil ».",
+      "pratique": "Complète le dernier morceau de « peti… », « froi… », « ven… », « lon… » en t’aidant de petite, froide, venteux, longue. Vérifie toujours dans le répertoire. Prépare un mini-défi pour un pair en utilisant aussi « beaucoup », « toujours » ou « aussitôt » avec la stratégie dictionnaire.",
+      "transfert": "Écris trois phrases avec « grand », « froid » et « longtemps ». Dans deux phrases, entoure un mot étudié et indique la famille ou l’outil qui t’a permis de vérifier ce que tu as écrit. Apporte une première version puis la version relue.",
+      "critere": "Les mots étudiés sont écrits dans des phrases qui ont du sens. Deux vérifications sont appuyées sur une forme ou une source explicite.",
+      "correction": "Pratique : petit, froid, vent et long. La famille fait entendre t, d, t, g dans les mots associés. Transfert : grand avec grande, froid avec froide, longtemps avec le répertoire ou la décomposition long + temps si elle est comprise. La première version peut déjà être correcte si la vérification est explicitée.",
+      "question": {
+        "enonce": "Quel mot de la même famille aide à retrouver le d de « froid »?",
+        "choix": [
+          "fruit",
+          "froide",
+          "froidement écrit sans d"
+        ],
+        "reponse": 1,
+        "explication": "« Froide » fait entendre le d qu’on n’entend pas à la fin de « froid »."
+      },
+      "sources": [
+        "qc-pri-fr-016",
+        "qc-pri-fr-012",
+        "qc-pri-fr-023"
+      ],
+      "repere": "F08/F06 · Familles, outils et révision, progression p. 15–20 et 57–62"
+    }
+  ],
+  "qc-pri-fr-021": [
+    {
+      "id": "planifier-invitation",
+      "titre": "Planifier puis écrire une invitation",
+      "objectif": "Adapter un message à son destinataire et lui donner les renseignements pour agir.",
+      "duree": 45,
+      "materiel": [
+        "Fiche de plan sur quatre cases",
+        "Carnet"
+      ],
+      "modelage": "Le comité invite la classe voisine à une visite de quinze minutes. Avant d’écrire, je remplis « à qui? », « pourquoi? », « quand et où? », « que faut-il apporter? ». Version modèle : « Bonjour, classe 302! Nous vous invitons à voir nos plants mercredi à 10 h au potager. Apportez un crayon pour noter une observation. Répondez sur l’affiche près de la porte. »",
+      "pratique": "Rédigez deux brouillons pour le même événement, une lecture à 13 h à la bibliothèque jeudi, l’un pour un ami et l’autre pour une classe. Gardez les mêmes faits, variez l’appel au destinataire. Déplacez un détail et demandez à un partenaire d’identifier le lieu et l’heure.",
+      "transfert": "À partir de cette fiche, écris un plan puis quatre ou cinq phrases d’invitation : la classe voisine est invitée à un échange de semences vendredi à 9 h au kiosque du jardin. Chacun peut apporter un sachet de papier. Demande une réponse jeudi. Relis dans le rôle du destinataire et souligne les renseignements qui l’aident à agir.",
+      "critere": "Le plan contient un destinataire et un but. Le texte transmet le lieu, le moment et le geste à faire avec des phrases complètes.",
+      "correction": "Exemple : « Bonjour la classe 304! Nous vous invitons à l’échange de semences vendredi à 9 h au kiosque du jardin. Vous pouvez apporter un sachet de papier. Merci de nous répondre d’ici jeudi. » La mention du sachet doit rester facultative.",
+      "question": {
+        "enonce": "Quelle information permet au destinataire de savoir quand venir à la visite du modèle?",
+        "choix": [
+          "Mercredi à 10 h.",
+          "Près de la porte.",
+          "Un crayon pour noter."
+        ],
+        "reponse": 0,
+        "explication": "Le jour et l’heure donnent ensemble le moment du rendez-vous."
+      },
+      "sources": [
+        "qc-pri-fr-021",
+        "qc-pri-fr-020"
+      ],
+      "repere": "F06 · Planifier selon le but et le destinataire, progression p. 57–62"
+    },
+    {
+      "id": "recit-deux-paragraphes",
+      "titre": "Écrire un récit en deux paragraphes",
+      "objectif": "Regrouper les idées d’un récit et relier le problème à une résolution cohérente.",
+      "duree": 55,
+      "materiel": [
+        "Plan en deux cases",
+        "Carnet ou traitement de texte"
+      ],
+      "modelage": "« Au début de l’atelier, Imani ouvre la caisse des images. Les photos sont mélangées et personne ne sait par où commencer. Imani trouve une date lisible sur une photo.\nEnsuite, elle demande à Tao de chercher des dates sur les autres images. Ils rangent les photos dans l’ordre. Le groupe peut expliquer les étapes de son projet. » Le premier paragraphe met en place la situation et la difficulté. Le second explique le geste qui aide à la résoudre.",
+      "pratique": "Mets en ordre : « La salle est sombre », « le groupe cherche ses étiquettes », « Nino remarque une lampe près de la fenêtre », « l’éclairage aide à les retrouver ». Marque où changer de paragraphe. Essaie une reprise de « Nino » par « il » ou « l’élève » sans créer d’ambiguïté.",
+      "transfert": "Écris ton récit en deux paragraphes sur ces éléments : après la récréation, Mia découvre que la pancarte du jardin est tombée ; elle dispose d’une ficelle et de deux piquets ; son ami lui propose un geste. Choisis ce geste, explique comment ils réparent la pancarte et indique comment l’histoire se termine. Garde un plan et le texte.",
+      "critere": "Le récit place la situation et le problème, développe une résolution plausible et regroupe les idées en deux paragraphes. Les reprises permettent d’identifier les personnages.",
+      "correction": "Dans le modèle, les dates permettent de classer les photos. Dans la pratique, la lampe mène à la résolution ; vérifier que la lampe est allumée ou utilisée. Au transfert, accepter toute réparation cohérente. Exemple : l’ami tient les piquets, Mia attache la pancarte avec la ficelle, les visiteurs la lisent à nouveau.",
+      "question": {
+        "enonce": "Quel événement lance la résolution du problème des photos?",
+        "choix": [
+          "Les photos se mélangent au début de l’activité.",
+          "Imani trouve une date et demande à Tao d’en chercher d’autres.",
+          "Le groupe quitte la salle en silence."
+        ],
+        "reponse": 1,
+        "explication": "La date fournit un critère commun pour remettre les images dans l’ordre."
+      },
+      "sources": [
+        "qc-pri-fr-021",
+        "qc-pri-fr-008",
+        "qc-pri-fr-022"
+      ],
+      "repere": "F06/F02 · Cohérence du récit écrit, progression p. 57–62 et 68–71"
+    },
+    {
+      "id": "expliquer-une-demarche",
+      "titre": "Expliquer comment faire",
+      "objectif": "Écrire pour un lecteur qui doit suivre une démarche et vérifier que les étapes sont utilisables.",
+      "duree": 50,
+      "materiel": [
+        "Feuille ou carte",
+        "Objets fictifs ou de classe"
+      ],
+      "modelage": "« Pour préparer une station de dessin, rassemble trois feuilles, deux crayons et une boîte. D’abord, mets les feuilles au milieu de la table. Ensuite, dépose les crayons à côté et pose la boîte près de la sortie. À la fin, dépose les dessins terminés dans la boîte. » Je garde les objets dans mon inventaire et je donne une indication de rangement après l’activité.",
+      "pratique": "Préparez un mode d’emploi de trois gestes pour classer des fiches par couleur ou par lettre écrite. Inversez deux gestes et testez si le lecteur peut toujours suivre. En duo, jouez le lecteur qui suit exactement le texte et proposez un détail utile à ajouter.",
+      "transfert": "Écris un mode d’emploi de quatre gestes pour préparer une petite exposition de trois dessins. Tu disposes d’une table, de trois pinces, de trois papiers-titres et d’un plateau de rangement. Précise où placer les dessins et comment les visiteurs sauront lequel regarder, puis relis le mode d’emploi pour vérifier qu’un autre groupe peut jouer la scène.",
+      "critere": "La démarche a une intention claire, les quatre gestes sont réalisables et les objets et repères permettent au lecteur de suivre l’ordre choisi.",
+      "correction": "Exemple recevable : aligner les dessins sur la table, écrire un titre pour chacun, pincer les titres correspondants au bord des dessins, déposer les pinces restantes ou les notes sur le plateau. Accepter un autre ordre si une pince n’est pas utilisée avant que le titre soit prêt.",
+      "question": {
+        "enonce": "Quel mot annonce précisément le geste qui vient après le premier dans le modèle?",
+        "choix": [
+          "D’abord",
+          "Ensuite",
+          "Au milieu"
+        ],
+        "reponse": 1,
+        "explication": "« Ensuite » relie le deuxième geste au geste précédent."
+      },
+      "sources": [
+        "qc-pri-fr-021",
+        "qc-pri-fr-020",
+        "qc-pri-fr-022"
+      ],
+      "repere": "F06 · Rédiger un texte qui explique, progression p. 57–62"
+    },
+    {
+      "id": "reviser-contenu-et-forme",
+      "titre": "Réviser d’abord le sens puis la langue",
+      "objectif": "Faire deux relectures utiles et expliquer les modifications entre le brouillon et la version finale.",
+      "duree": 50,
+      "materiel": [
+        "Brouillon de la séance",
+        "Grille sens / langue",
+        "Répertoire de mots"
+      ],
+      "modelage": "Fiche donnée : rendez-vous au kiosque jeudi à 10 h, apport d’un crayon. Brouillon : « Les élève retrouve un crayon. Venez demain. » Je rectifie le sens : « Venez jeudi à 10 h au kiosque. Apportez un crayon. » Je relis les phrases et j’ajoute une phrase que je peux vérifier : « Les élèves attendent près de la table. » J’explique mon changement de date et mes marques de pluriel.",
+      "pratique": "Révise ce billet : « Les carte est prête. On les met la. » Fiche : les cartes sont dans une boîte verte au centre de la table. Au premier passage, rétablis le renseignement et évite « la » sans repère. Au second, vérifie accords et ponctuation. Échangez deux explications.",
+      "transfert": "Révise ce brouillon d’affiche : « les petit semis est prêt demain venez les voir là » avec la fiche fiable : visite mercredi à 13 h devant la serre et semis prêts. Garde une copie du brouillon, produis une version finale et explique trois changements dont un de sens et un de langue.",
+      "critere": "La version finale contient les renseignements exacts et des phrases ponctuées. Les explications nomment une amélioration de sens et au moins une vérification de langue.",
+      "correction": "Pratique : « Les cartes sont prêtes. Elles sont dans la boîte verte au centre de la table. » Transfert possible : « Les petits semis sont prêts. Venez les voir mercredi à 13 h devant la serre. » Demander pourquoi le lieu et le moment précis aident, et comment semis pluriel donne petits, sont et prêts.",
+      "question": {
+        "enonce": "Quel changement aide le lecteur à trouver réellement le rendez-vous?",
+        "choix": [
+          "Remplacer « demain, là » par « mercredi à 13 h devant la serre ».",
+          "Retirer le jour et l’heure.",
+          "Remplacer le point par une virgule sans autres modifications."
+        ],
+        "reponse": 0,
+        "explication": "Les précisions de temps et de lieu viennent de la fiche fiable et servent au destinataire."
+      },
+      "sources": [
+        "qc-pri-fr-021",
+        "qc-pri-fr-023",
+        "qc-pri-fr-016"
+      ],
+      "repere": "F06/F09/F11 · Révision et correction, progression p. 57–62"
+    },
+    {
+      "id": "presenter-une-proposition",
+      "titre": "Parler à partir de notes brèves",
+      "objectif": "Organiser une présentation de proposition et répondre à une question du public.",
+      "duree": 45,
+      "materiel": [
+        "Trois cartes-mots",
+        "Grille d’observation"
+      ],
+      "modelage": "Mes cartes disent « kiosque », « vendredi », « sachets ». Je propose : « Installons notre échange vendredi au kiosque. On aura de la place pour classer les sachets. Apportez un sachet de papier si vous en avez. » Le partenaire demande : « Que fait-on s’il pleut? » Je réponds : « On peut prévoir une table près de l’entrée, à l’abri. »",
+      "pratique": "Choisissez en duo entre une lecture près du jardin et une lecture dans la bibliothèque. Faites trois cartes : lieu, raison et détail utile. Présentez l’idée en quatre phrases. Le partenaire reformule puis demande un détail différent. Reprenez un passage qui n’était pas clair.",
+      "transfert": "Prépare une proposition pour présenter les dessins de la classe. Choisis un lieu parmi « corridor près de la porte » et « table près de la bibliothèque », explique ta raison et nomme un objet nécessaire. Présente à l’enseignant ou à un partenaire, écoute sa question puis réponds. Remets tes trois mots-clés et note la question posée.",
+      "critere": "La proposition est claire et soutenue par une raison. La réponse tient compte de la question. Les notes et l’observation appuient l’évaluation.",
+      "correction": "Accepter les deux lieux si la raison est pertinente. Exemple : « près de la bibliothèque pour que les classes qui viennent lire puissent les voir ». Objet : pinces, supports ou papiers-titres. Noter une reformulation, la question réelle et la réponse pertinente. Une prise de parole avec appui sur des cartes est valable.",
+      "question": {
+        "enonce": "Quel ensemble aide à préparer une proposition que le groupe peut discuter?",
+        "choix": [
+          "Le lieu seulement.",
+          "Une suite de mots sans rapport.",
+          "Une idée, une raison et un détail pratique."
+        ],
+        "reponse": 2,
+        "explication": "Le public doit comprendre le choix proposé, pourquoi il est pertinent et comment il pourrait être mis en œuvre."
+      },
+      "sources": [
+        "qc-pri-fr-021",
+        "qc-pri-fr-026"
+      ],
+      "repere": "F13 · Prise de parole préparée, progression p. 84–93"
+    },
+    {
+      "id": "synthese-compte-rendu",
+      "titre": "Rendre compte de ce qu’on a fait",
+      "objectif": "Produire un compte rendu simple et écouter une suggestion avant de réviser.",
+      "duree": 50,
+      "materiel": [
+        "Carnet de rédaction",
+        "Deux colonnes : faits et avis"
+      ],
+      "modelage": "Notes : « mardi, deux équipes ; trois pancartes posées ; une pancarte illisible de loin ». Je rédige les faits d’abord : « Mardi, deux équipes ont posé trois pancartes. Une pancarte était difficile à lire de loin. » J’ajoute une proposition distinguable : « Au prochain essai, je proposerais de grossir les lettres. »",
+      "pratique": "Classe « On a mesuré quatre bacs », « Le bac vert est sûrement le plus beau », « Deux étiquettes se détachent » et « Il faudrait mieux attacher les étiquettes ». Écris trois phrases qui rapportent les faits puis expriment une proposition. Lis ton texte et demande à ton partenaire ce qu’il comprend.",
+      "transfert": "Écris un compte rendu en deux paragraphes à partir de cette fiche : vendredi, trois élèves ont placé douze sachets sur la table ; deux sachets se sont ouverts ; le groupe a ramassé les graines ; il propose des attaches. Lis ton brouillon et demande une suggestion, puis garde une modification motivée et remets le texte final.",
+      "critere": "Le compte rendu organise les faits avec fidélité, distingue la proposition et permet de voir une modification avec sa raison.",
+      "correction": "Pratique : quatre bacs et deux étiquettes qui se détachent = faits rapportés ; plus beau = avis ; mieux attacher = proposition. Transfert attendu : vendredi, trois élèves, douze sachets, deux ouverts et graines ramassées, puis proposition d’attaches. Modification possible : déplacer une phrase ou ajouter le nombre de sachets ouverts pour préciser le problème.",
+      "question": {
+        "enonce": "Quelle phrase du modèle exprime une proposition?",
+        "choix": [
+          "Deux équipes ont posé trois pancartes.",
+          "Je proposerais de grossir les lettres.",
+          "Une pancarte était difficile à lire."
+        ],
+        "reponse": 1,
+        "explication": "Le verbe « proposerais » introduit une possibilité pour le prochain essai."
+      },
+      "sources": [
+        "qc-pri-fr-021",
+        "qc-pri-fr-023",
+        "qc-pri-fr-025"
+      ],
+      "repere": "F06/F12 · Réinvestir en rédaction et interaction, progression p. 57–62 et 84–93"
+    }
+  ],
+  "qc-pri-ale-006": [
+    {
+      "id": "find-the-clue",
+      "titre": "Find a clue in a story",
+      "objectif": "Explain a character’s likely intention and point to words that support it.",
+      "duree": 45,
+      "materiel": [
+        "Reading journal",
+        "Two-column chart"
+      ],
+      "modelage": "The Extra Chair. June puts six chairs around a table for her reading group. Only five readers arrive. As they open their books, she puts a name card on the extra chair. She says, “Let’s wait one minute before we begin.” I notice the name card and the request to wait. I infer June expects another reader. The text does not tell me the reader’s name.",
+      "pratique": "Read again and use a chart with “Text says” and “I infer”. In pairs, compare June with Devon in this scene: “Devon hears rain strike the glass. He moves the open box of drawings away from the window and closes the lid.” Explain a likely reason for each character’s action and mark the clue.",
+      "transfert": "Read: “Imani brings two paper cups to the water table. She sees that one cup has a split in its side. She sets that cup on a towel and calls, ‘Can someone bring me another cup before the next group?’” Explain what Imani is trying to prevent. Give two clues and explain your reasoning.",
+      "critere": "The idea is plausible, supported by two specific textual details and explained in the student’s own words.",
+      "correction": "June expects an additional reader (name card and wait). Devon probably wants to keep the drawings dry (rain and closing/moving the box). Imani probably wants to prevent a spill or prepare a usable cup for the next group. Clues include the split, the towel and asking for another cup.",
+      "question": {
+        "enonce": "Which clue most strongly suggests June expects one more reader?",
+        "choix": [
+          "The readers open their books.",
+          "She puts a name card on the extra chair.",
+          "The table already has several chairs."
+        ],
+        "reponse": 1,
+        "explication": "The name card suggests that the extra chair is meant for a particular person."
+      },
+      "sources": [
+        "qc-pri-ale-006"
+      ],
+      "repere": "English Language Arts · Reading and responding to literary texts, Cycle Two"
+    },
+    {
+      "id": "read-a-public-notice",
+      "titre": "Read for facts and for clues",
+      "objectif": "Use a heading to locate a stated detail and tell a fact apart from an inference.",
+      "duree": 45,
+      "materiel": [
+        "Pencil or highlighter",
+        "Notice from this session"
+      ],
+      "modelage": "Garden Swap. Time and Place: meet at 11 a.m. by the school gate. What to Bring: choose one dry packet of seeds. We will place a card beside each packet. If it rains: go to the covered table by the gate. The covered table is a stated plan for rain. I infer the cover helps keep the seeds dry; that reason is not stated.",
+      "pratique": "In the notice, mark one detail in each section. Give the group a 20-second summary. Explain whether each statement is a fact from the notice or an inference: “Meet at 11,” “A cover may keep paper cards dry,” and “The swap has already been cancelled.”",
+      "transfert": "Read this notice: “Book Cart. When: Tuesday after lunch. Where: first-floor hall. How to borrow: write your initials on a slip and put it in the tray. When done: return the book to the blue basket.” What should a student do to borrow a book? Give the heading you used and one reason the tray might be useful.",
+      "critere": "The stated action and location in the notice are accurate. The suggested purpose of the tray is reasonable and identified as an inference.",
+      "correction": "Garden swap: time and cover are explicit, paper cards staying dry is a possible inference, cancellation is unsupported. Book Cart: write initials on a slip and place it in the tray, under How to borrow. A reasonable inference is that the slips help track loans.",
+      "question": {
+        "enonce": "Which heading tells where to put a finished book?",
+        "choix": [
+          "When",
+          "How to borrow",
+          "When done"
+        ],
+        "reponse": 2,
+        "explication": "The last section gives the return step and identifies the blue basket."
+      },
+      "sources": [
+        "qc-pri-ale-006"
+      ],
+      "repere": "English Language Arts · Reading informative texts and using text features, Cycle Two"
+    },
+    {
+      "id": "tell-it-then-write",
+      "titre": "Tell a story before you write it",
+      "objectif": "Plan a brief story, include an inference clue and revise after a listener responds.",
+      "duree": 50,
+      "materiel": [
+        "Three-part story map",
+        "Paper or word processor"
+      ],
+      "modelage": "Beginning: Ari puts out a bird drawing for the hallway display. Problem: someone pencils “Too windy” on a note beside the door. Action and ending: Ari clips the drawing to a board before carrying it outside. The note and the clip help the reader infer Ari worries the paper may blow away.",
+      "pratique": "Use three boxes (beginning, problem, ending) to plan a scene: a water cup or paintbrush goes missing during an art visit. Choose either damp marks or a line of coloured drops as a clue. Tell your story to a partner. Ask which detail helped them understand what happened and revise a vague line.",
+      "transfert": "Write a five- to seven-sentence story about someone who finds an empty spot on a shelf just before a group visit. Include a setting, a problem and a useful ending. Give a believable clue that reveals what the character plans to do. Underline the clue and show one line you revised after sharing.",
+      "critere": "The story has a clear sequence and a useful inference clue. The student can identify one revision that makes a line easier to understand.",
+      "correction": "Any believable story is acceptable. Example: a label saying “rainy-day games” and a spare deck suggest the character will replace the missing board game before the group arrives. Check that the clue is interpretable without the writer adding an explanation outside the story.",
+      "question": {
+        "enonce": "Which revision adds the strongest clue that Ari worries about the wind?",
+        "choix": [
+          "Ari was there.",
+          "Ari picked up the picture.",
+          "Ari fastened the picture after a gust lifted the corner."
+        ],
+        "reponse": 2,
+        "explication": "The gust and the fastening connect an event to Ari’s possible purpose."
+      },
+      "sources": [
+        "qc-pri-ale-006",
+        "qc-pri-ale-007"
+      ],
+      "repere": "English Language Arts · Planning, writing and revising texts, Cycle Two"
+    }
+  ],
+  "qc-pri-ale-007": [
+    {
+      "id": "compare-two-voices",
+      "titre": "Compare two short texts",
+      "objectif": "Explain how a writer’s words create an effect and support a personal preference.",
+      "duree": 45,
+      "materiel": [
+        "Two original texts from this session",
+        "Reading journal"
+      ],
+      "modelage": "A. The Gate. “The gate sang a tiny squeak. A light in the garden seemed to wink. Jo stepped through and called, ‘Anyone here?’ The robin on the fence flew away.” B. The Sign. “Garden gate open from nine to three. Close it gently. Keep on the paths.” In A, “wink” makes the light seem friendly or secretive. In B, the writer chooses direct words to help a visitor act.",
+      "pratique": "Underline one useful detail in each text. Compare what A helps you imagine and what B helps you do. Suggest how the words “banged shut” would change the feeling of A. Ask a partner to explain one different response.",
+      "transfert": "Compare A with this original poem: “A spoon of rain / falls in a cup. / The garden wakes / as clouds lift up.” Choose one word or line from each text that helps you picture the scene. Which would you read to someone who likes quiet places? Explain your choice.",
+      "critere": "The comparison uses a detail from each piece, describes its effect and supports a preference with evidence.",
+      "correction": "Examples: A’s “tiny squeak” gives a small sound, while the poem’s “spoon of rain” gives the impression of a little, gentle rain. Either selection can suit a person who likes quiet places if the reason refers to the text. In practice, “banged” would usually make the scene seem more sudden or loud.",
+      "question": {
+        "enonce": "Which response connects the author’s choice to an effect?",
+        "choix": [
+          "The light seems playful because it is said to wink.",
+          "A gate can be made of metal.",
+          "I prefer this page because it has a letter A."
+        ],
+        "reponse": 0,
+        "explication": "It uses the word “wink” as evidence and explains what that word does for the reader."
+      },
+      "sources": [
+        "qc-pri-ale-007"
+      ],
+      "repere": "English Language Arts · Literary response and comparison, Cycle Two"
+    },
+    {
+      "id": "illustrate-a-story",
+      "titre": "Choose an image that tells something",
+      "objectif": "Explain how words and a picture can work together, then create a caption.",
+      "duree": 45,
+      "materiel": [
+        "Paper and pencils",
+        "Story texts from this session"
+      ],
+      "modelage": "An original scene: “Under the bench, an orange feather moved in the wind. Kai knelt down to look. A robin called from the tree, but Kai could not see whether it had dropped the feather.” My drawing shows the bench from low down and the feather near it. My caption says “Kai notices something bright under the bench.” I do not call it the robin’s feather, because the text leaves that uncertain.",
+      "pratique": "Sketch two frames: a close view of the feather and a wider view of the bench and tree. Choose which frame best helps a reader notice the clue. Give a spoken reason. Write one caption for each frame and keep uncertain details uncertain.",
+      "transfert": "Read: “At dusk, Riley found a blue button beside the shed. The blue jacket on the hook had four buttons. Nobody knew where the fifth button belonged.” Make a one-panel illustration and a caption that shows a clue without inventing a fact. Explain one choice of angle, size, light or detail.",
+      "critere": "The illustration and caption are consistent with the scene, include a clue and avoid presenting a guess as a fact. The student explains one visual choice.",
+      "correction": "Model: feather beside or under bench and robin above, no proof of ownership. Transfer: show the button by the shed or both the button and jacket if the spatial interpretation is clear. A suitable caption says “Riley sees a blue button near the shed”, without claiming ownership or position on a particular jacket.",
+      "question": {
+        "enonce": "Which caption reports only what the feather scene tells us?",
+        "choix": [
+          "The robin definitely lost its feather.",
+          "Kai put a feather under a bench yesterday.",
+          "Kai sees an orange feather under the bench."
+        ],
+        "reponse": 2,
+        "explication": "The find is stated. The origin of the feather is uncertain."
+      },
+      "sources": [
+        "qc-pri-ale-007",
+        "qc-pri-ale-006"
+      ],
+      "repere": "English Language Arts · Representing meaning with images and words, Cycle Two"
+    },
+    {
+      "id": "book-talk-and-listener",
+      "titre": "Give a short book talk and listen",
+      "objectif": "Recommend a text, justify the recommendation and build on a listener’s question.",
+      "duree": 45,
+      "materiel": [
+        "Story and poem from the comparison session",
+        "Three cue cards"
+      ],
+      "modelage": "My cue cards say “title”, “detail”, “who”. I say: “I recommend The Gate to a reader who likes a small mystery. The light seems to wink, and Jo calls to find out who is there.” My partner asks, “What does the reader actually know?” I answer, “A light is on; whoever might be in the garden is not named.”",
+      "pratique": "In pairs, choose The Gate or the original rain poem. Prepare a reason and an example. Make a short recommendation, and have your listener restate one key idea and ask one question. Switch roles. Add a useful detail after listening.",
+      "transfert": "Recommend this new text or The Gate: “The Empty Pot. Ava checked the bare pot every day. One morning she noticed a tiny curve of green under a pebble. She moved the watering can closer and put a ‘Please wait’ sign beside the pot.” Name the text, say who might enjoy it and quote a detail. Listen to a question and answer it. Turn in your cue cards and one sentence about what you added.",
+      "critere": "The recommendation has a named text, a reader and a relevant detail. The response answers the listener’s question or asks for clarification when needed.",
+      "correction": "Possible responses: a reader who enjoys growing things may like Ava’s decision to look after the sprout; a reader who likes mystery may notice why Ava asks people to wait. Accept evidence about the tiny curve of green, the watering can or the sign. Observe whether the student uses the listener’s actual question.",
+      "question": {
+        "enonce": "Which detail would help someone explain why Ava brings the watering can closer?",
+        "choix": [
+          "She notices a tiny curve of green.",
+          "It is always afternoon in the story.",
+          "She removes every pot from the room."
+        ],
+        "reponse": 0,
+        "explication": "A small sign of growth gives a reasonable clue that Ava wants to care for the plant."
+      },
+      "sources": [
+        "qc-pri-ale-007"
+      ],
+      "repere": "English Language Arts · Using talk to exchange and build meaning, Cycle Two"
+    }
+  ],
+  "qc-pri-als-005": [
+    {
+      "id": "ask-where",
+      "titre": "Demander où se trouve un objet",
+      "objectif": "Poser une question avec Where et donner un renseignement de lieu en anglais.",
+      "duree": 35,
+      "materiel": [
+        "Cartes d’objets : pencil, book, bag",
+        "Cartes de lieu : on, in, under"
+      ],
+      "modelage": "Model. A: “Where is the pencil?” B: “It is under the book.” A: “Under the book?” B: “Yes.” Place un crayon sous un livre. On répète le lieu pour vérifier ce qu’on a entendu.",
+      "pratique": "En duo, cachez un crayon avec trois positions possibles : under the book, in the bag, on the desk. Un élève pose la question sans connaître la position. L’autre répond. Changez de rôle. Reprenez un échange avec « Where is the book? ».",
+      "transfert": "Suis une carte secrète : A place un objet sans le montrer parmi pencil, book ou bag et choisit on the desk, in the box ou under the chair. B demande où il est et reformule la réponse. Échangez les rôles. Remettez un mini-relevé : l’objet, le lieu annoncé et la question posée en anglais.",
+      "critere": "La question et la réponse sont compréhensibles et liées. L’élève vérifie le lieu et change de rôle. L’accent n’est pas une mesure.",
+      "correction": "Exemple attendu : « Where is the book? » « It is in the box. » « In the box? » « Yes. » Valider les autres lieux de la carte et les réponses courtes claires. Comparer le relevé à la carte du partenaire, sans imposer une phrase entière à chaque tour.",
+      "question": {
+        "enonce": "Which question asks about a place?",
+        "choix": [
+          "Do you like books?",
+          "Where is the pencil?",
+          "What colour is it?"
+        ],
+        "reponse": 1,
+        "explication": "“Where” asks for the location. Possible answers are “under the book” or “on the desk”."
+      },
+      "sources": [
+        "qc-pri-als-005"
+      ],
+      "repere": "Anglais langue seconde · Interagir oralement dans une situation familière, 2e cycle"
+    },
+    {
+      "id": "ask-for-materials",
+      "titre": "Demander et offrir du matériel",
+      "objectif": "Utiliser Can I have et répondre à une demande avec une formule simple.",
+      "duree": 35,
+      "materiel": [
+        "Objets de table ou pictogrammes",
+        "Cartes blue, green, red"
+      ],
+      "modelage": "Model. A: “Can I have a blue pencil, please?” B: “Here you are.” A: “Thank you.” B: “You’re welcome.” Si B ne l’a pas, il peut dire : “Sorry, I have a green pencil.” A répond : “Green is fine, thank you.”",
+      "pratique": "En duo, distribuez deux objets parmi blue pencil, red pencil, green card, book. Tour à tour, demandez un objet qui est disponible, puis un qui ne l’est pas. Répondez en offrant un choix présent sur la table. Faites un essai avec des mots-clés visibles puis sans lire le dialogue au complet.",
+      "transfert": "Organisez une mini-station fictive. Le responsable a a red card, a green pencil et a book. L’autre élève doit obtenir a blue card ou une solution de remplacement, puis confirmer le choix. Changez de rôle et notez la demande et le résultat en anglais, même en mots-clés.",
+      "critere": "L’élève formule une demande intelligible, écoute la réponse et accepte ou demande un remplacement approprié. Il intervient comme demandeur et responsable.",
+      "correction": "Dialogue possible : « Can I have a blue card, please? » « Sorry, I have a red card. » « A red card is fine, thank you. » La réponse tient compte des objets réellement disponibles. Une reformulation courte suffit.",
+      "question": {
+        "enonce": "Which reply is useful if you do not have a blue card?",
+        "choix": [
+          "It is under the window and today is Monday.",
+          "I am nine.",
+          "Sorry, I have a red card."
+        ],
+        "reponse": 2,
+        "explication": "It answers the request and offers an alternative that is available."
+      },
+      "sources": [
+        "qc-pri-als-005"
+      ],
+      "repere": "Anglais langue seconde · Interagir et employer les expressions usuelles, 2e cycle"
+    },
+    {
+      "id": "read-and-plan-a-meeting",
+      "titre": "Lire une annonce et choisir un rendez-vous",
+      "objectif": "Réinvestir l’heure, le lieu et le matériel d’une courte annonce dans un échange.",
+      "duree": 40,
+      "materiel": [
+        "Annonce de la séance",
+        "Grille Time / Place / Bring"
+      ],
+      "modelage": "Notice: “Drawing Club. Tuesday at 12:30. Meet in Room 4. Bring one pencil.” I circle “12:30” and “Room 4”. Dialogue: “Where is the Drawing Club?” “In Room 4.” “What do I bring?” “One pencil.” Je peux demander le détail du texte que je n’ai pas retenu.",
+      "pratique": "Lis « Book Club. Friday at 1:00. Meet by the library. Bring one book. » Remplis la grille. Un partenaire vérifie time, place ou bring à l’oral. Refaites un tour avec l’annonce Drawing Club et une question différente.",
+      "transfert": "Invitation A: “Seed Swap. Thursday at 10:00. Meet at the garden gate. Bring a paper bag.” Invitation B: “Paint Club. Thursday at 10:00. Meet in Room 6. Bring a brush.” Choisis un club. En anglais, dis le lieu et l’objet à un partenaire sans lui montrer la carte. Écoute sa question et réponds. Ensuite, écris un rappel de deux lignes pour ce club.",
+      "critere": "Le lieu et l’objet correspondent à l’annonce choisie. L’élève répond à la question et son rappel indique un rendez-vous utilisable.",
+      "correction": "A : garden gate, paper bag, Thursday at 10:00. B : Room 6, brush, Thursday at 10:00. Exemple : « Paint Club: Thursday at 10:00 in Room 6. Bring a brush. » Évaluer la transmission du sens et les renseignements, avec Word Bank si nécessaire.",
+      "question": {
+        "enonce": "For the Seed Swap, what do you bring?",
+        "choix": [
+          "A paper bag.",
+          "A brush.",
+          "A book."
+        ],
+        "reponse": 0,
+        "explication": "The Seed Swap notice asks for a paper bag. A brush belongs to the other notice."
+      },
+      "sources": [
+        "qc-pri-als-005",
+        "qc-pri-als-006"
+      ],
+      "repere": "Anglais langue seconde · Réinvestir la compréhension d’un texte lu et interagir, 2e cycle"
+    }
+  ],
+  "qc-pri-als-006": [
+    {
+      "id": "listen-and-find-details",
+      "titre": "Écouter un court récit en anglais",
+      "objectif": "Repérer le lieu, l’action et un objet dans une description entendue.",
+      "duree": 35,
+      "materiel": [
+        "Lecteur adulte ou partenaire",
+        "Cartes Place / Action / Object"
+      ],
+      "modelage": "Read-aloud example: “Yesterday I went to the park. I played with my sister. We used a red ball.” Je note park, played, red ball. Je dis en anglais « At the park. They played with a red ball. » Je garde le mot qui m’aide à répondre.",
+      "pratique": "Écoute le court message de pratique à deux reprises. Première écoute : choisis l’endroit. Deuxième écoute : note l’activité et une couleur ou un objet. En duo, complète : « They went to __. », « They __. », « They used __. » Compare les renseignements au message relu.",
+      "transfert": "Écoute un nouveau message de trois phrases lu sans montrer le texte. Dis ou note le lieu, l’activité et un objet en anglais. Ajoute une question sur ce que le locuteur ne dit pas, à l’aide de « Who? », « Where? » ou « What? » selon le renseignement manquant.",
+      "critere": "L’élève retrouve les trois éléments utiles et sa question porte sur un renseignement absent. Des mots-clés ou une phrase simple constituent une trace suffisante.",
+      "correction": "Pratique à lire : « Yesterday I went to the school garden. I watered the plants. I used a blue can. » Transfert à lire : « On Saturday I went to the gym. I played a game. I used a green ball. » Attendus : gym, played a game, green ball ; exemple de question « Who played with you? ». Prévoir un support visuel compatible si nécessaire.",
+      "question": {
+        "enonce": "In the example, where did the person go?",
+        "choix": [
+          "To the library.",
+          "To the park.",
+          "To the kitchen."
+        ],
+        "reponse": 1,
+        "explication": "The first sentence names the place: the park."
+      },
+      "sources": [
+        "qc-pri-als-006"
+      ],
+      "repere": "Anglais langue seconde · Écouter et réinvestir le sens d’un texte entendu, 2e cycle"
+    },
+    {
+      "id": "tell-a-familiar-story",
+      "titre": "Raconter une activité familière",
+      "objectif": "Produire une description brève avec des repères de moment, de lieu et d’action.",
+      "duree": 40,
+      "materiel": [
+        "Cartes Yesterday / Place / Action",
+        "Mini-banque : visited, played, drew, helped"
+      ],
+      "modelage": "I use three notes: after lunch, library, drew a map. I tell the group: “After lunch, I went to the library. I drew a map. I used two pencils.” A partner asks, “What did you draw?” I answer, “A map.” J’évite d’apprendre un texte par cœur : je prépare des mots-clés.",
+      "pratique": "Prends une carte fictive : “yesterday — playground — played a game — green ball” ou “on Saturday — kitchen — helped — blue bowl”. Fais deviner le lieu à un partenaire par deux phrases. Ensuite, raconte toute la situation en trois phrases et pose une question courte quand ton partenaire présente à son tour.",
+      "transfert": "Choisis ou invente une activité sans détail personnel : an art visit, a garden visit ou a class game. Prépare trois cartes avec moment, lieu et action. Parle en anglais en reliant ces trois éléments, écoute une question et réponds. Remets tes cartes et la réponse que tu as donnée, en mots ou en phrase.",
+      "critere": "L’élève décrit trois éléments cohérents et répond au sens de la question. L’activité peut être fictive et des formulations simples sont acceptées.",
+      "correction": "Exemple : « On Tuesday I went to the school garden. I watered a plant. I used a green can. » Réponse utile à « What did you water? » : « A plant. » Évaluer le sens, l’organisation et la prise en compte de la question.",
+      "question": {
+        "enonce": "Which sentence tells what the person did?",
+        "choix": [
+          "I drew a map.",
+          "In the library.",
+          "After lunch."
+        ],
+        "reponse": 0,
+        "explication": "The verb “drew” names the action. The other choices give place or time."
+      },
+      "sources": [
+        "qc-pri-als-006",
+        "qc-pri-als-005"
+      ],
+      "repere": "Anglais langue seconde · Interaction et description d’une expérience, 2e cycle"
+    },
+    {
+      "id": "write-three-lines",
+      "titre": "Écrire une courte carte d’expérience",
+      "objectif": "Rédiger des phrases anglaises simples à partir de mots-clés et les relire avec un pair.",
+      "duree": 40,
+      "materiel": [
+        "Petite grille When / Where / What",
+        "Mini-banque de mots de la séance"
+      ],
+      "modelage": "Notes: Monday, at school, painted a sign. I write “On Monday I painted a sign at school. The sign was yellow.” Je vérifie si ma phrase permet de retrouver le moment, le lieu et l’action. Mon partenaire me demande « What colour was the sign? » ; je peux montrer « yellow » dans la carte.",
+      "pratique": "Écris deux versions à partir de “yesterday, the gym, played a game, blue ball” et “Saturday, the library, read a book, red cover”. Relis pour vérifier le sujet et une action dans chaque phrase. Échange avec un partenaire qui peut demander un détail absent.",
+      "transfert": "Écris une carte de deux ou trois phrases sur cette situation fictive : “Thursday — just after lunch — garden — counted four plants — one small notebook”. Garde un premier essai. Après relecture, ajoute ou améliore un détail qui aide le lecteur. Souligne le moment et le lieu sur la version finale.",
+      "critere": "Le moment, le lieu et l’action sont présents dans des phrases intelligibles. La version relue comporte au moins un ajout ou un changement utile.",
+      "correction": "Exemple : « On Thursday after lunch I went to the garden. I counted four plants. I used a small notebook. » On peut accepter une forme imparfaite si elle reste claire et que l’élève a effectué la relecture ciblée.",
+      "question": {
+        "enonce": "Which detail makes “I counted plants” more precise?",
+        "choix": [
+          "Nothing happened there.",
+          "Plants are things.",
+          "I counted four plants in the garden."
+        ],
+        "reponse": 2,
+        "explication": "The added number and place give the reader more useful information."
+      },
+      "sources": [
+        "qc-pri-als-006"
+      ],
+      "repere": "Anglais langue seconde · Écrire un texte simple dans une situation familière, 2e cycle"
+    }
+  ],
+  "qc-pri-fls-005": [
+    {
+      "id": "demander-une-precision",
+      "titre": "Demander et vérifier une information",
+      "objectif": "Maintenir un échange en français avec une demande, une reformulation et une relance.",
+      "duree": 35,
+      "materiel": [
+        "Cartes-rôles A et B",
+        "Amorces « Où…? », « Tu veux dire…? »"
+      ],
+      "modelage": "Dialogue : « Où est l’atelier de semences? — Près de la serre. — Près de la serre, à l’extérieur? — Oui, près de la porte verte. — D’accord, quelle heure? — À dix heures. » Le dernier détail répond à la relance. On n’a pas besoin de répéter chaque mot pour se comprendre.",
+      "pratique": "Jouez deux échanges avec une information cachée à chaque tour. A cherche la lecture de vendredi. B possède « 13 h, bibliothèque, crayon ». Puis B cherche l’atelier de vendredi et A possède « 9 h, salle 4, papier ». Alternez les amorces pour demander le lieu, l’heure ou le matériel.",
+      "transfert": "Une personne tient la carte « mardi, 10 h 30, salle 5, étiquette »; l’autre vient au comptoir pour se renseigner. Faites au moins quatre tours. Reformule un renseignement et pose une question utile sur un autre. Remets le renseignement vérifié et ta question, sous forme de mots-clés ou de courtes phrases.",
+      "critere": "La question, la reformulation et la relance sont liées à ce qui est dit. L’élève se fait comprendre et écoute la réponse.",
+      "correction": "Attendre une question naturelle et une indication adaptée : « Où allons-nous? — Salle 5. — Donc la salle 5? Et qu’est-ce que j’apporte? — Une étiquette. » Le partenaire peut aussi interroger l’heure, qui est 10 h 30. On peut utiliser les amorces comme appui.",
+      "question": {
+        "enonce": "Quelle réponse montre qu’on a écouté « près de la serre »?",
+        "choix": [
+          "Tu veux dire près de la porte de la serre?",
+          "Comment s’appelle ton chien?",
+          "J’aime les histoires de pluie."
+        ],
+        "reponse": 0,
+        "explication": "La reformulation reprend le lieu qui vient d’être annoncé et demande un détail."
+      },
+      "sources": [
+        "qc-pri-fls-005"
+      ],
+      "repere": "Français langue seconde · Interagir et développer des stratégies d’échange, 2e cycle"
+    },
+    {
+      "id": "ecouter-un-itineraire",
+      "titre": "Écouter et expliquer un trajet court",
+      "objectif": "Retrouver deux repères dans un itinéraire entendu et demander une clarification.",
+      "duree": 40,
+      "materiel": [
+        "Lecteur adulte ou partenaire",
+        "Plan à dessiner : entrée, comptoir, fenêtre, porte"
+      ],
+      "modelage": "Modèle : « Entre par la porte principale. Passe devant le comptoir. Arrête-toi à côté de la grande fenêtre. » Je reformule « Je pars de la porte, je passe devant le comptoir et je m’arrête près de la fenêtre ». Si je n’ai pas compris le dernier endroit, je demande « À côté de quelle fenêtre? ».",
+      "pratique": "Trace quatre repères sur papier. Écoute le trajet de pratique, puis déplace un jeton. Raconte le parcours dans tes mots. Changez de rôles : un pair indique un autre trajet avec « d’abord », « ensuite » et « enfin ». Vérifiez ensemble l’arrivée.",
+      "transfert": "Écoute le deuxième itinéraire. Pendant la deuxième écoute, fais un croquis ou déplace le jeton. Dis deux endroits dans l’ordre, indique l’arrivée et pose une question de précision. Remets ton croquis ou une liste des repères et écris ta question.",
+      "critere": "L’élève retrouve l’ordre de deux repères et l’arrivée. Sa question demande une précision utile à l’itinéraire.",
+      "correction": "Pratique à lire : « Pars de la fenêtre. Passe devant le comptoir. Va vers la porte de côté. » Transfert à lire : « Pars du banc. Passe devant la table des cartes. Tourne vers la porte, puis arrête-toi à gauche de la fenêtre. » Réponse : banc/table/porte puis gauche de la fenêtre. Question possible : quelle fenêtre si le plan en montre deux, ou de quel côté de la porte? Montrer le texte après l’essai à des fins de reprise.",
+      "question": {
+        "enonce": "Quelle question permet de clarifier le dernier repère?",
+        "choix": [
+          "Quel est ton fruit préféré?",
+          "Peux-tu redire à côté de quelle fenêtre je m’arrête?",
+          "As-tu vu une affiche hier?"
+        ],
+        "reponse": 1,
+        "explication": "Elle signale précisément quel élément du trajet doit être précisé."
+      },
+      "sources": [
+        "qc-pri-fls-005",
+        "qc-pri-fr-024"
+      ],
+      "repere": "Français langue seconde · Compréhension orale et clarification, 2e cycle"
+    },
+    {
+      "id": "proposer-une-solution",
+      "titre": "Proposer une solution et écouter une objection",
+      "objectif": "Exprimer une proposition simple et poursuivre un échange de coopération.",
+      "duree": 40,
+      "materiel": [
+        "Cartes-rôles",
+        "Affiche d’amorces « On pourrait… », « D’accord, mais… »"
+      ],
+      "modelage": "« On pourrait mettre les cartes près de la porte. — D’accord, mais la table est petite. — Alors gardons les cartes dans deux boîtes. — Bonne idée. » La nouvelle proposition répond à l’objection. J’utilise « alors » ou « dans ce cas » pour faire entendre le lien.",
+      "pratique": "Jouez deux situations. A. Préparer une exposition avec une seule table et six dessins. B. Distribuer des étiquettes sans colle. À tour de rôle, proposez un geste, nommez un obstacle et adaptez le choix. Reprenez l’idée dans vos mots avant de proposer une modification.",
+      "transfert": "Votre groupe veut accueillir deux classes au kiosque, mais les deux arrivent à la même heure et l’espace est petit. Suggère un plan, écoute une objection et propose un ajustement. Remets ta proposition initiale et la solution choisie, en deux phrases ou en tableau.",
+      "critere": "L’élève répond à une objection réelle avec un ajustement, reprend un élément dit par l’autre et laisse voir la solution finale.",
+      "correction": "Exemples : proposer deux passages de dix minutes, utiliser deux stations différentes ou déplacer une partie de la visite vers un espace dégagé. Garder une courte trace indiquant quelle proposition ou objection a mené à la solution.",
+      "question": {
+        "enonce": "Quel tour de parole fait avancer le dialogue après « la table est petite »?",
+        "choix": [
+          "J’ai un crayon rouge.",
+          "Je ne parle plus.",
+          "Alors, mettons une partie des cartes dans une boîte à côté."
+        ],
+        "reponse": 2,
+        "explication": "La réponse tient compte du peu de place et propose un ajustement possible."
+      },
+      "sources": [
+        "qc-pri-fls-005",
+        "qc-pri-fr-025"
+      ],
+      "repere": "Français langue seconde · Prise de parole et interaction coopérative, 2e cycle"
+    }
+  ],
+  "qc-pri-fls-006": [
+    {
+      "id": "lire-un-avis-court",
+      "titre": "Lire un avis et relever trois renseignements",
+      "objectif": "Indiquer de quoi parle un avis puis trouver une date, un lieu et un objet demandé.",
+      "duree": 40,
+      "materiel": [
+        "Avis original de la séance",
+        "Fiche jour / lieu / objet"
+      ],
+      "modelage": "« Club des dessinateurs. Jeudi midi, le club se réunit dans le local 4. Apporte un crayon et une feuille. Tu peux montrer un dessin à la fin. » Je lis le titre pour connaître le sujet. Je cherche jeudi, local 4, crayon et feuille. Je peux comprendre les renseignements utiles même si je dois faire relire un mot.",
+      "pratique": "Dans l’avis, trouve un renseignement pour chaque case puis vérifie-le avec un partenaire. Lis une seconde carte : « Samedi matin, près du jardin, on échange des livres. Apporte un livre que tu as terminé. » Compare les heures et les objets.",
+      "transfert": "Lis : « Visite de la serre. Mardi à 10 h, rendez-vous devant la porte verte. Apporte un cahier. Pendant la visite, tu pourras dessiner une plante. » Dis de quoi parle l’avis. Remplis « quand », « où », « quoi apporter », puis montre par quel mot ou passage tu l’as trouvé.",
+      "critere": "Le sujet et trois renseignements exacts sont donnés. Un indice textuel permet de vérifier chaque réponse.",
+      "correction": "Premier avis : jeudi midi, local 4, crayon et feuille. Deuxième carte : samedi matin, près du jardin, livre terminé. Transfert : visite de la serre, mardi à 10 h, devant la porte verte, cahier.",
+      "question": {
+        "enonce": "Quel mot de l’avis de la serre dit quoi apporter?",
+        "choix": [
+          "cahier",
+          "verte",
+          "mardi"
+        ],
+        "reponse": 0,
+        "explication": "Le mot se trouve juste après « Apporte un »."
+      },
+      "sources": [
+        "qc-pri-fls-006"
+      ],
+      "repere": "Français langue seconde · Comprendre des textes adaptés, 2e cycle"
+    },
+    {
+      "id": "lire-une-suite-de-gestes",
+      "titre": "Retrouver le sens d’un texte d’actions",
+      "objectif": "Mettre des gestes dans l’ordre et utiliser un indice pour expliquer un mot.",
+      "duree": 45,
+      "materiel": [
+        "Quatre cartes-gestes",
+        "Petit carnet"
+      ],
+      "modelage": "« Au kiosque, Emma trie les étiquettes. D’abord, elle met les rouges à gauche. Ensuite, elle place les bleues à droite. Enfin, elle compte les étiquettes de chaque couleur. » Je dessine deux groupes. Je comprends « trie » grâce aux couleurs séparées et je remarque les mots qui indiquent l’ordre.",
+      "pratique": "Mélangez les cartes « compter », « placer les bleues », « mettre les rouges » et « trier ». Replacez les actions avec les mots « d’abord, ensuite, enfin ». Comparez au texte « Félix range ses livres : il sépare les albums et les documentaires puis remplit deux boîtes différentes ». Déterminez ce que « séparer » veut dire.",
+      "transfert": "Lis : « Léa prépare un pot. Elle y met un peu de terre. Ensuite, elle dépose trois graines sur la terre. Puis, elle recouvre les graines avec un peu de terre. Enfin, elle ajoute de l’eau. » Prépare une suite de quatre dessins ou phrases. Explique « recouvre » avec un indice ou un dessin.",
+      "critere": "L’ordre des quatre gestes est exact. Le sens de « recouvre » est lié au passage ou représenté dans le dessin.",
+      "correction": "Pratique : trier = mettre en groupes ; séparer = mettre à part. Transfert : terre, trois graines, terre par-dessus, eau. Recouvre = met quelque chose par-dessus les graines, en s’appuyant sur « avec un peu de terre ».",
+      "question": {
+        "enonce": "Quel mot du modèle montre que compter vient à la dernière étape?",
+        "choix": [
+          "gauche",
+          "Enfin",
+          "chaque"
+        ],
+        "reponse": 1,
+        "explication": "« Enfin » introduit le dernier geste de la série."
+      },
+      "sources": [
+        "qc-pri-fls-006",
+        "qc-pri-fr-009"
+      ],
+      "repere": "Français langue seconde · Rétablir le sens et l’ordre d’un texte, 2e cycle"
+    },
+    {
+      "id": "ecrire-a-partir-d-une-fiche",
+      "titre": "Écrire un message à partir de ce qu’on lit",
+      "objectif": "Réutiliser des renseignements et rédiger un message bref en français.",
+      "duree": 40,
+      "materiel": [
+        "Texte-support",
+        "Mini-grille lieu / moment / geste"
+      ],
+      "modelage": "Fiche : « Mardi, la bibliothèque ouvre après le dîner. Les élèves de la 3e année empruntent un livre et le rapportent vendredi. » Mon message : « Salut! La bibliothèque est ouverte mardi après le dîner. Tu peux emprunter un livre et le rapporter vendredi. » Je garde le sens du texte en l’adressant à un lecteur.",
+      "pratique": "Rédige un rappel à partir de « mercredi, cour, dessin à 10 h, crayon ». Puis écris un rappel à partir de « jeudi, bibliothèque, lecture après le dîner, livre ». Demande à un partenaire de vérifier le jour, le lieu et l’objet sans voir ta carte.",
+      "transfert": "Lis la fiche : « Des cartes pour l’exposition. Vendredi, les élèves se rencontrent à 13 h dans la salle 8. Ils apportent leur dessin et écrivent un titre sur une carte. » Rédige deux ou trois phrases pour informer un élève absent. Relis et souligne le moment, le lieu et ce qu’il faut apporter.",
+      "critere": "Le message reste intelligible, restitue les renseignements essentiels et utilise des phrases qui s’adressent au lecteur.",
+      "correction": "Exemple : « L’exposition se prépare vendredi à 13 h dans la salle 8. Apporte ton dessin. Nous écrirons un titre sur une carte. » Accepter des phrases simples et un appui en mots-clés avant la version finale.",
+      "question": {
+        "enonce": "Quel détail de la fiche faut-il transmettre pour que le lecteur apporte le bon objet?",
+        "choix": [
+          "Écris près de la fenêtre.",
+          "Prépare un goûter.",
+          "Apporte ton dessin."
+        ],
+        "reponse": 2,
+        "explication": "La fiche demande que chaque élève arrive avec son dessin."
+      },
+      "sources": [
+        "qc-pri-fls-006",
+        "qc-pri-fls-005"
+      ],
+      "repere": "Français langue seconde · Produire un texte bref lié à une lecture, 2e cycle"
+    }
+  ],
+  "qc-pri-ilss-005": [
+    {
+      "id": "lettres-syllabes-et-sens",
+      "titre": "Assembler, lire puis vérifier le sens",
+      "objectif": "Utiliser des mots illustrés et des sons déjà appris pour reconnaître un mot utile.",
+      "duree": 35,
+      "materiel": [
+        "Crayon, sac, carte et pot ou dessins équivalents",
+        "Étiquettes et alphabet de référence"
+      ],
+      "modelage": "Je montre un pot et un sac. Sur l’étiquette « sac », je relie les lettres « s », « a », « c » aux sons que je connais. Je les assemble, je relis le mot et je vérifie en le reliant à l’objet. Dans la phrase « Le sac est près du pot », les deux mots ont chacun un rôle.",
+      "pratique": "En duo, associez des étiquettes à sac, carte et pot. En utilisant les sons déjà connus, lisez les étiquettes et vérifiez avec les objets. Le partenaire mélange les mots, dit « prends le sac » ou « montre le pot », puis inversez les rôles. Avec soutien, dessinez l’objet à côté du mot après l’avoir identifié.",
+      "transfert": "Compare trois étiquettes écrites « sac », « sol », « pot ». Choisis celle qui nomme le sac, montre au moins une lettre ou un groupe utile et relis « Le sac est sur le sol ». Indique le lieu par un mot, un dessin ou en déplaçant l’objet.",
+      "critere": "L’élève choisit le mot visé, s’appuie sur un indice écrit et confirme le sens par un geste, un dessin ou un mot oral.",
+      "correction": "Étiquette sac. Le s initial seul ne suffit pas pour distinguer sac de sol : inviter à écouter/regarder la voyelle a et la finale. Lieu : au sol. Observer la stratégie plutôt que la rapidité, et proposer une aide graduée si des sons ne sont pas encore connus.",
+      "question": {
+        "enonce": "Quel indice permet de distinguer « sac » de « sol »?",
+        "choix": [
+          "Ils contiennent tous les deux un s.",
+          "On peut regarder et entendre la différence entre a et o.",
+          "Ils ont la même longueur."
+        ],
+        "reponse": 1,
+        "explication": "La première lettre ne distingue pas les deux mots. La voyelle et la fin du mot aident à vérifier."
+      },
+      "sources": [
+        "qc-pri-ilss-005"
+      ],
+      "repere": "Intégration linguistique · Reconnaissance de mots et lecture avec soutien adapté"
+    },
+    {
+      "id": "relire-une-phrase-pour-agir",
+      "titre": "Relire une phrase pour passer à l’action",
+      "objectif": "Choisir une stratégie pour comprendre une consigne liée à la classe.",
+      "duree": 35,
+      "materiel": [
+        "Objets : livre, boîte, feuille",
+        "Cartes sous, sur, dans"
+      ],
+      "modelage": "« Mets le livre sous la table. » Je repère « livre » et « table ». Le petit mot « sous » précise le geste. Je le compare à « sur » en montrant les deux positions, puis j’effectue l’action. Si je bloque, je relis lentement ou je demande de m’aider à repérer le mot.",
+      "pratique": "Fais les actions « pose la feuille sur la boîte », « mets la feuille dans la boîte », « place la feuille sous la boîte ». Changez le petit mot sur une carte et jouez la nouvelle action. Reprends une phrase avec un support de ton choix puis essaie sans l’image.",
+      "transfert": "Lis « Mets le crayon dans la boîte. Pose la boîte sur la table. » Fais les deux actions en ordre ou dessine la scène. Dis, montre ou note le mot qui t’a permis de choisir le bon emplacement pour le crayon.",
+      "critere": "Les deux relations spatiales sont correctes et l’élève explique ou montre un indice de la phrase. Le soutien utilisé peut être noté pour préparer la suite.",
+      "correction": "Crayon à l’intérieur de la boîte, boîte au-dessus de la table et posée dessus. Indice attendu pour le crayon : « dans ». Pour la pratique, les trois positions doivent différer et peuvent être montrées avec le même objet.",
+      "question": {
+        "enonce": "Quel petit mot correspond à l’intérieur de la boîte?",
+        "choix": [
+          "sur",
+          "sous",
+          "dans"
+        ],
+        "reponse": 2,
+        "explication": "« Dans » indique que la feuille ou le crayon se trouve à l’intérieur."
+      },
+      "sources": [
+        "qc-pri-ilss-005",
+        "qc-pri-fls-006"
+      ],
+      "repere": "Intégration linguistique · Comprendre une consigne et vérifier le sens"
+    },
+    {
+      "id": "court-texte-aide-au-choix",
+      "titre": "Comprendre un petit texte avec l’aide de son choix",
+      "objectif": "Retrouver deux renseignements et vérifier l’efficacité d’une stratégie de lecture.",
+      "duree": 40,
+      "materiel": [
+        "Texte original de la séance",
+        "Aides : lecture à deux, images, étiquettes ou répertoire"
+      ],
+      "modelage": "« Nora prépare le sac de classe. Elle prend une feuille et deux crayons. Le groupe va au jardin. » Je lis d’abord « sac de classe » pour anticiper. Après une lecture à deux, je montre deux crayons. Je relis la dernière phrase pour vérifier le lieu.",
+      "pratique": "Lis avec l’aide qui te convient : « Ce matin, Amir range un livre et une gomme. Il les pose sur le bureau. Les autres élèves entrent. » Représente les objets ou retrouve les mots qui les nomment. Au second essai, choisis toi-même une aide et demande à ton partenaire de vérifier le sens en posant une question.",
+      "transfert": "Lis ou relis avec quelqu’un : « Léa sort dans la cour avec son groupe. Elle porte une boîte bleue. Dans la boîte, il y a trois feuilles. » Montre, dessine ou dis où se trouve Léa et ce qu’il y a dans la boîte. Indique l’aide utilisée et un mot qui confirme une réponse.",
+      "critere": "Deux renseignements exacts sont donnés par un mode de réponse accessible. L’élève montre un indice textuel et peut nommer ou choisir l’aide utilisée.",
+      "correction": "Pratique : un livre et une gomme, sur le bureau. Transfert : Léa est dans la cour, la boîte contient trois feuilles. Accepter cour, feuilles ou trois comme indice. La prochaine activité peut reprendre en autonomie l’élément déjà compris avec de l’aide, sans assigner automatiquement un palier.",
+      "question": {
+        "enonce": "Quel mot ou groupe aide le plus à trouver où va le groupe de Nora?",
+        "choix": [
+          "au jardin",
+          "une feuille",
+          "la classe"
+        ],
+        "reponse": 0,
+        "explication": "« Au jardin » nomme le lieu où le groupe se rend."
+      },
+      "sources": [
+        "qc-pri-ilss-005",
+        "qc-pri-fls-006",
+        "qc-pri-fr-007"
+      ],
+      "repere": "Intégration linguistique · Compréhension de textes courts et autorégulation selon le palier"
+    }
+  ]
+}
