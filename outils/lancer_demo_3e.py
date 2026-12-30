@@ -98,7 +98,7 @@ def grade_manifest(annual=False):
     if annual:
         result.update(personnages=pack['personnages'], personnages_compagnons_actifs=True,
                       repli_visuels_themes=list(VISUAL_FALLBACKS),
-                      ateliers_creatifs=True, revue_akor=True, compilation_akor_kamel=True)
+                      ateliers_creatifs=True, revue_akor=True, compilation_akor_kamel=True, materiel_3e=True)
     return result
 
 
@@ -139,6 +139,14 @@ def copy_compilation_sources(target, courses):
         source = read(path).get('context', {}).get('source_situation', {})
         if source.get('owner') == 'Kontexte' and source.get('resource_id') in mission_refs:
             copy_file(path, destination / 'prf22' / path.name)
+
+
+def copy_materiel_sources(target):
+    instance = ROOT.parents[1] / 'kOA_Mediatheque/mediatheque-materiel-ekole'
+    exported = Path(os.environ.get('EKOLE_CATALOGUE_MATERIEL',
+                                  str(instance / 'catalogue/catalogue-materiel-3e.json')))
+    copy_file(exported, target / 'materiel/catalogue.json')
+    copy_file(DATA / 'besoins-materiel-3e.json', target / 'materiel/besoins.json')
 
 
 def check_source_releases(ids):
@@ -423,6 +431,7 @@ def prepare(target, annual=False):
         if annual:
             copy_characters(stage, pack)
             copy_compilation_sources(stage, courses)
+            copy_materiel_sources(stage)
         seeds, contracts = add_lessons(stage, pack, annual)
         add_weekly_path(stage, courses, sessions)
         catalogue = {'format': 'ekole.local-activity-catalogue/1',

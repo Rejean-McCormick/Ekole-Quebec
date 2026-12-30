@@ -5,6 +5,8 @@
 <!-- kOA Doc Server · Docs IA · lot 02 · rédaction dérivée d’une capture, à valider par le propriétaire -->
 # Navigation IA — ekole-quebec
 
+Pour la version annuelle de **3e année**, ouvrir le [guide de reprise](REPRISE_3E.md). Les éléments ci-dessous conservent la navigation générale issue du snapshot.
+
 **Rôle observé :** Pack de cours scolaires québécois consommé par le moteur Ekole indépendant.
 
 **Autorité :** Le pack possède son curriculum; la validation scolaire officielle ne découle pas des tests locaux.

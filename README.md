@@ -6,6 +6,12 @@
 
 Paquet indépendant pour le moteur voisin `ekole/` : **202 cours et six parcours**, avec sources Kristal, publications élève et catalogue visuel. Le corpus reste candidat à révision; aucune validation scolaire officielle n’est ajoutée par ce nettoyage.
 
+## Parcours annuel de 3e année
+
+- [Guide de livraison Windows](LIVRAISON_3E.md) · Démo, matériel, sauvegarde et revue pédagogique.
+- [Reprise par un agent IA](docs/ai/REPRISE_3E.md) · Navigation, intégrations, sources, vérification et reconstruction.
+- [Catalogue promotionnel de 3e année](EKOLE_CATALOGUE_PROMOTIONNEL_3E_ANNEE.pdf) · Présentation de 80 pages destinée aux écoles partenaires.
+
 ## Démarrer
 
 Placer ce dépôt à côté des versions alignées de `ekole`, `Kontexte`, `Inkuisite`, `Spek` et des autres outils utilisés par la fonction choisie. Les outils de base nécessitent Python 3.10+; le découpeur voisin utilise Pillow.
@@ -23,7 +29,7 @@ Le profil Préparation compile et vérifie; Enseignant réutilise la compilation
 ## Ce qui reste versionné
 
 - `pack.json`, `cours/`, `kristals/`, `publications/` : contenu, sources et publications existantes, conservés sans modification pédagogique.
-- `personnages/catalogue.json` : cinq compagnons, 38 rôles, 80 références d’images préparées.
+- `personnages/catalogue.json` : catalogue de personnages au format `ekole.personnages/4`. Le parcours de 3e année présente 38 compagnons illustrés et dispose de 304 illustrations de rôles dans sa recette de livraison.
 - `visuels/` et les manifestes `experience/RESSOURCES_VISUELLES.json` : système d’images de cours inchangé.
 - Images originales utiles et images finales : mêmes chemins, stockage **Git LFS**.
 - `historique/` : uniquement les 202 cours d’origine nécessaires au contrôle d’intégrité et les deux sources Spek encore utilisées par B2.
@@ -55,6 +61,6 @@ python -m unittest discover -s tests
 
 Le second contrôle exige les dépôts alignés voisins. Le premier contrôle et les tests d’optimisation fonctionnent sans moteur frère.
 
-## Compagnons-rôles visuels V2 (novembre 2026)
+## Historique · Compagnons-rôles visuels V2 (novembre 2026)
 
-`personnages/catalogue.json` définit désormais **38 compagnons-rôles × 8 poses = 304 ressources**. Les portraits neutres sont partagés avec les cartes de rôle; les autres poses se génèrent dans **Atelier Images** après approbation du maître. Détails : `personnages/README.md`. Le catalogue précédent de 80 ressources est archivé dans `personnages/catalogue.v1.archive.json`. Aucune image nouvelle n’est incluse par défaut.
+La V2 a organisé **38 compagnons-rôles et huit poses**. Les portraits neutres sont partagés avec les cartes de rôle. Le workflow Atelier Images prévoit la revue du portrait maître avant de générer les autres poses. Voir [la documentation du catalogue de personnages](personnages/README.md).
