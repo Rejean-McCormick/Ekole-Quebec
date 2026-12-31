@@ -6,6 +6,8 @@
 
 Paquet indépendant pour le moteur voisin `ekole/` : **202 cours et six parcours**, avec sources Kristal, publications élève et catalogue visuel. Le corpus reste candidat à révision; aucune validation scolaire officielle n’est ajoutée par ce nettoyage.
 
+[Explorer le catalogue en ligne d’Ekole Québec](https://ekole-quebec.uckk.org/) · 202 cours répartis en six parcours.
+
 ## Parcours annuel de 3e année
 
 - [Guide de livraison Windows](LIVRAISON_3E.md) · Démo, matériel, sauvegarde et revue pédagogique.
