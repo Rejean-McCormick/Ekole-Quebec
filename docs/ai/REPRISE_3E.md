@@ -33,6 +33,8 @@ Les liens ci-dessous visent le serveur annuel démarré sur son port par défaut
 | Écran et carte | Atelier → **Préparation Akor** → *La fête de la sorcière*. Ouvrir [Répartition](http://127.0.0.1:21158/mission-apercu/?mission=fete-sorciere&etape=repartition), puis [Les invitations de Mila](http://127.0.0.1:21158/eleve/?cours=qc-pri-ma-009&retour=annee-3&vue=activite&activite=invitations-mila) et la planche Kamel depuis l’atelier | Comparer la consigne versionnée à l’écran et sur la carte de revue. |
 | Matériel et rôles | Atelier → **Matériel et lieux**, **Plan annuel de 3e** ou **Préparation Akor** | Renseigner un stock d’essai, vérifier les besoins par rôle, retenir une variante, imprimer la fiche de matériel et rouvrir la préparation. Les exemples fictifs se chargent sur demande. |
 
+Dans **Préparation Akor**, sélectionnez une mission admissible à la revue papier. Sous **Mode d’impression**, choisissez **Noir et blanc** ou **Couleur**, puis ouvrez les cartes Kamel, la fiche scénario ou les fiches de rôle. Les trois documents utilisent le papier Lettre (8,5 × 11 po). Chaque rôle commence sur une nouvelle page dans les fiches de rôle.
+
 Pour montrer seulement l’espace élève, `LANCER_EKOLE_3E.bat --sans-editeur --ouvrir-parcours annee-3` ouvre le parcours sans atelier. Pour montrer le retour enseignant ou la préparation, utiliser le lancement normal et une base d’essai séparée.
 
 ## Savoir où changer une fonction
