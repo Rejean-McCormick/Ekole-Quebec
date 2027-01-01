@@ -432,6 +432,7 @@ def prepare(target, annual=False):
             copy_characters(stage, pack)
             copy_compilation_sources(stage, courses)
             copy_materiel_sources(stage)
+            copy_file(DATA / 'passerelles-missions.json', stage / 'integrations/passerelles-missions.json')
         seeds, contracts = add_lessons(stage, pack, annual)
         add_weekly_path(stage, courses, sessions)
         catalogue = {'format': 'ekole.local-activity-catalogue/1',

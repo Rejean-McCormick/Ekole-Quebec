@@ -1,0 +1,588 @@
+{
+  "spectacle-des-histoires": {
+    "idees": {
+      "cours": "qc-pri-ad-004",
+      "seance": "personnage-action",
+      "consigne": "Propose trois histoires en donnant à chacune un titre, un personnage, un but et trois mots à transmettre à la rédaction.",
+      "critere": "Trois propositions distinctes avec un but jouable et des mots liés au thème."
+    },
+    "mots-cles": {
+      "cours": "qc-pri-ap-005",
+      "seance": "affiche-public",
+      "consigne": "Sur une affiche, mets en évidence le mot essentiel de chaque histoire et deux détails qui aideront la troupe à voter.",
+      "critere": "Les trois titres sont lisibles et chaque mot principal se distingue de ses détails."
+    },
+    "vote-theme": {
+      "cours": "qc-pri-ma-031",
+      "seance": "enquete",
+      "consigne": "Compte les voix pour les trois affiches et transmets à l’écrivain le titre choisi avec le résultat du vote.",
+      "critere": "Les suffrages sont comptés par thème et le choix est expliqué sans juger les personnes."
+    },
+    "petit-livre": {
+      "cours": "qc-pri-fr-021",
+      "seance": "recit-deux-paragraphes",
+      "consigne": "Écris le récit retenu en deux paragraphes avec un problème et une résolution, puis donne au metteur en scène le livre et sa couverture.",
+      "critere": "Le problème et sa résolution s’enchaînent, les personnages sont identifiables et la couverture annonce le récit."
+    },
+    "distribution": {
+      "cours": "qc-pri-ccq-006",
+      "seance": "questionner-stereotype",
+      "consigne": "Prépare une fiche de distribution qui indique qui joue, qui raconte, qui prépare les accessoires et comment chacun peut participer.",
+      "critere": "La fiche répartit les tâches et la parole et prévoit une autre façon de participer."
+    },
+    "station-personnage": {
+      "cours": "qc-pri-ad-004",
+      "seance": "personnage-action",
+      "consigne": "Mime une coiffure qui révèle un indice de la quête et précise au régisseur quel geste le public doit voir.",
+      "critere": "Le geste et l’indice permettent de reconnaître le but du personnage."
+    },
+    "lecture-voix": {
+      "cours": "qc-pri-fr-006",
+      "seance": "relire-et-lire-avec-le-sens",
+      "consigne": "Sur le passage du problème, marque deux pauses et indique au régisseur comment les lecteurs se partageront les répliques.",
+      "critere": "Les pauses respectent le sens et la répartition des voix est claire."
+    },
+    "bande-son": {
+      "cours": "qc-pri-mu-004",
+      "seance": "partition-sons-objets",
+      "consigne": "Prépare une partition de gestes sonores pour le début, le problème et la fin, avec une pause, puis remets-la au régisseur.",
+      "critere": "Trois repères sonores réalisables, une pause et une légende permettent de suivre le récit."
+    },
+    "scene": {
+      "cours": "qc-pri-ad-005",
+      "seance": "entrees-regards",
+      "consigne": "Réunis l’indice, la lecture et les sons sur un plan de scène et vérifie avec la troupe l’espace, les accessoires, l’ordre de passage et les adaptations.",
+      "critere": "Le plan situe le public et les entrées, reprend les trois apports et documente les quatre vérifications."
+    },
+    "representer": {
+      "cours": "qc-pri-ad-004",
+      "seance": "reprise-spectateur",
+      "consigne": "Présente la scène, recueille un commentaire sur l’histoire et indique à la troupe ce qu’elle pourrait changer à la prochaine répétition.",
+      "critere": "Le retour cite un élément observable du récit et conduit à une modification précise."
+    }
+  },
+  "atelier-mecanique": {
+    "phase-1": {
+      "cours": "qc-pri-st-010",
+      "seance": "surface-frottement",
+      "consigne": "Sur le dessin de la roue, indique ce qui touche le sol et ce qui pourrait ralentir le mouvement.",
+      "critere": "Le point de contact est repéré et l’hypothèse est distinguée de l’observation."
+    },
+    "phase-2": {
+      "cours": "qc-pri-ma-005",
+      "seance": "mesurer-longueurs",
+      "consigne": "Estime la longueur de la pièce sur la maquette puis mesure-la et note l’unité pour l’atelier.",
+      "critere": "La mesure débute au zéro et la valeur comporte une unité."
+    },
+    "phase-3": {
+      "cours": "qc-pri-st-010",
+      "seance": "objet-technique",
+      "consigne": "Compare les deux essais du prototype et dessine le changement qui améliorerait sa tenue.",
+      "critere": "Le dessin relie une modification à une observation de l’essai."
+    }
+  },
+  "boulangerie": {
+    "phase-1": {
+      "cours": "qc-pri-ma-019",
+      "seance": "situations-additives",
+      "consigne": "Dessine le stock de farine et la quantité demandée pour trouver ce qu’il faut commander.",
+      "critere": "Le schéma distingue le stock, le besoin et la quantité manquante."
+    },
+    "phase-2": {
+      "cours": "qc-pri-ma-008",
+      "seance": "groupes-egaux",
+      "consigne": "Dessine les douze pains en rangées égales et donne à la boulangerie le calcul qui vérifie le total.",
+      "critere": "Les rangées égales et le produit correspondent à douze pains."
+    },
+    "phase-3": {
+      "cours": "qc-pri-ma-019",
+      "seance": "bilan-additif",
+      "consigne": "Prépare le relevé de la commande fictive et vérifie le total des dépenses.",
+      "critere": "Le relevé distingue les montants et montre un contrôle du total."
+    }
+  },
+  "chantier-maquette": {
+    "phase-1": {
+      "cours": "qc-pri-ma-018",
+      "seance": "plan-quadrille",
+      "consigne": "Dessine le plan de la maquette sur un quadrillage et marque l’entrée et la place de chaque élément.",
+      "critere": "Les repères du quadrillage permettent de retrouver les emplacements."
+    },
+    "phase-2": {
+      "cours": "qc-pri-ma-018",
+      "seance": "solides",
+      "consigne": "Assemble les faces des solides de la maquette et nomme les formes que tu as utilisées.",
+      "critere": "Les faces correspondent aux solides et leur assemblage est expliqué."
+    },
+    "phase-3": {
+      "cours": "qc-pri-fr-009",
+      "seance": "consigne-ou-information",
+      "consigne": "Suis le plan pour installer la maquette et note deux gestes dans l’ordre pour aider l’équipe suivante.",
+      "critere": "Les gestes respectent le plan et leur ordre est compréhensible."
+    }
+  },
+  "conseil-village": {
+    "phase-1": {
+      "cours": "qc-pri-fls-005",
+      "seance": "proposer-une-solution",
+      "consigne": "Propose une règle du village et explique à quel problème elle répond.",
+      "critere": "La règle répond au problème et peut être appliquée."
+    },
+    "phase-2": {
+      "cours": "qc-pri-fr-021",
+      "seance": "presenter-une-proposition",
+      "consigne": "Prépare deux arguments et un exemple sur une fiche pour présenter la règle au conseil.",
+      "critere": "Les arguments soutiennent la règle et l’exemple illustre un effet concret."
+    },
+    "phase-3": {
+      "cours": "qc-pri-fls-005",
+      "seance": "proposer-une-solution",
+      "consigne": "Reformule une objection entendue au conseil et propose une modification à la règle.",
+      "critere": "L’objection est fidèle et la modification y répond."
+    }
+  },
+  "expedition": {
+    "phase-1": {
+      "cours": "qc-pri-ma-018",
+      "seance": "plan-quadrille",
+      "consigne": "Trace le trajet sur la carte et marque le point de départ, l’arrivée et deux repères.",
+      "critere": "Les repères et le tracé permettent de retrouver l’itinéraire."
+    },
+    "phase-2": {
+      "cours": "qc-pri-fls-005",
+      "seance": "ecouter-un-itineraire",
+      "consigne": "Donne à ton partenaire un indice de direction et fais-lui montrer le prochain arrêt sur la carte.",
+      "critere": "L’indice utilise un repère précis et le partenaire peut localiser l’arrêt."
+    },
+    "phase-3": {
+      "cours": "qc-pri-fr-021",
+      "seance": "synthese-compte-rendu",
+      "consigne": "Raconte le trajet de l’équipe en citant un repère et une découverte.",
+      "critere": "Le compte rendu respecte l’ordre du trajet et cite une observation précise."
+    }
+  },
+  "fete-sorciere": {
+    "origami": {
+      "cours": "qc-pri-ma-018",
+      "seance": "figures-et-angles",
+      "consigne": "Plie le chapeau selon le modèle et dessine deux figures que tu reconnais dans les plis.",
+      "critere": "Les figures sont identifiables et une propriété est donnée pour chacune."
+    },
+    "invitation": {
+      "cours": "qc-pri-fr-021",
+      "seance": "planifier-invitation",
+      "consigne": "Rédige une invitation qui précise le jour, le lieu et le thème de la fête et remets-la au traducteur.",
+      "critere": "Le destinataire sait où et quand venir et comprend le thème."
+    },
+    "bilingue": {
+      "cours": "qc-pri-als-005",
+      "seance": "read-and-plan-a-meeting",
+      "consigne": "Traduis l’invitation en anglais simple et vérifie que le lieu, le jour et le thème restent les mêmes.",
+      "critere": "Les trois renseignements concordent dans les deux langues."
+    },
+    "echange-indices": {
+      "cours": "qc-pri-fls-005",
+      "seance": "demander-une-precision",
+      "consigne": "Demande au partenaire ce qu’il lui reste à faire, puis vérifie avec lui l’indice sur le papier disponible.",
+      "critere": "La question précise le besoin et la reformulation conserve l’indice."
+    },
+    "repartition": {
+      "cours": "qc-pri-ma-009",
+      "seance": "reste",
+      "consigne": "Dessine les invitations par feuille et indique combien de feuilles il faut et combien il en manque.",
+      "critere": "Le dessin tient compte de la dernière feuille et le manque est calculé à partir du stock."
+    },
+    "mandat": {
+      "cours": "qc-pri-ccq-006",
+      "seance": "questionner-stereotype",
+      "consigne": "Répartis quatre tâches de la cérémonie avec la troupe et propose un soutien pour que chacun puisse participer.",
+      "critere": "Quatre tâches sont réparties et le soutien respecte le choix de chacun."
+    },
+    "discours": {
+      "cours": "qc-pri-fr-021",
+      "seance": "presenter-une-proposition",
+      "consigne": "Écris quatre phrases pour accueillir le public, présenter la fête et annoncer la suite.",
+      "critere": "Le discours comporte quatre phrases dans un ordre clair et donne un repère au public."
+    },
+    "lecture": {
+      "cours": "qc-pri-fr-006",
+      "seance": "relire-et-lire-avec-le-sens",
+      "consigne": "Marque deux pauses dans le discours, puis lis-le à la troupe en groupes de mots qui ont du sens.",
+      "critere": "Les pauses facilitent la compréhension et la lecture conserve le sens du discours."
+    },
+    "scene": {
+      "cours": "qc-pri-ad-005",
+      "seance": "entrees-regards",
+      "consigne": "Dessine les chaises et le décor sur le plan approuvé et vérifie le passage des participants.",
+      "critere": "Le placement respecte le plan et laisse un passage visible et libre."
+    },
+    "budget-final": {
+      "cours": "qc-pri-ma-019",
+      "seance": "bilan-additif",
+      "consigne": "Dresse le tableau des paiements et de la taxe fictive fournie, puis compare le total au budget.",
+      "critere": "Le total inclut les montants indiqués et la comparaison au budget est justifiée."
+    },
+    "galerie": {
+      "cours": "qc-pri-ccq-005",
+      "seance": "choisir-de-partager",
+      "consigne": "Prépare un dessin des productions et indique ce qui doit être vérifié avant de le montrer au public.",
+      "critere": "Le dessin présente la production et la décision de partage tient compte des autorisations."
+    }
+  },
+  "grand-menage-chez-mamie": {
+    "inventaire": {
+      "cours": "qc-pri-ma-031",
+      "seance": "enquete",
+      "consigne": "Classe les objets du plan dans un tableau des quatre zones et compte les objets de chacune.",
+      "critere": "Chaque objet est classé une fois et les totaux concordent."
+    },
+    "tri-securitaire": {
+      "cours": "qc-pri-ccq-006",
+      "seance": "demander-de-laide",
+      "consigne": "Sur les fiches, classe les objets à ranger, à recycler ou à confier à un adulte et explique un choix.",
+      "critere": "Les trois catégories sont distinguées et le besoin d’aide est motivé."
+    },
+    "plan-quatre-zones": {
+      "cours": "qc-pri-ma-005",
+      "seance": "mesures-instruments",
+      "consigne": "Propose à Mamie un ordre pour les quatre zones en indiquant le temps nécessaire pour chacune.",
+      "critere": "Les durées sont exprimées dans la même unité et respectent le temps disponible."
+    },
+    "budget": {
+      "cours": "qc-pri-ma-019",
+      "seance": "bilan-additif",
+      "consigne": "Compare deux listes de fournitures fictives et calcule le reste du budget pour chaque choix.",
+      "critere": "Les deux totaux et les deux restes sont justifiés."
+    },
+    "consignes": {
+      "cours": "qc-pri-fr-021",
+      "seance": "expliquer-une-demarche",
+      "consigne": "Écris quatre consignes courtes et positives pour guider l’équipe dans l’ordre convenu.",
+      "critere": "Chaque consigne désigne un geste et les quatre enchaînements sont réalisables."
+    },
+    "transmission": {
+      "cours": "qc-pri-fls-005",
+      "seance": "demander-une-precision",
+      "consigne": "Présente le plan à l’équipe et transmets une question reçue avec la réponse du partenaire.",
+      "critere": "Le message garde le sens de la question et attribue correctement la réponse."
+    },
+    "controle-final": {
+      "cours": "qc-pri-fr-009",
+      "seance": "consigne-ou-information",
+      "consigne": "Avec un partenaire, coche les quatre points de la fiche de contrôle et indique ce qui reste à corriger.",
+      "critere": "La fiche couvre l’accès, le rangement, le tri et les choix de Mamie."
+    },
+    "bilan": {
+      "cours": "qc-pri-fr-021",
+      "seance": "synthese-compte-rendu",
+      "consigne": "Rédige un bilan avec une réussite, une amélioration et une situation où l’équipe a demandé de l’aide.",
+      "critere": "Trois éléments distincts sont appuyés par des faits du travail de l’équipe."
+    }
+  },
+  "jardin-fermier": {
+    "phase-1": {
+      "cours": "qc-pri-st-008",
+      "seance": "cycles-vie",
+      "consigne": "Dessine la graine et prévois ce qui changera quand elle germera.",
+      "critere": "Le dessin montre un détail observé et la prévision décrit un changement."
+    },
+    "phase-2": {
+      "cours": "qc-pri-ma-005",
+      "seance": "mesurer-longueurs",
+      "consigne": "Mesure les pousses depuis la base et inscris leur hauteur avec la date et l’unité.",
+      "critere": "Les mesures utilisent le même point de départ et une unité explicite."
+    },
+    "phase-3": {
+      "cours": "qc-pri-ma-031",
+      "seance": "ligne-brisee",
+      "consigne": "Compare les hauteurs sur deux dates et montre sur un graphique quelle pousse a le plus grandi.",
+      "critere": "Les données sont bien placées et la comparaison porte sur la croissance."
+    }
+  },
+  "laboratoire": {
+    "phase-1": {
+      "cours": "qc-pri-ma-031",
+      "seance": "hasard",
+      "consigne": "Écris ce que tu prévois pour l’essai de l’objet fictif et précise ce que tu pourras observer.",
+      "critere": "La prédiction est vérifiable et annonce un résultat observable."
+    },
+    "phase-2": {
+      "cours": "qc-pri-st-010",
+      "seance": "objet-technique",
+      "consigne": "Essaie le modèle de papier et note une observation pour vérifier ta prévision.",
+      "critere": "Le test est décrit et le résultat est comparé à la prévision."
+    },
+    "phase-3": {
+      "cours": "qc-pri-fr-021",
+      "seance": "synthese-compte-rendu",
+      "consigne": "Présente dans une fiche la prévision, l’essai et ce que tu as réellement observé.",
+      "critere": "Les trois éléments sont distincts et la conclusion s’appuie sur l’essai."
+    }
+  },
+  "mystere-de-la-bibliotheque": {
+    "observer-couvertures": {
+      "cours": "qc-pri-ap-005",
+      "seance": "mini-galerie",
+      "consigne": "Pour chacune des trois couvertures, prévois le sujet du livre à partir d’un détail de l’image.",
+      "critere": "Chaque prévision s’appuie sur un élément visible de la couverture."
+    },
+    "inventaire-livres": {
+      "cours": "qc-pri-ma-018",
+      "seance": "plan-quadrille",
+      "consigne": "Note les six titres et leur emplacement dans un tableau pour retrouver chaque livre sur le plan.",
+      "critere": "Chaque titre est associé à un emplacement vérifiable."
+    },
+    "mots-cles": {
+      "cours": "qc-pri-fr-009",
+      "seance": "idees-par-section",
+      "consigne": "Choisis deux mots-clés par histoire et indique un passage qui explique chacun de tes choix.",
+      "critere": "Les mots résument le sujet et les indices cités proviennent du texte."
+    },
+    "index": {
+      "cours": "qc-pri-fr-009",
+      "seance": "document-illustration-legende",
+      "consigne": "Crée une fiche qui associe chaque titre à une catégorie et explique comment lire les repères.",
+      "critere": "La catégorie est justifiée et les repères sont compréhensibles."
+    },
+    "pret-fictif": {
+      "cours": "qc-pri-fls-005",
+      "seance": "demander-une-precision",
+      "consigne": "Demande où se trouve le livre choisi et reformule l’emplacement sans donner de renseignements personnels.",
+      "critere": "La question est précise et la reformulation permet de trouver le livre."
+    },
+    "catalogue-images": {
+      "cours": "qc-pri-ap-005",
+      "seance": "croquis-mouvement",
+      "consigne": "Dessine les couvertures inventées pour que chaque livre se reconnaisse dans le catalogue.",
+      "critere": "Chaque dessin montre un détail distinctif de l’histoire."
+    },
+    "verifier-rayons": {
+      "cours": "qc-pri-fr-009",
+      "seance": "consigne-ou-information",
+      "consigne": "Retrouve un livre par son titre puis par sa catégorie et signale toute différence entre les deux résultats.",
+      "critere": "Les deux chemins sont vérifiés et tout écart est signalé."
+    },
+    "guide-final": {
+      "cours": "qc-pri-fr-021",
+      "seance": "expliquer-une-demarche",
+      "consigne": "Écris quatre consignes pour retrouver un livre et fais-les essayer par un camarade.",
+      "critere": "Le camarade peut suivre les quatre gestes et trouver le livre."
+    }
+  },
+  "pique-nique-des-saisons": {
+    "observer-saison": {
+      "cours": "qc-pri-st-009",
+      "seance": "meteo-eau",
+      "consigne": "Compare les deux bulletins fictifs et explique deux effets du temps sur le pique-nique.",
+      "critere": "Deux indices météo justifient deux choix concrets."
+    },
+    "choisir-lieu": {
+      "cours": "qc-pri-ma-005",
+      "seance": "mesurer-longueurs",
+      "consigne": "Compare les distances des deux lieux sur le plan et choisis celui qui convient aux conditions d’accès.",
+      "critere": "Les distances sont comparées dans la même unité et le choix tient compte de l’accès."
+    },
+    "liste-menu": {
+      "cours": "qc-pri-ccq-006",
+      "seance": "inclure-par-le-dialogue",
+      "consigne": "Prépare un menu fictif et propose une activité sans aliments pour que tous puissent participer.",
+      "critere": "Le choix respecte les contraintes indiquées et offre une participation à chacun."
+    },
+    "quantites": {
+      "cours": "qc-pri-ma-019",
+      "seance": "bilan-additif",
+      "consigne": "Calcule les quantités et le coût du menu fictif pour le groupe puis compare le total au budget.",
+      "critere": "Le calcul utilise la taille du groupe et indique le montant restant ou manquant."
+    },
+    "station-plantes": {
+      "cours": "qc-pri-fr-009",
+      "seance": "consigne-ou-information",
+      "consigne": "Sur les fiches de plantes, relève les indices qui distinguent les plantes cultivées de celles à laisser en place.",
+      "critere": "La distinction s’appuie sur les fiches et aucune cueillette ni dégustation n’est proposée."
+    },
+    "plan-repli": {
+      "cours": "qc-pri-fls-005",
+      "seance": "proposer-une-solution",
+      "consigne": "Propose une activité à l’intérieur et explique comment elle répond aux contraintes du groupe.",
+      "critere": "Le plan de repli tient compte de la météo, des accès et des besoins."
+    },
+    "invitation": {
+      "cours": "qc-pri-fr-021",
+      "seance": "planifier-invitation",
+      "consigne": "Écris une invitation précisant le lieu fictif, le moment, le matériel et le plan en cas de pluie.",
+      "critere": "Le destinataire peut se préparer pour les deux possibilités."
+    },
+    "confirmation": {
+      "cours": "qc-pri-fr-009",
+      "seance": "ecouter-reformuler-verifier",
+      "consigne": "Lis l’annonce approuvée à un partenaire et reformule sa réponse pour confirmer qu’il connaît le plan.",
+      "critere": "La reformulation vérifie le lieu, le moment et l’option intérieure."
+    }
+  },
+  "rallye-des-metiers": {
+    "carte-village": {
+      "cours": "qc-pri-ma-018",
+      "seance": "plan-quadrille",
+      "consigne": "Sur la carte du village, indique les quatre stations et trace un chemin accessible entre elles.",
+      "critere": "Le trajet dessert les quatre stations et respecte les accès indiqués."
+    },
+    "station-coiffure": {
+      "cours": "qc-pri-fr-021",
+      "seance": "expliquer-une-demarche",
+      "consigne": "Mime trois gestes de coiffure en expliquant leur ordre et donne l’indice à qui les reformule.",
+      "critere": "Les trois gestes sont décrits dans l’ordre et l’indice suit la reformulation."
+    },
+    "station-boulangerie": {
+      "cours": "qc-pri-ma-009",
+      "seance": "partage-groupement",
+      "consigne": "Dessine le partage de douze pains entre trois paniers et explique le calcul avant de donner l’indice.",
+      "critere": "Les paniers sont égaux et le calcul indique le nombre de pains par panier."
+    },
+    "station-atelier": {
+      "cours": "qc-pri-st-010",
+      "seance": "objet-technique",
+      "consigne": "Sur la maquette, montre la roue, l’axe et le frein et demande à ton partenaire d’expliquer une fonction.",
+      "critere": "Les trois éléments sont repérés et une fonction est expliquée avec justesse."
+    },
+    "station-labo": {
+      "cours": "qc-pri-st-008",
+      "seance": "besoins-plante",
+      "consigne": "À partir du dessin de l’expérience, demande une prévision puis une observation et note la différence.",
+      "critere": "La prévision et l’observation sont distinctes et liées au même essai."
+    },
+    "message-equipe": {
+      "cours": "qc-pri-fls-005",
+      "seance": "demander-une-precision",
+      "consigne": "Note les quatre indices et demande aux responsables de confirmer le sens de chacun.",
+      "critere": "Les quatre indices sont retranscrits et leur signification est vérifiée."
+    },
+    "enigme-finale": {
+      "cours": "qc-pri-ma-019",
+      "seance": "situations-additives",
+      "consigne": "Organise les indices dans un schéma et explique chaque calcul qui mène au code fictif.",
+      "critere": "Les indices sont utilisés et le calcul peut être suivi par une autre équipe."
+    },
+    "carnet-quete": {
+      "cours": "qc-pri-fr-021",
+      "seance": "synthese-compte-rendu",
+      "consigne": "Dans le carnet, note une découverte par station et une question à explorer ensuite.",
+      "critere": "Les quatre découvertes sont précises et la question prolonge une observation."
+    }
+  },
+  "randonnee-a-velo": {
+    "lire-pneu": {
+      "cours": "qc-pri-ma-005",
+      "seance": "mesures-instruments",
+      "consigne": "Sur l’image du pneu, relève l’unité et les deux limites de la plage de pression inscrite.",
+      "critere": "L’unité et les deux limites sont fidèles à l’image, sans généralisation."
+    },
+    "air-et-valve": {
+      "cours": "qc-pri-st-010",
+      "seance": "objet-technique",
+      "consigne": "Compare deux façons de fournir de l’air et dessine comment la valve empêche l’air de ressortir.",
+      "critere": "Le dessin distingue l’entrée de l’air et le blocage de son retour."
+    },
+    "abc-dv": {
+      "cours": "qc-pri-fr-009",
+      "seance": "consigne-ou-information",
+      "consigne": "Avec un adulte, suis la fiche ABCDV et coche les vérifications faites avant le départ.",
+      "critere": "Les étapes sont suivies dans l’ordre et les points à revoir sont repérés."
+    },
+    "itineraire": {
+      "cours": "qc-pri-ma-005",
+      "seance": "mesurer-longueurs",
+      "consigne": "Additionne les distances de chaque trajet et choisis celui qui respecte les conditions d’accès et de sécurité.",
+      "critere": "Les deux totaux ont une unité et le choix est justifié par le plan."
+    },
+    "message-depart": {
+      "cours": "qc-pri-fr-009",
+      "seance": "ecouter-reformuler-verifier",
+      "consigne": "Annonce le point de rencontre fictif et les règles puis demande à l’équipe de les reformuler.",
+      "critere": "Le lieu et les règles sont compris sans communiquer de coordonnées personnelles."
+    },
+    "station-nature": {
+      "cours": "qc-pri-st-008",
+      "seance": "trier-vivant",
+      "consigne": "Décris la fleur et l’animal des fiches et cite un indice pour chaque identification possible.",
+      "critere": "Chaque identification s’appuie sur un détail observable et indique une incertitude si nécessaire."
+    },
+    "rencontre": {
+      "cours": "qc-pri-ccq-006",
+      "seance": "inclure-par-le-dialogue",
+      "consigne": "Pose deux questions respectueuses sur le récit de la personne nouvellement arrivée et reformule une réponse.",
+      "critere": "Les questions sont ouvertes et la reformulation respecte le récit."
+    },
+    "glacerie": {
+      "cours": "qc-pri-ma-019",
+      "seance": "bilan-additif",
+      "consigne": "Compare les prix fictifs, calcule le total des cornets du groupe et vérifie la monnaie rendue.",
+      "critere": "Les calculs distinguent prix, total et monnaie et le contrôle est explicite."
+    },
+    "reportage": {
+      "cours": "qc-pri-fr-009",
+      "seance": "document-illustration-legende",
+      "consigne": "Dessine un repère du trajet et ajoute une légende qui explique ce que l’équipe y a observé.",
+      "critere": "Le croquis et sa légende se complètent sans données personnelles."
+    },
+    "journal-retour": {
+      "cours": "qc-pri-fr-021",
+      "seance": "synthese-compte-rendu",
+      "consigne": "Rédige le bilan des vérifications, découvertes, échanges et calculs et indique une amélioration.",
+      "critere": "Le bilan cite des exemples précis et propose une amélioration réalisable."
+    }
+  },
+  "salon-coiffure": {
+    "phase-1": {
+      "cours": "qc-pri-als-005",
+      "seance": "read-and-plan-a-meeting",
+      "consigne": "Lis l’horaire et propose en anglais un rendez-vous fictif qui convient aux disponibilités.",
+      "critere": "L’heure et le jour correspondent à un créneau libre."
+    },
+    "phase-2": {
+      "cours": "qc-pri-ma-019",
+      "seance": "situations-additives",
+      "consigne": "À partir des prix fictifs, calcule le tarif du service et explique ce qui est compris.",
+      "critere": "Le tarif correspond aux services retenus et le calcul est explicite."
+    },
+    "phase-3": {
+      "cours": "qc-pri-fr-009",
+      "seance": "document-illustration-legende",
+      "consigne": "Ajoute au dessin de la coiffure une légende qui aide à reconnaître deux détails.",
+      "critere": "Les deux détails sont identifiables et la légende précise le dessin."
+    }
+  },
+  "sorciere-solo": {
+    "mesurer": {
+      "cours": "qc-pri-ma-008",
+      "seance": "distributivite-produit",
+      "consigne": "Décompose 125 mL pour calculer le volume de quatre portions et montre tes calculs.",
+      "critere": "La décomposition conserve le volume total et la réponse comporte l’unité."
+    },
+    "expliquer": {
+      "cours": "qc-pri-fr-021",
+      "seance": "expliquer-une-demarche",
+      "consigne": "Écris une phrase qui explique comment tu as trouvé le volume des quatre portions.",
+      "critere": "La phrase relie la quantité par portion, le nombre de portions et le résultat."
+    }
+  },
+  "spectacle-clown": {
+    "phase-1": {
+      "cours": "qc-pri-ad-004",
+      "seance": "obstacle-choix",
+      "consigne": "Imagine un numéro où le clown poursuit un but, rencontre un obstacle et trouve une solution.",
+      "critere": "Le but, l’obstacle et la solution sont reconnaissables dans le jeu."
+    },
+    "phase-2": {
+      "cours": "qc-pri-mu-004",
+      "seance": "ostinato-original",
+      "consigne": "Prépare une pulsation régulière pour accompagner les gestes du clown et marque le signal de départ.",
+      "critere": "La pulsation est régulière et le signal permet de commencer ensemble."
+    },
+    "phase-3": {
+      "cours": "qc-pri-ad-004",
+      "seance": "reprise-spectateur",
+      "consigne": "Présente le numéro au public et choisis un geste à améliorer à partir d’un commentaire reçu.",
+      "critere": "La modification proposée répond à une observation précise du public."
+    }
+  }
+}
